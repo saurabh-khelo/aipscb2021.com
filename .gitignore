@@ -1,0 +1,99 @@
+# You can keep your repository small and manageable with a .gitignore file.
+# Prevent build artifacts, large binary files, and other large file types
+# such as log files, media files, and executables from slowing down your workflow.
+#
+# If you need to keep large files in Bitbucket, consider introducing
+# Git Large File Storage (Git LFS) as part of your workflow.
+#
+# Learn more about .gitignore:
+#     https://www.atlassian.com/git/tutorials/saving-changes/gitignore
+# Learn more about Git LFS for large files:
+#     https://www.atlassian.com/git/tutorials/git-lfs
+
+
+.DS_Store
+php.ini
+
+/index.php
+/.htaccess
+
+application/cache/*
+!application/cache/index.html
+
+
+application/logs/*
+!application/logs/index.html
+
+application/config/production/*
+!application/config/production/index.html
+
+application/config/config.php
+application/config/database.php
+application/config/lascot.php
+application/config/domain.php
+
+
+
+
+application_v2/cache/*
+!application_v2/cache/index.html
+
+
+application_v2/logs/*
+!application_v2/logs/index.html
+
+application_v2/config/production/*
+!application_v2/config/production/index.html
+
+application_v2/config/config.php
+application_v2/config/database.php
+application_v2/config/lascot.php
+application_v2/config/domain.php
+
+
+
+
+
+media/*
+!media/index.html
+
+media/doc/*
+!media/doc/
+!media/doc/index.html
+
+media/feedback/*
+!media/feedback/
+!media/feedback/index.html
+
+media/final_result/*
+!media/final_result/
+!media/final_result/index.html
+
+media/fixture/*
+!media/fixture/
+!media/fixture/index.html
+
+media/imw/*
+!media/imw/
+!media/imw/index.html
+
+media/joining_instruction/*
+!media/joining_instruction/
+!media/joining_instruction/index.html
+
+media/lo_details/*
+!media/lo_details/
+!media/lo_details/index.html
+
+
+media/pdf/*
+!media/pdf/
+!media/pdf/index.html
+
+media/pdf/fs/*
+!media/pdf/fs/
+!media/pdf/fs/index.html
+
+media/press_release/*
+!media/press_release/
+!media/press_release/index.html

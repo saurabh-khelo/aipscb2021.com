@@ -1,0 +1,84 @@
+ @font-face {
+  font-family: 'Helvetica Now Display';
+  src: url('../fonts/HelveticaNowDisplay-Regular.woff2') format('woff2'),
+       url('../fonts/HelveticaNowDisplay-Regular.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  font-family: 'Helvetica Now Display', sans-serif;
+}
+
+.notification-main-container {
+    color: #000;
+    border-radius: 24px;
+    border: 1px solid #0000000D;
+    box-shadow: 0px 2px 11px 0px #0000000D;
+    background: #FFFFFF;
+}
+
+.notification-rightpanel {
+    width: 50%;
+    max-height: 600px;
+    overflow-y: auto;
+}
+
+.notification-right-panel-header {
+    padding: 20px;
+    background: #F3F1FA80;
+}
+
+.notification-right-panel-section {
+    padding: 20px;
+    background: #FFFFFF;
+
+}
+
+.notification-list-date {
+    font-family: 'Helvetica Now Display', sans-serif !important;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 100%;
+    color: #00000099;
+    letter-spacing: 0%;
+}
+.mobile-notification-download-btn{
+    width: 40px;
+    height: 40px;
+    padding-top: 8px;
+    padding-right: 19px;
+    padding-bottom: 1px;
+    padding-left: 13px;
+    border-radius: 33px;
+    background: #402C9F;
+    color: white;
+    text-align: center;
+}
+.mobilenotificationlist-date{
+    position:absolute;
+    right:12px;
+}
+.event-item.active div .notification-list-date {
+    color: #402C9F !important;
+}
+.event-item.active .latestnotification-list {
+    color: #402C9F !important;
+}
+
+.form-select{
+    max-width: 200px;
+    /* min-width: 120px; */
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    --bs-form-select-bg-img: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%2333333399' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e") !important;
+}
+
+.filter-select{
+    max-width: 200px;
+    min-width: 120px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}

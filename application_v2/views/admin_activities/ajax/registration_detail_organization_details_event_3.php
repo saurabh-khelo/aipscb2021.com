@@ -1,0 +1,1 @@
+<?php echo $this->load->view('admin_activities/ajax/registration_detail_organization_details_event_2',array('details'=>$details),true); ?>

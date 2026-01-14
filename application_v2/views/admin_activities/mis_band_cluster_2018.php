@@ -1,0 +1,128 @@
+<style>
+    #doc_Ready_Not {margin-top: 30px;}
+    .doc_Ready {margin-top: 30px;}
+    /*data-table*/
+    div.dt-buttons {float: right;}
+    td input[type="checkbox"] {cursor: pointer;}
+</style>
+<div id="doc_Ready_Not" class="container text-center">Loading...</div>
+<div class="container mt15 doc_Ready" style="display:none;">
+    <div class="page_card">
+        <div class="row">
+            <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12 text-left">
+                <h4>Select search criteria:</h4>
+            </div>
+            <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12 text-right">
+                <button id="Reset_All" class="btn btn-xs custom_xs plain_red">Reset</button>
+                <a href="<?php echo base_url('mis'); ?>" class="btn btn-xs custom_xs plain_red">Go Back</a>
+                <a href="<?php echo base_url('travel-plan-detail-report?event='.$_GET['event']); ?>" class="btn btn-xs custom_xs plain_red">Download Travel Plan</a>
+            </div>
+        </div>
+        <div class="admin_form">
+            <div class="row">
+                <div class="col-lg-3 col-md-3 col-sm-3 col-xs-12">
+                    <label>Gender</label>
+                    <select name="" id="Search_via_Gender" class="form-control Search_via" placeholder="Select Gender">
+                        <option value="a" selected>All</option>
+                        <option value="m">Male</option>
+                        <option value="f">Female</option>
+                    </select>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-3 col-xs-12">
+                    <label>Tournament</label>
+                    <select name="" id="Search_via_Event" class="form-control Search_via" multiple="" data-placeholder="Select Tournament">
+                        <option value="" selected="">All</option>
+                        <?php
+                        foreach ($evnt_ary as $evnt1 => $evnt2)
+                        {
+                            echo '<option value="'.$evnt1.'">'.$evnt2.'</option>';
+                        }
+                        ?>
+                    </select>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-3 col-xs-12">
+                    <label>State/CPO</label>
+                    <select name="" id="Search_via_StateCPO" class="form-control Search_via" multiple="" data-placeholder="Select State/CPO">
+                        <option value="" selected>All</option>
+                        <?php echo $scpo_html; ?>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="page_card" style="margin-top: 30px;">
+        <h4>Search result:</h4>
+        <div class="row">
+            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 text-info hide" id="Result_Table_loading"></div>
+        </div>
+        <div class="row">
+            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="custom_dtable">
+                    <div class="srch_criteria">
+                        <span id="srch_criteriaSports" style="display:none;">
+                            <div class="site_filters">
+                                <label>Sport&nbsp;-&nbsp;</label>
+                                <i class="SCtext"></i>
+                            </div>
+                        </span>
+                        <span id="srch_criteriaEvent" style="display:none;">
+                            <div class="site_filters">
+                                <label>Tournament&nbsp;-&nbsp;</label>
+                                <i class="SCtext"></i>
+                            </div>
+                        </span>
+                        <span id="srch_criteriaStateCPO" style="display:none;">
+                            <div class="site_filters">
+                                <label>State / CPO &nbsp;-&nbsp;</label>
+                                <i class="SCtext"></i>
+                            </div>
+                        </span>
+                        <span id="srch_criteriaGender" style="display:none;">
+                            <div class="site_filters">
+                                <label>Gender&nbsp;-&nbsp;</label>
+                                <i class="SCtext"></i>
+                            </div>
+                        </span>
+                    </div>
+                    <div id="Result_Table_InThis">
+                        please select at least one option
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="page_card" style="margin: 30px 0px 50px 0px;">
+        <div class="row">
+            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                <div class="row">
+                    <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12 text-left">
+                        <h4>Select Team To Qualify:</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12" id="Qualify_InThis">
+                <div class="row">
+                    <div class="col-lg-3 col-md-3 col-sm-3 col-xs-6">
+                        <select name="Qualify_t" id="Qualify_t" class="form-control input-xs" data-placeholder="Select Team" style="margin:5px;">
+                            <option value=""></option>
+                            <?php echo $scpo_html; ?>
+                        </select>
+                    </div>
+                    <div class="col-lg-3 col-md-3 col-sm-3 col-xs-6 custom_dtable">
+                        <button class="btns btn-sm btn-primarys dt-button" id="Qualify_Players">Qualify for Event</button>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12" style="margin-top:20px;">
+                        <span style="margin:5px;">
+                            <span>NOTE: </span>
+                            <span style="font-weight:normal;">
+                                In order to qualify team's players, select a <b>Team</b> and click on <b>Qualify for Event</b>
+                            </span>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,86 @@
+/* event gallery (if data not found) */
+.no-gallery-message {
+  text-align: center;
+  padding: 60px 20px;
+  font-size: 1.2rem;
+  color: #777;
+  font-style: italic;
+  border: 2px dashed #ccc;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.image-grid {
+  min-height: 300px; /* or adjust based on design */
+  /* display: flex; */
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+/* event gallery (if data not found) end */
+
+@media (max-width: 768px) {
+  .mobile-carousel-wrapper {
+    overflow: hidden;
+    padding: 10px 0;
+    position: relative;
+  }
+
+  .mobile-carousel-track {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    gap: 20px;
+    padding: 10px;
+  }
+
+  .carousel-card {
+    scroll-snap-align: center;
+    flex: 0 0 85%;
+    max-width: 85%;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+  .carousel-card-header img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px 15px 0 0;
+  }
+
+  .carousel-card-content {
+    padding: 10px;
+  }
+
+  /* .sports-button {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    background: #4B2AB4;
+    color: white;
+    font-weight: bold;
+    border-radius: 0 0 15px 15px;
+    text-decoration: none;
+  } */
+
+  .tag {
+    display: inline-block;
+    padding: 3px 7px;
+    border-radius: 4px;
+    font-size: 12px;
+    margin-bottom: 5px;
+  }
+
+  .tag.live { background: #dc3545; color: #fff; }
+  .tag.completed { background: #28a745; color: #fff; }
+  .tag.upcoming { background: #ffc107; color: #000; }
+}
+
+
+/* image-grid img 230px */

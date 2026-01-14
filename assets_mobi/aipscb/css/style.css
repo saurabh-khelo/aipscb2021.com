@@ -1,0 +1,244 @@
+/* Global styles starts from here */
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    vertical-align: baseline;
+    outline: none;
+    font-size-adjust: none;
+    -webkit-text-size-adjust: none;
+    -moz-text-size-adjust: none;
+    -ms-text-size-adjust: none;
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+    -webkit-font-smoothing: antialiased !important;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-transform: translate3d(1, 1, 1);
+    transform: translate3d(1, 1, 1);
+    /*text-rendering: auto;*/
+}
+
+*,
+:after,
+:before {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+html {
+    font-family: 'Open Sans', sans-serif;
+    -ms-text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+    box-sizing: border-box;
+    -ms-overflow-style: scrollbar;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    color: #253858;
+    font-size: 14px;
+    background-color: #fff;
+    overflow-x: hidden !important;
+}
+
+.site_blue {
+    background: #402c9f;
+}
+
+.site_red {
+    background: #b30e24;
+}
+/* Global styles ends here */
+
+/* Css for Individual leader Borad webview starts from here */
+.LdrBrdTiltle {
+    width: 100%;
+    float: left;
+    padding: 15px 0;
+    text-align: center;
+    display: none;
+}
+
+.LdrBrdTiltle h2 {
+    margin: 0;
+    font-size: 22px;
+    width: 100%;
+    color: #fff;
+    line-height: normal;
+    text-transform: capitalize;
+    font-weight: 700;
+}
+
+.wall-bg {
+    background-position: center;
+    padding: 10px 0;
+    width: 100%;
+    float: left;
+    height: 100%;
+}
+
+.t-h {
+    height: auto!important;
+    overflow-x: auto;
+}
+
+.wall_infoDt {
+    width: 100%;
+    float: left;
+    text-align: center;
+    background: #402c9f;
+    padding: 10px;
+    /*border-radius: 4px;*/
+}
+
+.wall_infoDt h1,
+.wall_infoDt h2,
+.wall_infoDt h3 {
+    color: #fff;
+}
+
+.wall_infoDt h1 {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    margin: 0;
+}
+
+.wall_infoDt h2 {
+    margin: 5px 0 10px;
+    font-size: 18px;
+    line-height: 26px;
+    font-weight: 600;
+}
+
+.wall_infoDt h3 {
+    margin: 0 0 10px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.wall_infoDt h4 {
+    color: #000000;
+    font-size: 15px;
+    margin: 0;
+    background: #fff;
+    padding: 10px;
+    /*border-radius: 4px;*/
+    font-weight: 500;
+}
+
+.wall_infoDt h4 p {
+    color: #000000;
+    line-height: 20px;
+    margin: 5px 0 0;
+}
+
+.LdrBrdTble {
+    width: 100%;
+    display: inline-block;
+}
+
+.LdrBrdTble .table-responsive {
+    border: none;
+}
+
+.LdrBrdTble .table-responsive table {
+    background: #fff;
+    margin: 10px 0 0;
+}
+
+.LdrBrdTble .table-striped>tbody>tr:nth-child(odd) {
+    background-color: #f7f7f7;
+}
+
+.LdrBrdTble .table thead tr {
+    background: linear-gradient(45deg, rgb(64, 44, 159) 20%, rgb(179, 14, 36) 100%);
+    background: -webkit-linear-gradient(45deg, rgb(64, 44, 159) 20%, rgb(179, 14, 36) 100%);
+}
+
+.LdrBrdTble .table tr th {
+    border: none;
+    color: #fff;
+    text-transform: uppercase;
+    vertical-align: middle;
+    padding: 12px 10px;
+    text-align: center;
+}
+
+.LdrBrdTble .table tr td {
+    vertical-align: middle;
+    padding: 10px;
+    border-top: 1px solid #f2f2f2;
+    text-align: center;
+}
+
+.LdrBrdTble .table tr th:last-child,
+.LdrBrdTble .table tr td:last-child {
+    text-align: right;
+}
+
+.LdrBrdTble table tbody tr td .btn-info {
+    background: #402c9f;
+    border-color: #402c9f;
+    float: right;
+}
+
+.LdrBrdTble table tbody tr td .btn-info.match_resultdetails {
+    margin-top: 5px;
+}
+
+.LdrBrdTble .table tr td:nth-child(1),
+.LdrBrdTble .table tr th:nth-child(1),
+.LdrBrdTble .table tr td:nth-child(2),
+.LdrBrdTble .table tr th:nth-child(2) {
+    text-align: left;
+}
+/* Css for Individual leader Borad webview ends here */
+
+/* #Start match details modal css by Kumar on May 01, 2019 */
+#match_result_model .modal-header {
+    background: -webkit-linear-gradient(45deg, #402c9f 20%, #b30e24 100%) !important;
+    background: -o-linear-gradient(45deg, #402c9f 20%, #b30e24 100%) !important;
+    background: linear-gradient(45deg, #402c9f 20%, #b30e24 100%) !important;
+}
+
+#match_result_model .score_tag {
+    background: #402c9f !important;
+    border-radius: 0 !important;
+    padding: 10px !important;
+    line-height: inherit !important;
+}
+/* #End match details modal css by Kumar on May 01, 2019 */
+
+/* Responsive Css starts from here */
+@media all and (max-width: 991px) {
+    .container {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+}
+
+@media all and (max-width: 499px) {
+    .cmmntDtls {
+        display: block;
+    }
+
+    .cmmntDtls strong,
+    .cmmntDtls span {
+        display: block;
+    }
+
+    .cmmntDtls strong {
+        margin-bottom: 5px;
+    }
+
+    .cmmntDtls span {
+        font-size: 10px;
+    }
+}
+/* Responsive Css ends here */

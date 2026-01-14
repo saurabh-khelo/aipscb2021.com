@@ -1,0 +1,2564 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+@font-face {
+    font-family: 'Helvetica Now Display';
+    src: url('../fonts/HelveticaNowDisplay-Regular.woff2') format('woff2'),
+        url('../fonts/HelveticaNowDisplay-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    font-family: 'Helvetica Now Display', sans-serif;
+}
+
+/* body {
+   font-family: 'Satoshi', sans-serif; */
+/* font-family: 'Helvetica Now Display', sans-serif; */
+/* overflow-x: hidden; */
+/* } */
+
+/* footer css */
+
+.text-start {
+    align-items: flex-start !important;
+}
+
+.footer {
+    background-color: #232323;
+    color: white;
+    padding: 100px;
+    /* font-family: 'Segoe UI', sans-serif; */
+}
+
+.footer a {
+    color: #ccc;
+    text-decoration: none;
+}
+
+.footer .mt-3 {
+    margin-top: 2rem;
+}
+
+.footer a:hover {
+    color: white;
+    text-decoration: none;
+}
+
+.footer .logo-section img {
+    width: 60px;
+    margin-right: 5px;
+}
+
+.footer .aipscb-title {
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0;
+}
+
+.footer .contact-icon {
+    width: 16px;
+    margin-right: 8px;
+}
+
+.footer .btn-download {
+    background-color: #FFFFFF1A;
+    color: white;
+    border: 1px solid grey;
+    padding: 6px 10px;
+    font-size: 10px;
+    border-radius: 24px;
+    font-weight: 400;
+    display: inline-flex;
+    align-items: center;
+    transition: background-color 0.3s ease;
+}
+
+.footer .btn-download:hover {
+    background-color: #333;
+    color: #ffffff;
+}
+
+.footer .d-flex {
+    gap: 8px;
+}
+
+.footer .footer-text {
+    color: rgba(255, 255, 255, 0.7);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+    letter-spacing: 0px;
+    vertical-align: middle;
+    margin-top: 30px;
+}
+
+.install-app-footer {
+    margin: 30px 0 15px 0;
+}
+
+.footer .footer-title {
+    font-size: 18px;
+    color: #fff;
+    /* margin-top: 50px; */
+}
+
+.footer .row>* {
+    padding-left: 0 !important;
+}
+
+.col-md-2 {
+    width: 19.666667%;
+}
+
+.col-md-4 {
+    width: 30.333333%;
+}
+
+/* medal-tally-section */
+
+.section-medal-wrap {
+    padding: 40px 100px 100px 100px;
+}
+
+.medal-filters {
+    display: flex;
+}
+
+
+/* Header background and text */
+.medal-table-header {
+    background-color: #472F91;
+    /* Deep blue/purple background */
+    color: white;
+}
+
+/* Apply background and styling to each <th> cell */
+.medal-table-header th {
+    /* background-color: #402C9F;
+    color: white;
+    font-weight: 500;
+    padding: 0 12px 10px 12px;
+    text-align: center;
+    vertical-align: middle;
+    border: none; */
+    background-color: #472a91;
+    color: #fff;
+    font-weight: 500;
+    font-size: 16px;
+    padding: 0 12px 10px 12px;
+    border: none;
+    text-align: center;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+.medal-table-header {
+    color: #fff;
+}
+
+/* Rounded corners for first and last header cells */
+.medal-table-header th:first-child {
+    border-top-left-radius: 16px;
+    border-bottom-left-radius: 16px;
+}
+
+.medal-table-header th:last-child {
+    border-top-right-radius: 16px;
+    border-bottom-right-radius: 16px;
+}
+
+
+
+/* Medal icon style */
+.medal-icon {
+    width: 47px;
+    height: auto;
+    vertical-align: middle;
+}
+
+.mb-3 {
+    margin-bottom: 2rem !important;
+}
+
+.custom-medal-box {
+    border-radius: 40px;
+    padding: 40px;
+    border: 1px solid #E4E4E7;
+    box-shadow: 0px 2px 11px rgba(0, 0, 0, 0.05);
+}
+
+.custom-medal-select {
+    padding: 12px 18px 12px 20px;
+    border-radius: 24px;
+    border: 1px solid rgba(51, 51, 51, 0.6);
+    color: rgba(51, 51, 51, 0.5);
+}
+
+/* .refresh-btn .fa-solid {
+    display: none;
+    /* Hide icon inside button 
+} */
+
+.table-export {
+    padding: 12px 18px 12px 20px;
+    border-radius: 24px;
+    border: 1px solid rgba(51, 51, 51, 0.6);
+    background-color: #fff;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1;
+    color: rgba(51, 51, 51, 0.5);
+}
+
+/* Zebra striping for table body */
+.table tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+    /* white */
+}
+
+.table tbody tr:nth-child(even) {
+    background-color: #f5f3fa;
+    /* very light grey/lavender */
+}
+
+/* Total row styling */
+.total-row {
+    background-color: #ffffff;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 38.16px;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+
+}
+
+/* Optional: Add some padding and smooth border radius for table rows */
+.table tbody td {
+    padding: 12px 10px;
+    vertical-align: middle;
+}
+
+.table tbody tr:last-child td:first-child {
+    border-bottom-left-radius: 12px;
+}
+
+.table tbody tr:last-child td:last-child {
+    border-bottom-right-radius: 12px;
+}
+
+
+.table {
+    --bs-table-bg: none !important;
+    --bs-table-color: none !important;
+}
+
+
+/* sport-profile-section */
+
+.sports-container {
+    background: linear-gradient(57.47deg, rgba(63, 44, 156, 0) 51.51%, rgba(63, 43, 157, 0.2) 122.11%);
+    padding: 100px;
+    text-align: left;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section-subtitle {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #D49C49;
+}
+
+.section-header .title-des {
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-bottom: 50px;
+
+}
+
+.section-header .title-mob {
+    display: none;
+}
+
+.sports-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.sports-filters {
+    display: flex;
+    gap: 10px;
+}
+
+.sports-filters-wrapper {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 10px;
+}
+
+.sports-filters {
+    display: flex;
+    gap: 10px;
+    min-width: max-content;
+}
+
+.sports-filter-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 20px;
+    border: 1px solid #00000080;
+    background-color: white;
+    border-radius: 999px;
+    color: #00000080;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.sports-filter-btn.active {
+    color: #000;
+    border-color: #000;
+}
+
+.filter-icon {
+    width: 14px;
+    height: 14px;
+    object-fit: contain;
+}
+
+
+.slider-wrapper {
+    position: relative;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.slider {
+    display: flex;
+    transition: transform 0.3s ease-in-out;
+}
+
+.card {
+    min-width: 100%;
+    box-sizing: border-box;
+}
+
+/* Pagination Dots */
+.dots {
+    display: flex;
+    justify-content: center;
+    margin-top: 16px;
+    gap: 8px;
+}
+
+.dots span {
+    width: 10px;
+    height: 10px;
+    background: #D1D5DB;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.dots span.active {
+    background: #3B82F6;
+}
+
+.sports-dropdown {
+    appearance: none;
+    background-color: #402C9F;
+    color: #fff;
+    padding: 10px 40px 10px 20px;
+    border-radius: 20px;
+    border: none;
+
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1L6 6L11 1' stroke='white' stroke-width='2'/%3E%3C/svg%3E");
+
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+    background-size: 12px;
+
+    font-size: 14px;
+    cursor: pointer;
+
+    max-width: 200px;
+    min-width: 120px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.sport-calender-container {
+    padding: 100px;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 20px;
+    justify-content: center;
+}
+
+.sports-card {
+    width: 350px;
+    background: white;
+    border-radius: 24px;
+    box-shadow: 0px 2px 11px 0px #0000000F;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+    border: 1px solid #E4E4E7B2;
+
+}
+
+.sports-card img {
+    width: 92px;
+    /* height: 60px; */
+    object-fit: contain;
+}
+
+.sports-card-header {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.sports-card-content h3 {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #333333;
+    margin-top: 10px;
+}
+
+.sports-card-content p {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 170%;
+    letter-spacing: 0%;
+    margin-top: 3px;
+    color: #333;
+}
+
+.sports-card-content .sports-tags {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 170%;
+    letter-spacing: 0%;
+    margin-top: 3px;
+    color: #00000080;
+}
+
+.sports-card .tag.live {
+    font-weight: 500;
+    font-size: 10px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    padding: 6px 10px;
+    border-radius: 16px;
+    text-transform: uppercase;
+    color: #FF0000;
+    border: 1px solid #FF0000;
+    background-color: #FF00001A;
+}
+
+.sports-card .tag.completed {
+    font-weight: 500;
+    font-size: 10px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    padding: 6px 10px;
+    border-radius: 16px;
+    text-transform: uppercase;
+    color: #32BA7C;
+    border: 1px solid #32BA7C;
+    background-color: #32BA7C1A;
+}
+
+.sports-card .tag.upcoming {
+    font-weight: 500;
+    font-size: 10px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    padding: 6px 10px;
+    border-radius: 16px;
+    text-transform: uppercase;
+    color: #D49C49;
+    border: 1px solid #D49C49;
+    background-color: #D49C491A;
+}
+
+.sport-profile-block {
+    width: 100%;
+}
+
+.sports-card button {
+    display: flex;
+    background: #402C9F;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.sports-card button a {
+    display: flex;
+    gap: 10px;
+}
+
+.sports-button span {
+    font-size: 18px;
+}
+
+.sports-pagination {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 30px;
+    gap: 10px;
+}
+
+.sports-pagination button {
+    padding: 8px 16px;
+    border: 1px solid #00000080;
+    border-radius: 40px;
+    background: white;
+    color: #000;
+    cursor: pointer;
+    display: flex;
+    gap: 10px;
+    transition: 0.2s;
+}
+
+.sports-pagination button:hover {
+    background-color: #402C9F;
+    color: #fff;
+    border: none;
+}
+
+.sports-pagination button:disabled {
+    color: #00000080;
+    border: 1px solid #0000001A;
+    cursor: not-allowed;
+    opacity: 0.6;
+    background: transparent;
+}
+
+button.page-btn disabled {
+    border: none;
+}
+
+
+
+/* #sports-nextPage {
+    padding: 8px 16px;
+    border: 1px solid #0000001A;
+    border-radius: 40px;
+    background: white;
+    color: #000 !important;
+    cursor: pointer;
+
+} */
+
+
+/* app-downlaod-section */
+.download-app-section {
+    background: linear-gradient(90deg, #201651 0%, #402C9F 100%);
+    position: relative;
+    overflow: hidden;
+    padding: 0 100px;
+    display: flex;
+}
+
+.download-app-row {
+    align-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.install {
+    margin: 30px 0 15px 0;
+    color: #fff;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 130%;
+    letter-spacing: 0%;
+
+}
+
+.bg-waves {
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+    /* opacity: 0.3; */
+    pointer-events: none;
+
+}
+
+
+.app-container {
+    position: relative;
+    padding: 60px 0;
+    z-index: 1;
+    width: 100%;
+    display: flex;
+}
+
+.app-download-left {
+    width: 50%;
+}
+
+.app-download-right {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+}
+
+.app-title {
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    color: #fff;
+}
+
+.app-description {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #FFFFFFE5;
+}
+
+.store-img {
+    height: 50px;
+    transition: transform 0.3s ease;
+}
+
+.store-img:hover {
+    transform: scale(1.05);
+}
+
+.app-preview-img {
+    max-height: 500px;
+    position: relative;
+    z-index: 1;
+}
+
+
+
+/* medals-section */
+.medal-section {
+    background-color: #fff;
+    padding: 20px 100px 100px 100px;
+    text-align: center;
+}
+
+.medal-container {
+    background-color: #fff;
+    border-radius: 24px;
+}
+
+.medal-header {
+    padding: 0;
+}
+
+
+.medal-span {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #D49C49;
+    text-align: center;
+}
+
+
+.m-title {
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-top: 20px;
+    color: #333;
+}
+
+.medal-description {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 170%;
+    letter-spacing: 0px;
+    text-align: center;
+    vertical-align: middle;
+    color: #00000099;
+    margin-top: 20px;
+}
+
+.medal-stats {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.medal-item {
+    text-align: center;
+    padding: 80px 0;
+}
+
+.medal-item img {
+    width: 150px;
+    height: auto;
+}
+
+.medal-count {
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: uppercase;
+    color: #333333;
+    margin-top: 20px;
+}
+
+.medal-label {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #33333399;
+}
+
+.view-more-btn {
+    background-color: #402C9F;
+    color: #fff;
+    padding: 10px 29px;
+    border-radius: 33px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    text-align: center;
+
+}
+
+.view-more-btn:hover {
+    background-color: #2d1f7e;
+}
+
+
+
+/* visual-section */
+
+.event-container {
+    padding: 100px;
+    background: linear-gradient(57.47deg, rgba(63, 44, 156, 0) 28.7%, rgba(63, 43, 157, 0.2) 122.11%);
+    position: relative;
+    z-index: 1;
+}
+
+.section-tag {
+    color: #f2994a;
+    font-weight: 500;
+    text-align: center;
+    font-size: 18px;
+    line-height: 150%;
+    letter-spacing: 0%;
+}
+
+.section-title {
+    color: #333;
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    text-align: center;
+    margin: 10px 0 50px 0;
+}
+
+.filter-buttons {
+    display: flex;
+    justify-content: end;
+    gap: 15px;
+    margin: 30px 0;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-color: #402C9F;
+    color: #fff;
+    padding: 10px 40px 10px 20px;
+    /* Extra right padding */
+    border-radius: 20px;
+    border: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1L6 6L11 1' stroke='white' stroke-width='2'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+    /* Move arrow left */
+    /* background-size: 12px; */
+    font-size: 14px;
+    cursor: pointer;
+
+    max-width: 200px;
+    /* min-width: 120px; */
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+
+}
+
+.no-focus-border:focus {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 16px;
+}
+
+.image-grid-WPFG {
+    margin-top: 60px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 16px;
+}
+
+.image-grid img {
+    width: 100%;
+    height: auto;
+    border-radius: 24px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.image-grid img:hover {
+    transform: scale(1.02);
+}
+
+.img-pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 50px;
+    flex-wrap: wrap;
+    gap: 1rem;
+    font-size: 14px;
+}
+
+.left-selector {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.left-selector select {
+    padding-top: 8px;
+    padding-right: 15px;
+    padding-bottom: 8px;
+    padding-left: 15px;
+    border-radius: 34px;
+    border: 1px solid #ccc;
+}
+
+.pagination-buttons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.page-numbers {
+    display: flex;
+    gap: 8px;
+}
+
+.page-nav {
+    border: none;
+    border-radius: 50%;
+    padding: 8px 14px;
+    background-color: #f1f1f1;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.page-nav-prev,
+.page-nav-next {
+    display: none;
+}
+
+.page-numbers button:hover,
+.page-nav:hover {
+    background-color: #402C9F;
+    color: white;
+}
+
+.page-numbers button.active {
+    background-color: #402C9F;
+    color: white;
+}
+
+/* .img-pagination select {
+    padding: 5px 10px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+} */
+
+.image-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 24px;
+}
+
+.image-item img {
+    width: 100%;
+    height: 230px;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.image-item:hover img {
+    transform: scale(1.02);
+}
+
+.overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 40%;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    border-radius: 0 0 24px 24px;
+}
+
+.image-item:hover .overlay {
+    opacity: 1;
+}
+
+.caption {
+    color: white;
+    position: absolute;
+    bottom: 10px;
+    left: 20px;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+
+.page-nav {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #333333;
+    border: 1px solid #333333;
+    border-radius: 40px;
+    background: none;
+    padding: 8px 16px;
+}
+
+.page-numbers {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.page-numbers button {
+    background: transparent;
+    border: 1px solid #33333380;
+    border-radius: 32px;
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.page-numbers .active {
+    background-color: #4b2aad;
+    color: white;
+    border: none;
+}
+
+
+
+/* sports-enquiry css */
+
+.enquiry-section {
+    background: linear-gradient(90deg, #201651 0%, #402C9F 100%);
+    color: white;
+    padding: 60px 100px !important;
+}
+
+.footer-btn-text {
+    text-decoration: none !important;
+    color: #402C9F !important;
+}
+
+.enquiry-heading {
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    text-align: left;
+
+}
+
+.enquiry-text {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 27px;
+    letter-spacing: 0px;
+    vertical-align: middle;
+}
+
+.btn-light:hover {
+    background-color: #ddd;
+    color: #2b1a6e;
+}
+
+
+/* World-police-section css*/
+.wp-header-img {
+    width: 100%;
+}
+
+.handbook {
+    width: 100%;
+}
+
+.handbook img {
+    width: 100%;
+}
+
+/* medal-tally-section */
+.tally-section {
+    background-color: #fff;
+    padding: 100px;
+}
+
+.tally-text-warning {
+    color: #D49C49 !important;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 150%;
+    letter-spacing: 0%;
+}
+
+.fw-bold {
+    color: #333333;
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 130%;
+    letter-spacing: 0%;
+}
+
+.text-muted {
+    color: #00000099;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 170%;
+    letter-spacing: 0px;
+    vertical-align: middle;
+    margin-bottom: 60px;
+}
+
+.tally-image-card {
+    background-color: #1A3871;
+    /* Dark blue card */
+    border-radius: 20px;
+    display: inline-block;
+}
+
+.wp-medal-item {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.wp-medal-item img {
+    width: 150px;
+}
+
+.tally-image-card img {
+    width: 450px;
+}
+
+.tally-button {
+    background-color: #402C9F;
+    width: 214px;
+    padding-top: 10px;
+    padding-right: 16px;
+    padding-bottom: 10px;
+    padding-left: 21px;
+    display: flex;
+    gap: 11px;
+    align-items: center;
+    border-radius: 25px;
+    color: #fff;
+    justify-content: center;
+
+}
+
+.tally-button span {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.tally-button:hover {
+    background-color: #4726b7;
+    border-color: #4726b7;
+}
+
+.tally-btn i {
+    font-size: 1rem;
+}
+
+.section-event-participation {
+    background: linear-gradient(57.47deg, rgba(63, 44, 156, 0) 51.51%, rgba(63, 43, 157, 0.2) 122.11%), linear-gradient(179.97deg, #402C9F 56.26%, #B3182F 265.44%);
+    padding: 100px;
+}
+
+.event-participation-title {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #D49C49;
+}
+
+.medal-section-filter {
+    display: flex;
+    justify-content: end;
+    padding: 60px 100px 20px 100px;
+}
+
+.event-participation-heading {
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #fff;
+    margin: 10px 0 50px 0;
+}
+
+.event-participation-heading-mob {
+    display: none;
+}
+
+.event-box {
+    gap: 40px;
+    border-radius: 24px;
+    padding: 16px;
+    background-color: #fff;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.05);
+}
+
+.participant-cards {
+    display: none;
+}
+
+.search-filter-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.search-box {
+    position: relative;
+    width: 100%;
+}
+
+.search-icon {
+    position: absolute;
+    top: 50%;
+    left: 16px;
+    transform: translateY(-50%);
+    color: #00000099;
+    font-size: 13px;
+    pointer-events: none;
+}
+
+.event-search-input {
+    width: 100%;
+    padding: 8px 20px 8px 40px !important;
+    /* Space for icon */
+    border-radius: 32px;
+    border: 1px solid #00000033;
+    font-size: 14px;
+    box-shadow: none;
+    outline: none;
+}
+
+
+.form-control {
+    border-radius: 32px !important;
+}
+
+.event-table-header th {
+    background-color: #472a91;
+    color: #fff;
+    vertical-align: middle;
+}
+
+#eventParticipationBody {
+    color: #333;
+    text-align: center;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    background-color: #fff;
+}
+
+#eventParticipationBody td {
+    padding: 10px;
+}
+
+#eventParticipationBody tr:nth-child(even) {
+    background-color: #F4F3FA;
+}
+
+/* #eventParticipationBody tr {
+    border-bottom: 1px solid #eee;
+} */
+
+#eventParticipationBody td {
+    padding: 10px;
+    vertical-align: middle;
+    text-align: center;
+}
+
+#eventParticipationBody img {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 20%;
+}
+
+.select.filter-btn {
+    background-color: #402C9F;
+    color: white;
+}
+
+select.filter-btn option {
+    background: white;
+    color: #333;
+    font-size: 14px;
+    padding: 10px;
+}
+
+select.filter-btn option:hover {
+    background-color: #402C9F;
+    color: white;
+}
+
+/* tender-page-styling */
+
+.tender-card {
+    border-radius: 30px;
+    background: #402C9F0F;
+    padding: 30px;
+    border: 1px solid #402C9F66;
+    margin-bottom: 20px;
+    margin-top: 40px;
+    position: relative;
+}
+
+.status-badge {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.status-open {
+    background-color: #12C144;
+    color: white;
+}
+
+.status-closed {
+    background-color: #E55858;
+    color: white;
+}
+
+.tender-title {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    text-align: left;
+    color: #000;
+}
+
+.tender-decs {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    text-align: left;
+    color: #00000099;
+}
+
+.tender-buttons .btn {
+    font-size: 14px;
+}
+
+.tender-view-btn {
+    background-color: #402C9F;
+    padding-top: 10px;
+    padding-right: 16px;
+    padding-bottom: 10px;
+    padding-left: 21px;
+    gap: 11px;
+    border-radius: 25px;
+    color: #fff;
+    border: none;
+    box-shadow: 0px 6px 18px 0px #402C9F33;
+    text-decoration: none;
+}
+
+.tender-view-btn-mob {
+    display: none;
+}
+
+.tender-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tender-meeting-btn {
+    background-color: #402C9F1F;
+    padding-top: 10px;
+    padding-right: 16px;
+    padding-bottom: 10px;
+    padding-left: 21px;
+    gap: 11px;
+    border-radius: 25px;
+    color: #402C9F;
+    border: 1px solid #402C9F;
+    text-decoration: none;
+}
+
+.tender-meeting-btn-mob {
+    display: none;
+}
+
+.tender-btn-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tender-meta {
+    display: flex;
+}
+
+.tender-meta span {
+    padding: 10px 25px;
+    gap: 10px;
+    font-size: 16px;
+    border-radius: 17px;
+    border-width: 1px;
+    text-align: center;
+    align-content: center;
+    margin: 10px;
+    color: #000;
+    border: 1px solid #00000026;
+    background-color: #0000000A;
+}
+
+#viewMoreBtn {
+    width: 154;
+    height: 41;
+    padding: 10px 16px 10px 21px;
+    gap: 11px;
+    border-radius: 25px;
+    background-color: #402C9F;
+}
+
+.popup-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1050;
+}
+
+.popup-content {
+    background: #fff;
+    padding: 32px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 600px;
+}
+
+.popup-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.popup-header h5 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 120%;
+    letter-spacing: 0%;
+    color: #000413;
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    font-size: 30px;
+    font-weight: 500;
+    cursor: pointer;
+    color: #000413;
+}
+
+.popup-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    /* border-bottom: 1px solid #eee; */
+    padding-bottom: 10px;
+}
+
+.popup-item span {
+
+    color: #000;
+    max-width: 75%;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 0%;
+
+}
+
+.view-btn {
+    background: #402C9F1F;
+    border: 1px solid #402C9F;
+    color: #402C9F;
+    padding: 10px 16px 10px 20px;
+    border-radius: 25px;
+    font-size: 16px;
+    text-decoration: none;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: all 0.3s ease;
+}
+
+.arrow {
+    font-size: 16px;
+    color: #402C9F !important;
+}
+
+.participants-pagination {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+    font-size: 14px;
+}
+
+.participants-pagination-buttons {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.participants-page-numbers {
+    display: flex;
+    gap: 4px;
+}
+
+.page-btn {
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    border: 1px solid #33333380;
+
+}
+
+button.page-btn.active {
+    background-color: #402C9F;
+    color: #fff;
+    border: none;
+}
+
+button.page-btn:hover {
+    background-color: #402C9F;
+    color: #fff;
+    border: none;
+}
+
+button.page-btn.disabled {
+    border-radius: none;
+
+}
+
+#participants-pageSelect {
+    padding: 8px 15px;
+    border-radius: 34px;
+    color: #333333;
+    border: 1px solid #33333380;
+}
+
+.participants-page-nav {
+    padding: 8px 16px;
+    border-radius: 40px;
+    border: 1px solid #333;
+    font-size: 14px;
+}
+
+.participants-page-nav:hover {
+    border: none;
+    color: #fff;
+    background-color: #402C9F;
+}
+
+.event-gallery-section-handbook {
+    padding: 100px;
+}
+
+
+/* Achievement-section */
+.achievers-section {
+    padding: 100px 0 !important;
+    background: linear-gradient(57.47deg, rgba(63, 44, 156, 0) 51.51%, rgba(63, 43, 157, 0.2) 122.11%) !important;
+}
+
+.offcanvas-body {
+    flex-grow: 1;
+    padding: var() var();
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #888 #FFFFFF;
+}
+
+
+.sport-card {
+    position: relative;
+    width: 100%;
+    max-width: 150px;
+    height: 150px;
+    aspect-ratio: 1 / 1;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0px 4px 16px 0px #0000000D;
+    margin: auto;
+}
+
+.sport-card-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.sport-card-label {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 12px 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent);
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    text-align: center;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
+}
+
+.sports-scroll-wrapper {
+    overflow-x: auto;
+    padding-bottom: 10px;
+    width: 100%;
+}
+
+.notification-container {
+    padding: 100px;
+}
+
+.tender-hero {
+    padding: 100px;
+}
+
+.notification-wrapper {
+    padding: 100%;
+}
+
+.form-select {
+    max-width: 200px;
+    /* min-width: 120px; */
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    --bs-form-select-bg-img: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%2333333399' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e") !important;
+}
+
+
+
+@media (max-width: 768px) {
+
+    /* footer-mobile */
+    .footer {
+        background-color: #232323;
+        color: white;
+        padding: 0 20px 20px 20px;
+    }
+
+    .col-md-4 {
+        width: 100%;
+        margin-top: 40px;
+    }
+
+    .col-md-2 {
+        width: 100%;
+        margin-top: 40px;
+    }
+
+    .footer .logo-section {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+
+    .mb-4 {
+        margin-top: 1.5rem;
+    }
+
+    .footer .logo-section h5,
+    .footer .logo-section .btn-download {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+
+    .enquiry-section {
+        padding: 60px 20px !important;
+        text-align: center;
+    }
+
+    .enquiry-heading {
+        text-align: center;
+        font-size: 32px;
+    }
+
+    .enquiry-text {
+        font-size: 16px;
+    }
+
+    .fw-bold {
+        font-size: 24px;
+    }
+
+    .medal-text {
+        font-size: 24px;
+        margin-top: 10px;
+    }
+
+    .app-download-right {
+        display: flex;
+        align-items: center;
+    }
+
+    .text-center {
+        text-align: center;
+        /* display: flex !important; */
+        justify-content: center !important;
+    }
+
+    .page-nav {
+        display: none;
+    }
+
+    .page-nav-prev,
+    .page-nav-next {
+        display: flex;
+        background: transparent;
+        border: 1px solid #33333380;
+        border-radius: 32px;
+        width: 35px;
+        height: 35px;
+        cursor: pointer;
+        font-weight: 600;
+        justify-content: center;
+        align-items: center;
+        transition: background 0.3s;
+    }
+
+    .page-nav-prev:hover,
+    .page-nav-next:hover {
+        background-color: #402C9F;
+        color: white;
+    }
+
+    .left-selector {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        justify-content: center;
+        margin-bottom: 20px;
+    }
+
+    .download-app-section {
+        display: block;
+        padding: 60px 30px;
+    }
+
+    .app-download-left {
+        width: 100%;
+    }
+
+    .app-download-right {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        margin-top: 30px;
+    }
+
+    .pagination-buttons {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        justify-content: center;
+    }
+
+
+    /* sports-prifile-mobile */
+    .sports-filters-wrapper {
+        margin-right: -15px;
+        padding-right: 15px;
+    }
+
+    .section-header .title-des {
+        display: none;
+    }
+
+    .section-header .title-mob {
+        display: block;
+        font-weight: 500;
+        font-size: 24px;
+        line-height: 130%;
+        letter-spacing: 0%;
+        text-align: center;
+        margin-bottom: 50px;
+    }
+
+    .sports-container {
+        padding: 60px 20px;
+    }
+
+    .sports-controls {
+        justify-content: end;
+    }
+
+    .sports-dropdown {
+        margin-top: 10px;
+    }
+
+    .card-grid {
+        display: none;
+    }
+
+    .sport-calender-container {
+        padding: 0;
+    }
+
+    .sports-slider-mobile {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        gap: 1rem;
+        padding: 1rem;
+    }
+
+    .sports-slider-track {
+        display: flex;
+        gap: 1rem;
+    }
+
+    .sports-card {
+        width: 320px;
+        flex: 0 0 auto;
+        scroll-snap-align: start;
+        background: white;
+        border-radius: 16px;
+        padding: 1rem;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .sports-card button {
+        width: 100%;
+    }
+
+    .event-participation-heading {
+        display: none;
+    }
+
+    .event-participation-heading-mob {
+        display: flex;
+        font-weight: 500;
+        font-size: 24px;
+        line-height: 130%;
+        letter-spacing: 0%;
+        text-align: center;
+        color: #fff;
+        margin: 20px 0;
+    }
+
+
+
+    .pagination-dots {
+        display: flex;
+        justify-content: center;
+        margin-top: 10px;
+        gap: 6px;
+    }
+
+    .mobile-sports-scroll-wrapper {
+        overflow-x: auto;
+        padding-bottom: 10px;
+        width: 100%;
+    }
+
+    #mobileSportsContainer {
+        width: max-content;
+        margin: 20px 0;
+    }
+
+    .sport-card {
+        position: relative;
+        width: 100%;
+        max-width: 140px;
+        height: 150px;
+        aspect-ratio: 1 / 1;
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: none;
+        margin: auto;
+    }
+
+    .sport-card-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .sport-card-label {
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+        padding: 12px 0;
+        background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent);
+        color: white;
+        font-size: 16px;
+        font-weight: 500;
+        text-align: center;
+        text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
+    }
+
+
+    /* visual-mobile */
+    .event-container {
+        padding: 60px 20px;
+    }
+
+    .section-title {
+        font-size: 24px;
+        margin-bottom: 50px;
+    }
+
+    .event-gallery-section,
+    .image-grid {
+        padding: 0;
+    }
+
+    .filter-buttons {
+        display: flex;
+        /* flex-direction: column; */
+        align-items: stretch;
+        gap: 10px;
+        margin: 20px 0;
+    }
+
+    .filter-btn {
+        /* width: 100%; */
+        padding-right: 40px;
+        /* ensure arrow stays visible */
+    }
+
+    .filter-select {
+        font-size: 14px;
+        padding-top: 10px !important;
+        padding-bottom: 10px !important;
+
+        max-width: 200px;
+        min-width: 120px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .table-export {
+        font-size: 14px;
+    }
+
+    .image-grid {
+        display: flex;
+        overflow: hidden;
+        scroll-snap-type: x mandatory;
+        overflow-x: scroll;
+        gap: 10;
+        margin-top: 30px;
+    }
+
+    .image-grid>div {
+        scroll-snap-align: start;
+        flex: 0 0 100%;
+    }
+
+    .image-grid img {
+        width: 100%;
+        height: 230px;
+        border-radius: 16px;
+        object-fit: cover;
+    }
+
+    .img-pagination {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .carousel-dots {
+        display: flex;
+        justify-content: center;
+        margin-top: 1rem;
+    }
+
+    .carousel-dots span {
+        height: 10px;
+        width: 10px;
+        margin: 0 4px;
+        background-color: #bbb;
+        border-radius: 50%;
+        display: inline-block;
+        cursor: pointer;
+    }
+
+    .carousel-dots span.active {
+        background-color: #717171;
+    }
+
+    .event-gallery-section-handbook {
+        padding: 40px 20px;
+    }
+
+    /* medal-mobile */
+    .medal-section {
+        padding: 60px 20px;
+    }
+
+    .medal-filters {
+        display: none;
+    }
+
+    .section-medal-wrap {
+        padding: 0 0 40px 0;
+    }
+
+    .medal-icon {
+        width: 27px;
+        vertical-align: top;
+    }
+
+    .medal-switches {
+        display: flex;
+        gap: 8px;
+    }
+
+    .refresh-btn {
+        width: 40px;
+        height: 40px;
+        padding: 0;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .refresh-btn span {
+        display: none;
+        /* Hide text inside button */
+    }
+
+    .table tbody td {
+        font-size: 12px;
+    }
+
+    .medal-table-header th {
+        font-size: 12px;
+        padding: 0 10px 10px 10px;
+    }
+
+    .custom-medal-box {
+        gap: 16px;
+        margin-top: 60px;
+        border-width: 1px;
+        padding: 16px;
+        border: 1px solid #E4E4E780;
+        box-shadow: 0px 2px 11px 0px #0000000D;
+        border-radius: 10px;
+    }
+
+    .medal-header {
+        padding: 0;
+    }
+
+    .m-title {
+        font-size: 24px;
+        margin: 12px 0 50px 0;
+        line-height: 1.3;
+    }
+
+    .medal-span {
+        font-size: 18px;
+    }
+
+    .medal-description {
+        font-size: 14px;
+        margin-top: 10px;
+    }
+
+    .medal-stats {
+        flex-direction: row;
+        justify-content: space-between;
+        margin-top: 24px;
+        gap: 10px;
+    }
+
+    .medal-item {
+        padding: 0;
+        width: 90px;
+    }
+
+    .medal-item img {
+        width: 76px;
+        height: auto;
+    }
+
+    .medal-count {
+        font-size: 20px;
+        margin-top: 8px;
+    }
+
+    .medal-label {
+        font-size: 14px;
+    }
+
+    .view-more-btn {
+        font-size: 13px;
+        padding: 8px 20px;
+    }
+
+    .medal-description,
+    .medal-footer {
+        display: none;
+    }
+
+    .app-container {
+        padding: 0;
+    }
+
+    .app-title {
+        font-size: 24px;
+    }
+
+    .app-description {
+        font-size: 16px;
+    }
+
+    .wp-medal-item img {
+        width: 76px;
+    }
+
+    .wp-medal-item {
+        padding: 10px 0;
+    }
+
+    .section-event-participation {
+        padding: 60px 20px;
+    }
+
+    .medal-section-filter {
+        display: flex;
+        justify-content: center;
+        /* padding: 100px 100px 0 100px; */
+    }
+
+    .event-participation-heading {
+        font-size: 24px;
+    }
+
+    .search-filter-wrapper {
+        display: block;
+        text-align: right;
+    }
+
+    #Filterevent {
+        margin-top: 20px;
+    }
+
+    .search-box {
+        position: relative;
+        width: 100%;
+        border-bottom: 2px solid #0000001A;
+        /* padding-bottom: 15px; */
+        display: flex;
+        align-items: center;
+    }
+
+    .table-responsive {
+        display: none;
+    }
+
+    .participant-cards {
+        display: block;
+        margin-top: 40px;
+    }
+
+    .participant-header {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 8px;
+        margin-top: 30px;
+    }
+
+    .participant-header img {
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+    .participant-name {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        color: #333;
+        max-width: 170px;
+    }
+
+    .participant-event {
+        font-size: 12px;
+        color: #402C9F;
+        background: #402C9F1A;
+        border-radius: 16px;
+        padding: 4px 12px;
+        display: inline-block;
+        margin-top: 4px;
+        border: 1px solid #402C9F33;
+    }
+
+    .medals {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 12px;
+        text-align: center;
+        background-color: #402C9F0d;
+        justify-content: space-between;
+        padding-right: 10px 32px;
+        border-radius: 12px;
+        padding-bottom: 16px;
+    }
+
+    .medals div {
+        flex: 1;
+        font-weight: 700;
+        font-size: 16px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        color: #333333;
+    }
+
+    .medals img {
+        width: 40px;
+        display: block;
+        margin: 0 auto 4px;
+        margin-bottom: 15px;
+    }
+
+    .participant-details {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .pagination-controls {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+
+    .tender-hero {
+        padding: 40px 20px !important;
+    }
+
+    .tender-section {
+        width: 100%;
+        padding: 0;
+    }
+
+    .tender-btn-section {
+        flex-direction: column-reverse;
+    }
+
+    .tender-card {
+        padding: 20px;
+        margin-top: 20px;
+        box-shadow: 0px 2px 11px 0px #0000000F;
+    }
+
+    .status-badge {
+        top: 20px;
+        left: 20px;
+    }
+
+    .tender-title {
+        font-size: 16px;
+    }
+
+    .tender-decs {
+        font-size: 14px;
+    }
+
+    .tender-meta span {
+        padding: 10px 20px;
+        font-size: 12px;
+        line-height: 1.4;
+    }
+
+    .tender-view-btn-mob {
+        display: block;
+        font-size: 14px;
+        background-color: #402C9F;
+        padding: 10px;
+        gap: 11px;
+        border-radius: 25px;
+        color: #fff;
+        border: none;
+        box-shadow: 0px 6px 18px 0px #402C9F33;
+        text-decoration: none;
+    }
+
+    .popup-trigger {
+        display: flex;
+    }
+
+    .tender-view-btn {
+        display: none;
+    }
+
+    .tender-meeting-btn {
+        display: none;
+    }
+
+    .tender-meeting-btn-mob {
+        font-size: 14px;
+        display: block;
+        background-color: #402C9F1F;
+        padding: 10px;
+        gap: 11px;
+        border-radius: 25px;
+        color: #402C9F;
+        border: 1px solid #402C9F;
+        text-decoration: none;
+    }
+
+    .tender-meta {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        /* Two columns */
+        /* gap: 10px 30px; */
+        /* vertical and horizontal spacing */
+        margin-top: 15px;
+        margin-bottom: 40px;
+    }
+
+    /* .row>* {
+        padding: 0 !important;
+    } */
+
+    .popup-item {
+        text-align: left;
+    }
+
+    .view-btn {
+        padding: 12px;
+        font-size: 15px;
+    }
+
+    .tender-buttons {
+        width: 100%;
+    }
+
+    .participants-pagination {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        overflow: scroll;
+    }
+
+    .participants-pagination-buttons {
+        display: flex;
+        margin: 20px 0;
+    }
+
+    .participants-page-nav {
+        display: none;
+    }
+
+    .event-search-input {
+        margin-bottom: 15px;
+    }
+
+    .search-icon {
+        position: absolute;
+        top: auto;
+    }
+
+    .notification-container {
+        width: 100%;
+        padding: 40px 0;
+    }
+
+    .book_container {
+        padding-top: 0;
+    }
+
+
+    /* .hero-section{
+        font-size: 32px;
+    } */
+}
+
+@media (min-width: 768px) {
+    .sports-slider-mobile {
+        display: none;
+    }
+
+    .sports-slider-track {
+        display: flex;
+        gap: 1rem;
+    }
+
+    .card-grid {
+        display: grid;
+        /* grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); */
+        gap: 1rem;
+    }
+
+}
+
+@media (max-width: 767px) {
+    .sports-pagination {
+        display: none;
+    }
+
+    .tally-section {
+        padding: 40px 30px;
+    }
+
+    .text-muted {
+        margin-bottom: 40px;
+    }
+
+    .tally-image-card,
+    .tally-image-card img {
+        width: 100%;
+    }
+}
+
+.collapse {
+    visibility: visible !important;
+}
+
+@media (min-width: 1700px) {
+    .card-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(365px, 1fr));
+        gap: 1rem;
+        justify-items: start;
+    }
+
+    .sports-card {
+        /* width: 450px;
+        height: 220px; */
+        max-height: 300px;
+    }
+
+    .image-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(365px, 1fr));
+        gap: 1rem;
+        justify-items: start;
+    }
+
+    .image-item img {
+        width: 450px;
+        height: 350px;
+    }
+}
+
+@media (min-width: 1794px) {
+    .image-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(390px, 1fr));
+        gap: 1rem;
+        justify-items: start;
+    }
+
+    .image-item img {
+        width: 500px;
+        height: 220px;
+    }
+}
+
+@media (min-width: 1280px) {
+    .image-grid {
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    }
+
+    .image-item img {
+        max-height: 300px;
+    }
+}
+
+@media (min-width: 1600px) {
+    .image-grid {
+        grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+    }
+
+    .image-item img {
+        height: 260px;
+    }
+}
+
+@media (min-width: 1800px) {
+    .card-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(413px, 1fr));
+        gap: 1rem;
+        justify-items: start;
+    }
+
+    .sports-card {
+        width: 500px;
+        height: 220px;
+    }
+
+    .image-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(413px, 1fr));
+        gap: 1rem;
+        justify-items: start;
+    }
+
+    .image-item img {
+        width: 500px;
+        height: 220px;
+    }
+}
+
+@media (min-width: 1900px) {
+    .card-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(550px, 1fr));
+        gap: 1rem;
+        justify-items: start;
+    }
+
+    .sports-card {
+        width: 550px;
+        height: 220px;
+    }
+
+    .image-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(550px, 1fr));
+        gap: 1rem;
+        justify-items: start;
+    }
+
+    .image-item img {
+        width: 550px;
+        height: 220px;
+    }
+}

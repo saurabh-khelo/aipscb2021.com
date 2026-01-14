@@ -1,0 +1,219 @@
+<style>
+    #doc_Ready_Not {margin-top: 30px;}
+    .doc_Ready {margin-top: 30px;}
+    /*data-table*/
+    div.dt-buttons {float: right;}
+    td input[type="checkbox"] {cursor: pointer;}
+</style>
+<div id="doc_Ready_Not" class="container text-center">Loading...</div>
+<div class="container mt15 doc_Ready" style="display:none;">
+
+    <div class="page_card">
+        <div class="row">
+            <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12 text-left">
+                <h4>Select search criteria:</h4>
+            </div>
+            <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12 text-right">
+                <button id="Reset_All" class="btn btn-xs custom_xs plain_red">Reset</button>
+                <a href="<?php echo base_url('mis'); ?>" class="btn btn-xs custom_xs plain_red">Go Back</a>
+                <a href="<?php echo base_url('event-wise-detail-report?event='.$_GET['event']); ?>" class="btn btn-xs custom_xs plain_red">Event Wise Report</a>
+                <!-- <a href="<?php //echo base_url('travel-plan-detail-report?event='.$_GET['event']); ?>" class="btn btn-xs custom_xs plain_red">Download Travel Plan</a> -->
+            </div>
+        </div>
+    <div class="page_card m-t30">
+
+        <div class="admin_form">
+            <div class="row">
+                <div class="col-lg-3 col-md-3 col-sm-3 col-xs-12">
+                    <label>Gender</label>
+                    <select name="" id="Search_via_Gender" class="form-control Search_via" placeholder="Select Gender">
+                        <option value="a" selected>All</option>
+                        <option value="m">Male</option>
+                        <option value="f">Female</option>
+                    </select>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-3 col-xs-12">
+                    <label>Sport</label>
+                    <select name="" id="Search_via_EventSports" class="form-control Search_via" data-placeholder="Select Sport">
+                        <option value=""></option>
+                        <?php
+                        foreach ($evnt_ary as $evnt_key => $evnt_name)
+                        {
+                            echo '<option value="'.$evnt_key.'">'.ucfirst($evnt_name).'</option>';
+                        }
+                        ?>
+                    </select>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-3 col-xs-12">
+                    <label>Tournament Category</label>
+                    <select name="" id="Search_via_Event" class="form-control Search_via" multiple="" data-placeholder="Select Tournament Category" disabled=""></select>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-3 col-xs-12">
+                    <label>State/CPO</label>
+                    <select name="" id="Search_via_StateCPO" class="form-control Search_via" multiple="" data-placeholder="Select State/CPO">
+                        <option value="" selected>All</option>
+                        <?php echo $scpo_html; ?>
+                    </select>
+                </div>
+                <?php
+                if ($this->tank_auth->get_admin_access_role() == 'eo')
+                {
+                    ?>
+                    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 m-t15">
+                        <div class="switch_panel">
+                            <ul class="list-inline">
+                                <li>
+                                    <div class="switch_time flex_grow_0">
+                                        <span class="switch switch_label" data-chkbox="q_or_p">Show Qualified players to create Leader Board.</span>
+                                        <span class="switch-time" data-chkbox="q_or_p"></span>
+                                    </div>
+                                     <div class="checkbox-group-switch">
+                                        <label class="flpCrcleBox" for="q_or_p">
+                                            <input type="checkbox" id="q_or_p" >
+                                            <span class="switch"></span>
+                                            <span class="toggle"></span>
+                                        </label>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <?php
+                }
+                ?>
+            </div>
+        </div>
+    </div>
+
+    <div class="page_card m-t30">
+        <h4>Search result:</h4>
+        <div class="w_100 text-info hide" id="Result_Table_loading"></div>
+
+        <div class="w_100">
+            <div class="custom_dtable">
+                <div class="srch_criteria">
+                    <span id="srch_criteriaGender" style="display:none;">
+                        <div class="site_filters">
+                            <label>Gender&nbsp;-&nbsp;</label>
+                            <i class="SCtext"></i>
+                        </div>
+                    </span>
+                    <span id="srch_criteriaEventSports" style="display:none;">
+                        <div class="site_filters">
+                            <label>Sport&nbsp;-&nbsp;</label>
+                            <i class="SCtext"></i>
+                        </div>
+                    </span>
+                    <span id="srch_criteriaEvent" style="display:none;">
+                        <div class="site_filters">
+                            <label>Tournament&nbsp;-&nbsp;</label>
+                            <i class="SCtext"></i>
+                        </div>
+                    </span>
+                    <span id="srch_criteriaEventCategory" style="display:none;">
+                        <div class="site_filters">
+                            <label>Category&nbsp;-&nbsp;</label>
+                            <i class="SCtext"></i>
+                        </div>
+                    </span>
+                    <span id="srch_criteriaStateCPO" style="display:none;">
+                        <div class="site_filters">
+                            <label>State / CPO &nbsp;-&nbsp;</label>
+                            <i class="SCtext"></i>
+                        </div>
+                    </span>
+                </div>
+                <div id="Result_Table_InThis">
+                    please select at least one option
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="page_card m-t30 m-b-t50">
+        <div class="w_100">
+            <div id="Qualify_InThis">
+                <h4>Select Qualifying criteria:</h4>
+                <div class="row">
+                    <div class="col-lg-3 col-md-3 col-sm-3 col-xs-6">
+                        <select name="" id="Qualify_Players_g" class="form-control input-xs" data-placeholder="Select Gender" style="margin:5px;">
+                            <option value=""></option>
+                            <option value="1">Male</option>
+                            <option value="2">Female</option>
+                        </select>
+                    </div>
+                    <div class="col-lg-3 col-md-3 col-sm-3 col-xs-6">
+                        <select name="" id="Qualify_Players_tm" class="form-control input-xs" data-placeholder="Select Sport" style="margin:5px;">
+                            <option value=""></option>
+                            <?php
+                            foreach ($evnt_ary as $evnt_key => $evnt_name)
+                            {
+                                echo '<option value="'.$evnt_key.'">'.ucfirst($evnt_name).'</option>';
+                            }
+                            ?>
+                        </select>
+                    </div>
+                    <div class="col-lg-3 col-md-3 col-sm-3 col-xs-6">
+                        <select name="" id="Qualify_Players_tm_ct" class="form-control input-xs" data-placeholder="Select Tournament Category" style="margin:5px;"></select>
+                    </div>
+                    <div class="col-lg-3 col-md-3 col-sm-3 col-xs-6" id="Qualify_Players_tm_team_box" style="display:none;">
+                        <select name="" id="Qualify_Players_tm_team" class="form-control input-xs" data-placeholder="Select Team" style="margin:5px;">
+                            <option value=""></option>
+                            <?php echo $scpo_html; ?>
+                        </select>
+                    </div>
+                </div>
+                <div class="row m-t10 m-b-t10">
+                    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                        <span class="custom_checkbox">
+                            <input type="checkbox" class="QlfyAll">
+                            <label>Select All Players</label>
+                        </span>
+                    </div>
+                </div>
+                <div class="row m-t10 m-b-t10">
+                    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 custom_dtable">
+                        <button class="btns btn-sm btn-primarys dt-button" id="Qualify_Players" disabled style="margin:5px;">Qualify for Event</button>
+                    </div>
+                </div>
+                <span style="margin:5px;">
+                    <span>NOTE: </span>
+                    <span style="font-weight:normal;">
+                        In order to Qualify Players,
+                        please select.
+                        <b>Gender</b> and
+                        <b>Tournament</b> and their
+                        <b>Category</b>
+                    </span>
+                </span>
+            </div>
+        </div>
+        <?php
+            if ($this->tank_auth->get_admin_access_role() == 'eo')
+            {
+                ?>
+                <div id="lb_forge" style="display: none;">
+                    <h4>Create Leader Board:</h4>
+                    <div class="row">
+                        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                            <span style="font-weight:normal;">
+                                <b>NOTE: </b> Players with status Qualified/Participated in Event can be added in Leader Board
+                            </span>
+                        </div>
+                        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 m-t15">
+                            <span class="custom_checkbox">
+                                <input type="checkbox" id="q_or_p_sall" disabled="">
+                                <label>Select All Players</label>
+                            </span>
+                        </div>
+                        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 custom_dtable m-t15">
+                            <button class="btns btn-sm btn-primarys dt-button" id="create_lb" disabled>Create Leader Board</button>
+                        </div>
+
+                    </div>
+                </div>
+                <?php
+            }
+        ?>
+    </div>
+</div>

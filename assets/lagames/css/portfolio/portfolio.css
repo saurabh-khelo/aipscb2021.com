@@ -1,0 +1,337 @@
+* {
+    border: 0;
+    font-size: 100%;
+    vertical-align: baseline;
+    outline: none;
+    font-size-adjust: none;
+    -webkit-text-size-adjust: none;
+    -moz-text-size-adjust: none;
+    -ms-text-size-adjust: none;
+    -webkit-tap-highlight-color: rgba(0,0,0,0);
+    -webkit-font-smoothing: antialiased!important;
+    -webkit-transform: translate3d(1,1,1);
+    transform: translate3d(1,1,1);
+    text-rendering: auto;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+:after,
+:before {
+    box-sizing: border-box;
+}
+
+html {
+    font-family: 'Lato', sans-serif;
+    -ms-text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+    box-sizing: border-box;
+    -ms-overflow-style: scrollbar;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    color: #323232;
+    background-color: #fff;
+    overflow-x: hidden !important;
+}
+
+img {
+    display: inline-block;
+    max-width: 100%;
+    height: auto;
+}
+
+.mCSB_inside > .mCSB_container {
+    margin-right: 15px !important;
+}
+/* Css for banner video and logo starts from here */
+.portFront {
+    width: 100%;
+    float: left;
+    position: relative;
+}
+
+.portLogo {
+    position: absolute;
+    z-index: 9;
+    left: 0;
+    top: 0;
+    padding: 3rem;
+}
+
+.portLogo a {
+    max-height: 100px;
+    overflow: hidden;
+    display: inline-block;
+}
+
+.portLogo a img {
+    max-height: 80px;
+}
+/* Css for banner video and logo ends here */
+
+#gme_scroll ul {
+	padding: 65px 0;
+	margin: 0;
+}
+
+#gme_scroll ul li {
+	padding-bottom: 5px;
+}
+
+#gme_scroll ul li a {
+	text-decoration: none;
+	color: #fff;
+	font-size: 14px;
+	font-weight: bold;
+}
+
+#incentives .mCSB_inside > .mCSB_container {
+	margin-right: 15px !important;
+}
+
+#cricket-schedule .mCSB_inside > .mCSB_container {
+	margin-right: 15px !important;	
+}
+
+.lp_bnner {
+	width: 100%;
+	float: left;
+	margin-bottom: 50px;
+	position: relative;
+}
+
+.lp_bnner a {
+	overflow-y: hidden;
+	max-height: 500px;
+	display: block;
+	vertical-align: middle;
+	text-align: center;
+}
+
+.lp_bnner a img {
+	display: inline-block !important;
+	width: 100%;
+}
+
+.lp_pgntn {
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	padding: 0 50px;
+}
+
+.lp_pgntn h2 {
+	font-size: 60px;
+	font-weight: bold;
+	color: #fff;
+}
+
+.lp_ctgry {
+	width: 100%;
+	float: left;
+	padding-bottom: 25px;
+}
+
+.lp_ctgry h1 {
+	font-size: 40px;
+	font-weight: bold;
+	color: #555;
+	margin: 0;
+}
+
+.lp_prfile {
+	width: 100%;
+	float: left;
+	padding: 15px;
+	box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.14), 0 3px 1px -2px rgba(0, 0, 0, 0.2), 0 1px 5px 0 rgba(0, 0, 0, 0.12);
+	-webkit-box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.14), 0 3px 1px -2px rgba(0, 0, 0, 0.2), 0 1px 5px 0 rgba(0, 0, 0, 0.12);
+	-moz-box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.14), 0 3px 1px -2px rgba(0, 0, 0, 0.2), 0 1px 5px 0 rgba(0, 0, 0, 0.12);
+	-ms-box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.14), 0 3px 1px -2px rgba(0, 0, 0, 0.2), 0 1px 5px 0 rgba(0, 0, 0, 0.12);
+	-o-box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.14), 0 3px 1px -2px rgba(0, 0, 0, 0.2), 0 1px 5px 0 rgba(0, 0, 0, 0.12); 
+}
+
+.prfl_pic {
+	width: 100%;
+	float: left;
+	padding-bottom: 15px;
+	text-align: center;
+}
+
+.prfl_pic img {
+	width: 150px;
+	height: 150px;
+}
+
+.prfl_pic span {
+	display: block;
+	text-align: center;
+	font-size: 16px;
+	color: #555;
+	font-weight: bold;
+	padding: 5px 0 10px; 
+}
+
+.prfl_dtls {
+	width: 100%;
+	float: left;
+}
+
+.prfl_dtls p {
+	width: 100%;
+	float: left;
+	font-size: 14px;
+	color: #555;
+}
+
+.prfl_dtls p strong {
+	display: inline-block;
+}
+
+.prfl_dtls p span {
+	display: inline-block;
+}
+
+.stats_tble thead tr th,
+.stats_tble tbody tr td {
+	vertical-align: middle !important;
+}
+
+.ldr_btn {
+	width: 100%;
+	float: left;
+	padding: 35px 0;
+}
+
+.ldr_btn a {
+	background: transparent;
+	border: 2px solid #fff;
+	color: #fff;
+	border-radius: 0;
+	text-decoration: none !important;
+	transition: 0.3s all ease-in-out;
+	-webkit-transition: 0.3s all ease-in-out;
+	-moz-transition: 0.3s all ease-in-out;
+	-o-transition: 0.3s all ease-in-out;
+	-ms-transition: 0.3s all ease-in-out;
+}
+
+.ldr_btn a:hover,
+.ldr_btn a:focus,
+.ldr_btn a:active {
+	background: #fff;
+	border: 2px solid transparent;
+	outline: none;
+	color: #555;
+}
+
+@media all and (max-width: 991px) {
+	.lp_prfile {
+		margin-bottom: 15px;
+	}
+}
+
+.team_logo {
+    text-align: center;
+    background: #64b5f6;
+}
+
+.tmLogo_div {
+    width: 100%;
+    float: left;
+    text-align: center;
+    padding: 15px 0;
+}
+
+.tmLogo_div img {
+    display: inline-block;
+}
+
+/* player js controls customization */
+.plyr__controls button svg {
+	fill: #d49d43;
+}
+.plyr__volume[type=range]::-webkit-slider-runnable-track {
+    height: 4px;
+    background: #d49d43;
+    border: 0;
+}
+
+.plyr__volume[type=range]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    margin-top: -3px;
+    height: 10px;
+    width: 10px;
+    background: #d49d43;
+    border: 0;
+    border-radius: 100%;
+    transition: background .3s ease;
+    cursor: ew-resize
+}
+.plyr__volume[type=range]::-moz-range-thumb {
+    height: 10px;
+    width: 10px;
+    background: #d49d43;
+    border: 0;
+    border-radius: 100%;
+    transition: background .3s ease;
+    cursor: ew-resize
+}
+
+.plyr__volume[type=range]::-ms-track {
+    height: 4px;
+    background: 0 0;
+    border-color: transparent;
+    border-width: 3px 0;
+    color: transparent
+}
+
+.plyr__volume[type=range]::-ms-fill-lower,
+.plyr__volume[type=range]::-ms-fill-upper {
+    height: 4px;
+    background: #fff;
+    border: 0;
+}
+
+.plyr__volume[type=range]::-ms-thumb {
+    height: 10px;
+    width: 10px;
+    background: #d49d43;
+    border: 0;
+    border-radius: 100%;
+    transition: background .3s ease;
+    cursor: ew-resize;
+}
+
+.plyr__volume[type=range]:focus::-webkit-slider-thumb {
+    background: #fff;
+    border: 2px solid #d49d43;
+}
+
+.plyr__volume[type=range]:focus::-moz-range-thumb {
+    background: #fff;
+    border: 2px solid #d49d43;
+}
+
+.plyr__volume[type=range]:focus::-ms-thumb {
+    background: #fff;
+    border: 2px solid #d49d43;
+}
+
+.plyr__progress--played[value] {
+    z-index: 2;
+    color: #1565C0;
+}
+
+.plyr__progress--buffer[value] {
+    color: rgba(66, 165, 245, .5)
+}
+/* **ends** */
+
+.pgeSliders a img {
+    min-height: 200px;
+    max-height: 400px;
+}

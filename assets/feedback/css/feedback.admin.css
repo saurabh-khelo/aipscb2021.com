@@ -1,0 +1,1466 @@
+/* #Global Styles */
+.justify_content_end {
+    -webkit-box-pack: flex-end;
+    -ms-flex-pack: flex-end;
+    justify-content: flex-end;
+}
+
+.justify_space_between {
+    -webkit-box-pack: justify;
+    -ms-flex-pack: space-between;
+    justify-content: space-between;
+}
+
+@media all and (max-width: 767px) {
+    .justify_space_between {
+        -webkit-box-pack: center;
+        -ms-flex-pack: center;
+        justify-content: center;
+    }    
+}
+
+.align_items_center {
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+}
+
+.header_btn {
+    color: #fff;
+    font-size: 12px;
+    padding: 6px 10px;
+    height: auto;
+    line-height: 1.5;
+    border-radius: 3px;
+    letter-spacing: normal;
+}
+
+.d_flex {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+}
+
+.p_relative {
+    position: relative;
+}
+
+.flow_hidden {
+    overflow: hidden;
+}
+
+.display_inline {
+    display: inline-block !important;
+}
+
+#Dialog_exampleModal .modal-content {
+    border: 1px solid transparent !important;
+}
+
+.table-striped>tbody>tr:nth-of-type(odd) {
+    background-color: #f7f8fa;
+}
+/* #Global Styles ends */
+
+/* #Start custom bootstrap buttons */
+.label_custom {
+    color: #fff !important;
+    letter-spacing: 0.3px;
+    display: inline-block;
+    text-transform: none;
+    transition: 0.3s all ease;
+    -webkit-transition: 0.3s all ease;
+    border: none !important;
+    border-radius: 2px !important;
+    padding: 3px 6px !important;
+    font-size: 10px !important;
+    line-height: 14px !important;
+    text-transform: capitalize !important;
+}
+
+.label_primary {
+    background-color: #007bff;
+}
+
+.label_success {
+    background-color: #28a745;
+}
+
+.label_info {
+    background-color: #17a2b8;
+}
+
+.label_warning {
+    background-color: #ffc107;
+}
+
+.label_danger {
+    background-color: #dc3545;
+}
+
+.big_btn_custom {
+    color: #fff;
+    display: block;
+    text-transform: none;
+    transition: 0.3s all ease;
+    -webkit-transition: 0.3s all ease;
+    border-radius: 2px;
+    padding: 16px 20px;
+    font-size: 16px;
+    text-decoration: none !important;
+}
+
+.big_btn_custom:hover {
+   color: #fff;
+}
+
+.big_btn_primary {
+    background-color: #007bff;
+}
+
+.big_btn_success {
+    background-color: #28a745;
+}
+
+.big_btn_info {
+    background-color: #17a2b8;
+}
+
+.big_btn_warning {
+    background-color: #ffc107;
+}
+
+.big_btn_danger {
+    background-color: #dc3545;
+}
+/* #End custom bootstrap buttons */
+
+/* #Start Feedback form Big buttons css */
+.feedback_form_buttns {
+    width: 100%;
+    display: inline-block;
+    padding: 10px 0 10px 10px;
+}
+
+.feedback_form_buttns ul {
+    margin: 0;
+    padding: 0;
+}
+
+.feedback_form_buttns ul li {
+    width: 100%;
+}
+
+.feedback_form_buttns ul li:not(:last-child) {
+    margin-bottom: 20px;
+}
+
+.feedback_form_buttns ul li a {
+    width: 100%;
+    border-radius: 3px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: space-between;
+    justify-content: space-between;
+    border: 2px solid transparent;
+}
+
+.feedback_form_buttns ul li a span {
+    width: 50px;
+    height: 50px;
+    border-radius: 100%;
+    font-weight: 600;
+    background: #fff;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    transition: 0.3s all ease;
+    -webkit-transition: 0.3s all ease;
+}
+
+.feedback_form_buttns ul li a span[text-color="green"] {
+    color: #5cb85c;
+}
+
+.feedback_form_buttns ul li a span[text-color="yellow"] {
+    color: #f0ad4e;
+}
+
+.feedback_form_buttns ul li a span[text-color="red"] {
+    color: #d9534f;
+}
+
+.feedback_form_buttns ul li a strong {
+    font-weight: 600;
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+
+.feedback_form_buttns ul li a.big_btn_danger:hover {
+    background: #fff;
+    color: #dc3545;
+    border: 2px solid #dc3545;
+}
+
+.feedback_form_buttns ul li a.big_btn_warning:hover {
+    background: #fff;
+    color: #ffc107;
+    border: 2px solid #ffc107;
+}
+
+.feedback_form_buttns ul li a.big_btn_success:hover {
+    background: #fff;
+    color: #28a745;
+    border: 2px solid #28a745;
+}
+
+.feedback_form_buttns ul li a:hover span[text-color="green"] {
+    color: #fff;
+    background: #28a745;
+}
+
+.feedback_form_buttns ul li a:hover span[text-color="yellow"] {
+    color: #fff;
+    background: #ffc107;
+}
+
+.feedback_form_buttns ul li a:hover span[text-color="red"] {
+    color: #fff;
+    background: #dc3545;
+}
+/* #End Feedback form Big buttons css */
+
+.text_purpule {
+    color: #402c9f;
+    font-style: normal !important;
+    text-decoration: none !important;
+    display: block;
+}
+
+/* .page_header {
+    width: 100%;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: space-between;
+    justify-content: space-between;
+    padding: 15px 20px;
+    border-radius: 3px;
+    background-color: #fff;
+    box-shadow: 0px 0px 13px 0px rgba(82, 63, 105, 0.1);
+    -webkit-box-shadow: 0px 0px 13px 0px rgba(82, 63, 105, 0.1);
+    -moz-box-shadow: 0px 0px 13px 0px rgba(82, 63, 105, 0.1);
+    -o-box-shadow: 0px 0px 13px 0px rgba(82, 63, 105, 0.1);
+    -ms-box-shadow: 0px 0px 13px 0px rgba(82, 63, 105, 0.1);
+} */
+
+.page_header h4 {
+    font-size: 18px;
+    color: #c49716;
+    margin: 5px 0;
+}
+
+.form_header {
+    width: 100%;
+    display: inline-block;
+    padding: 0 15px;
+}
+
+#tm_listing_dtable.table tr th:last-child,
+#tm_listing_dtable.table tr td:last-child {
+    text-align: right;
+}
+
+#f_table_wrapper .table tr td:last-child.dataTables_empty {
+    text-align: center !important;
+}
+
+#tm_listing_dtable.table thead tr th.sorting_asc:first-child {
+    background-image: none;
+    padding-left: 12px !important;
+    cursor: text;
+}
+
+.dtable_name_profile {
+    width: 100%;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+}
+
+.dtable_name_profile>a {
+    width: 40px;
+    height: 40px;
+    border-radius: 60px;
+    overflow: hidden;
+    margin-right: 12px;
+}
+
+.dtable_name_profile>a>img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.dtable_name_profile>span {
+    display: block;
+}
+
+.dtable_name_profile>span>a {
+    display: block;
+    color: #402c9f;
+}
+
+.dtable_name_profile>span>b {
+    display: block;
+    font-weight: 500;
+    font-size: 13px;
+}
+
+.data_table_action {
+    width: 100%;
+}
+
+.data_table_action span {
+    margin-bottom: 5px;
+    display: block;
+}
+
+.data_table_action a {
+    padding: 5px 10px;
+}
+
+.data_table_action a i {
+    font-size: 13px;
+    top: 2px;
+}
+
+/* #Start Feedback admin form css */
+.feedback_admin_form_header {
+    width: 100%;
+    display: inline-block;
+    padding: 0 15px;
+}
+
+.feedback_admin_form_header h5 {
+    color: #464457;
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0 0 25px;
+}
+
+.feedback_admin_form {
+    width: 100%;
+    display: inline-block;
+    padding: 10px 10px 0;
+}
+
+.feedback_admin_form .form_row {
+    width: 100%;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.feedback_admin_form .form_row label {
+    font-size: 12px;
+    color: #646c9a;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.feedback_admin_form .chosen-container-multi .chosen-choices,
+.feedback_admin_form .chosen-container-single .chosen-single,
+.feedback_admin_form .form_row select.form-control,
+.feedback_admin_form .form_row textarea.form-control,
+.feedback_admin_form .form_row input[type=text].form-control {
+    color: #495057;
+    padding: 10px;
+    font-size: 13px;
+    border-radius: 4px;
+    box-shadow: none;
+    min-height: calc(1.5em + 1.3rem + 8px);
+    border: 1px solid #e2e5ec;
+}
+
+.feedback_admin_form .chosen-container-multi .chosen-choices,
+.feedback_admin_form .chosen-container-single .chosen-single {
+    line-height: calc(1.5em + 1.3rem - 15px);
+    background: #fff;
+}
+
+.feedback_admin_form .chosen-container-single .chosen-search input[type=text] {
+    background:url(../../plugins/chosen/_v1.8.3/input-search.png) no-repeat 99% center;
+}
+
+.feedback_admin_form .chosen-container-active.chosen-with-drop .chosen-single div b {
+    background-position: -16px 9px;
+}
+
+.feedback_admin_form .chosen-container-single .chosen-single div b {
+    background-position: 0 9px;
+}
+
+.feedback_admin_form .chosen-container-single .chosen-single abbr {
+    top: 13px;
+}
+
+.feedback_admin_form .form_row input[type=text]::placeholder {
+    color: #495057;
+}
+
+.feedback_admin_form .chosen-container-multi .chosen-choices li.search-choice {
+    margin: -2px 6px 7px 0;
+}
+
+.feedback_admin_form .chosen-container-multi .chosen-choices li.search-field input[type=text] {
+    height: auto;
+    color: #495057;
+}
+
+.feedback_admin_form .note-editor {
+    width: 100%;
+}
+
+.feedback_admin_form .note-editor .note-editing-area {
+    margin-top: 15px;
+}
+
+.feedback_admin_form .note-editable {
+    font-size: 14px;
+    color: #495057 !important;
+    border-radius: 4px;
+    box-shadow: none;
+    font-weight: 500;
+    border: 1px solid #e2e5ec;
+}
+
+.feedback_admin_form .note-editor button.note-btn {
+    font-size: 14px;
+    padding: 5px 10px;
+    height: auto;
+}
+
+.feedback_admin_form .note-editor.note-frame.panel {
+    margin-bottom: 0;
+}
+
+.feedback_admin_form .note-editor.note-frame.panel .modal button.note-btn {
+    background: #402c9f;
+    color: #fff;
+    border: none;
+    height: 32px;
+    line-height: 1;
+    font-weight: 500;
+    letter-spacing: 0.16px;
+    padding: 0 15px;
+    border-radius: 3px;
+    font-size: 14px;
+    text-transform: capitalize;
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 2px 2px 0 rgba(0, 0, 0, .14), 0 3px 1px -2px rgba(0, 0, 0, .2), 0 1px 5px 0 rgba(0, 0, 0, .12);
+    -webkit-box-shadow: 0 2px 2px 0 rgba(0, 0, 0, .14), 0 3px 1px -2px rgba(0, 0, 0, .2), 0 1px 5px 0 rgba(0, 0, 0, .12);
+    -moz-box-shadow: 0 2px 2px 0 rgba(0, 0, 0, .14), 0 3px 1px -2px rgba(0, 0, 0, .2), 0 1px 5px 0 rgba(0, 0, 0, .12);
+    -o-box-shadow: 0 2px 2px 0 rgba(0, 0, 0, .14), 0 3px 1px -2px rgba(0, 0, 0, .2), 0 1px 5px 0 rgba(0, 0, 0, .12);
+    -ms-box-shadow: 0 2px 2px 0 rgba(0, 0, 0, .14), 0 3px 1px -2px rgba(0, 0, 0, .2), 0 1px 5px 0 rgba(0, 0, 0, .12);
+    transition: all 0.2s linear;
+    -webkit-transition: all 0.2s linear;
+    will-change: box-shadow, transform;
+}
+
+.feedback_admin_form .note-editor.note-frame.panel .modal.link-dialog button.note-btn:hover,
+.feedback_admin_form .note-editor.note-frame.panel .modal.link-dialog button.note-btn:active {
+    color: #fff;
+    outline: none;
+    background: #3f51b5;
+}
+
+.feedback_admin_form .note-editor.note-frame.panel .modal.link-dialog button.note-btn:focus {
+    color: #fff;
+    outline: none;
+    background: #402c9f;
+}
+
+.form_btn_div {
+    height: 39px;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+}
+
+.form_btn_div button {
+    margin-right: 10px;
+}
+
+.radio_label {
+    font-size: 14px;
+    color: #646c9a;
+    font-weight: 600;
+    margin-bottom: 0;
+    margin-right: 10px;
+}
+
+.form_radio {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: row;
+    height: 39px;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: start;
+    -ms-flex-pack: start;
+    justify-content: flex-start;
+}
+
+.form_radio span {
+    margin-right: 10px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-direction: row;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    font-size: 14px;
+}
+
+.form_radio span input[type=radio] {
+    margin: 0 6px 0 0;
+}
+
+.form_error {
+    color: red;
+    font-size: 11px !important;
+    display: block !important;
+    margin-top: 6px;
+}
+
+.form_fieldset {
+    width: 100%;
+    border: 1px solid #e2e5ec;
+    position: relative;
+    padding: 20px 20px 0;
+    margin-bottom: 25px;
+    border-radius: 4px;
+}
+
+.form_fieldset h3 {
+    font-size: 15px;
+    color: #646c9a;
+    font-weight: 600;
+    margin: 0;
+    display: inline-block;
+    position: absolute;
+    top: -18px;
+    left: 15px;
+    background: #fff;
+    padding: 10px 5px;
+    border-radius: 4px;
+}
+/* #End Feedback admin form css */
+
+/* #Start feedback timeline css */
+.switch_panel {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: start;
+    -ms-flex-pack: start;
+    justify-content: flex-start;
+}
+
+.switch_panel ul {
+    margin: 0;
+    padding: 0;
+}
+
+.switch_panel ul li {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    flex-direction: column;
+    height: 70px;
+}
+
+.switch_panel ul li:not(:last-child) {
+    margin-right: 15px;
+}
+
+.switch_panel ul li>div.switch_time {
+    flex-grow: 6;
+}
+
+.switch_panel ul li>div.switch_time span.switch_label {
+    margin-bottom: 4px;
+    font-size: 13px;
+    color: #646c9a;
+    font-weight: 600;
+}
+
+.switch_panel ul li>div.switch_time span.switch_label,
+.switch_panel ul li>div.switch_time span.switch-time {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+}
+
+.switch_panel ul li>div.switch_time span.switch-time {
+    font-size: 11px;
+    margin-bottom: 15px;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    line-height: normal;
+}
+
+.switch_panel ul li>div.switch_time span.switch-time svg {
+    width: 9px;
+    height: 9px;
+    margin-right: 5px;
+}
+
+.switch_panel .checkbox-group-switch {
+    flex-grow: 3;
+}
+
+.edit_post_btn {
+    width: 100%;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: space-between;
+    justify-content: space-between;
+}
+
+.edit_post_article_btn {
+    padding: 8px 14px !important;
+    height: auto;
+    font-size: 14px;
+    line-height: normal;
+    background-color: #39b54a;
+}
+/* #End feedback timeline css */
+
+/* #Start new customized datatable css */
+.feedback_custom_table {
+    width: 100%;
+}
+
+.feedback_custom_table .table {
+    margin-bottom: 15px;
+    border-bottom: 1px solid #f0f3ff !important;
+}
+
+.feedback_custom_table .table thead tr th,
+.feedback_custom_table .table tbody tr td {
+    vertical-align: middle;
+    padding: 10px;
+}
+
+.feedback_custom_table .table thead tr th a,
+.feedback_custom_table .table tbody tr td a {
+    text-decoration: none !important;
+}
+
+.feedback_custom_table .table thead tr th {
+    font-size: 15px;
+    color: #3f51b5;
+    border-bottom: none !important;
+}
+
+.feedback_custom_table .table thead tr th:first-child {
+    padding-left: 10px !important;
+}
+
+.feedback_custom_table .table tbody tr td {
+    font-size: 13px;
+    color: #676a6c;
+    font-weight: 500;
+    border-top: 1px solid #f0f3ff;
+}
+
+.dTable_title {
+    width: 100%;
+}
+
+.dTable_title>a {
+    display: block;
+    color: #e65324;
+    font-weight: 500;
+    padding-bottom: 2px;
+}
+
+.dTable_title>span {
+    display: block;
+    position: relative;
+    padding-left: 12px;
+    color: #676a6c;
+    font-size: 11px;
+}
+
+.dTable_title>span:before {
+    content: "\f068";
+    font-family: 'FontAwesome';
+    position: absolute;
+    left: 0;
+    top: 3px;
+    font-size: 8px;
+}
+
+.dTable_name {
+    width: 100%;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+}
+
+.dTable_name>span {
+    width: 38px;
+    height: 38px;
+    overflow: hidden;
+    margin-right: 10px;
+    -webkit-flex: 0 0 38px;
+    -moz-flex: 0 0 38px;
+    -moz-box-flex: 0 0 38px;
+    -ms-flex: 0 0 38px;
+    flex: 0 0 38px;
+    border-radius: 100%;
+    display: inline-block;
+}
+
+.dTable_name>span>img {
+    width: 100%;
+    height: 100%;
+    object-position: center;
+    object-fit: cover;
+}
+
+.dTable_name>a>span {
+    display: block;
+    color: #6c7293;
+    font-weight: 500;
+    padding-bottom: 2px;
+    transition: 0.3s all ease;
+    -webkit-transition: 0.3s all ease;
+}
+
+.dTable_name>a>span:hover {
+    color: #e65324;
+}
+
+.dTable_name>a>small {
+    display: block;
+    color: #676a6c;
+    font-size: 11px;
+}
+
+.dTable_assigned {
+    width: 100%;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    text-align: left;
+}
+
+.dTable_assigned>span {
+    width: 38px;
+    height: 38px;
+    overflow: hidden;
+    margin-right: 10px;
+    -webkit-flex: 0 0 38px;
+    -moz-flex: 0 0 38px;
+    -moz-box-flex: 0 0 38px;
+    -ms-flex: 0 0 38px;
+    flex: 0 0 38px;
+    border-radius: 100%;
+    display: inline-block;
+}
+
+.dTable_assigned>span>img {
+    width: 100%;
+    height: 100%;
+    object-position: center;
+    object-fit: cover;
+}
+
+.dTable_assigned>a {
+    width: 100%;
+}
+
+.dTable_assigned>a>span {
+    display: block;
+    color: #6c7293;
+    font-weight: 500;
+    padding-bottom: 2px;
+    max-width: 80%;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    transition: 0.3s all ease;
+    -webkit-transition: 0.3s all ease;
+}
+
+.dTable_assigned>a>span:hover {
+    color: #e65324;
+}
+
+.dTable_assigned>a>small {
+    display: block;
+    color: #676a6c;
+    font-size: 11px;
+}
+
+.dTable_assigned>a.assigned_froward {
+    padding: 1px 5px;
+    width: auto;
+    font-size: 10px;
+    text-align: center;
+    line-height: 1.5;
+    border-radius: 2px;
+    background: #402c9f;
+    color: #fff;
+    transition: 0.3s all ease;
+    -webkit-transition: 0.3s all ease;
+    box-shadow: 0 2px 2px 0 rgba(0, 0, 0, .14), 0 3px 1px -2px rgba(0, 0, 0, .2), 0 1px 5px 0 rgba(0, 0, 0, .12);
+    -webkit-box-shadow: 0 2px 2px 0 rgba(0, 0, 0, .14), 0 3px 1px -2px rgba(0, 0, 0, .2), 0 1px 5px 0 rgba(0, 0, 0, .12);
+}
+
+.dTable_assigned>a.assigned_froward:hover {
+    outline: none;
+    background: #3f51b5;
+    color: #fff;
+}
+
+.feedback_custom_table .dataTables_wrapper .dataTables_paginate {
+    padding-top: 15px
+}
+
+.feedback_custom_table .dataTables_wrapper .dataTables_paginate .paginate_button {
+    transition: 0.3s all ease;
+    -webkit-transition: 0.3s all ease;
+    -moz-transition: 0.3s all ease;
+    -o-transition: 0.3s all ease;
+    -ms-transition: 0.3s all ease;
+    border: 0;
+}
+
+.feedback_custom_table .dataTables_wrapper .dataTables_paginate .paginate_button.current {
+    background: #402c9f;
+    border-radius: 3px;
+    padding: 6px 12px;
+    color: #fff !important;
+    border: 0;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 4px 0 rgba(0, 0, 0, 0.1), 0 0px 0px 0px rgba(0, 0, 0, 0.1);
+    -moz-box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 4px 0 rgba(0, 0, 0, 0.1), 0 0px 0px 0px rgba(0, 0, 0, 0.1);
+    -webkit-box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 4px 0 rgba(0, 0, 0, 0.1), 0 0px 0px 0px rgba(0, 0, 0, 0.1);
+    -o-box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 4px 0 rgba(0, 0, 0, 0.1), 0 0px 0px 0px rgba(0, 0, 0, 0.1);
+    -ms-box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 4px 0 rgba(0, 0, 0, 0.1), 0 0px 0px 0px rgba(0, 0, 0, 0.1);
+}
+
+.feedback_custom_table .dataTables_wrapper .dataTables_paginate .paginate_button:hover,
+.feedback_custom_table .dataTables_wrapper .dataTables_paginate .paginate_button.current:hover {
+    background: rgba(158,158,158,.3);
+    color: #666 !important;
+    border: 0;
+}
+/* #End new customized datatable css */
+
+/* Css for timeline switch button starts from here */
+label.flpCrcleBox {
+    cursor: pointer;
+    position: relative;
+}
+
+.fnb_pgeScrollers ul li p {
+    font-size: 16px;
+    font-weight: bold;
+    color: #020b53;
+    padding-right: 15px;
+    padding-bottom: 3px;
+    display: inline-block;
+    margin-bottom: 0;
+    margin-left: 15px;
+}
+
+.fnb_pgeScrollers ul li p:after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 20px;
+    right: 34px;
+    height: 3px;
+    background: #44c47d;
+}
+
+.fnb_pgeScrollers ul li:nth-child(2) {
+    float: right;
+    margin-right: 4.5%;
+}
+
+.flpCrcleBox input[type='checkbox'] {
+    display: none;
+}
+
+.flpCrcleBox input[type='checkbox']:checked~.toggle {
+    background: #44c47d;
+    left: 20px;
+    transition: .5s;
+    -webkit-transition: .5s;
+    -moz-transition: .5s;
+    -ms-transition: .5s;
+    -o-transition: .5s;
+}
+
+.flpCrcleBox input[type='checkbox']:checked~.switch {
+    background: #44c47d;
+    transition: .5s;
+    -webkit-transition: .5s;
+    -moz-transition: .5s;
+    -ms-transition: .5s;
+    -o-transition: .5s;
+}
+
+.flpCrcleBox .switch {
+    display: block;
+    width: 40px;
+    height: 10px;
+    background: #555;
+    border-radius: 20px;
+    position: absolute;
+    top: -5px;
+    transition: .5s;
+    -webkit-transition: .5s;
+    -moz-transition: .5s;
+    -ms-transition: .5s;
+    -o-transition: .5s;
+}
+
+.flpCrcleBox .toggle {
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background: white;
+    position: absolute;
+    top: -10px;
+    left: 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+    transition: .5s;
+    -webkit-transition: .5s;
+    -moz-transition: .5s;
+    -ms-transition: .5s;
+    -o-transition: .5s;
+}
+/* Css for timeline switch button ends here */
+
+/* #Start form input floating labels css */
+.has-float-label {
+    position: relative;
+    width: 100%;
+}
+
+.has-float-label label {
+    position: absolute;
+    cursor: text;
+    font-size: 75%;
+    opacity: 1;
+    -webkit-transition: all .2s;
+    transition: all .2s;
+    top: -0.7em;
+    left: 8px;
+    z-index: 3;
+    padding: 0 2px;
+    background: #fff;
+}
+
+.has-float-label label::after {
+    content: " ";
+    display: block;
+    position: absolute;
+    background: #fff;
+    height: 2px;
+    top: 50%;
+    left: -.2em;
+    right: -.2em;
+    z-index: -1
+}
+
+.has-float-label .form-control::-webkit-input-placeholder {
+    opacity: 1;
+    -webkit-transition: all .2s;
+    transition: all .2s;
+}
+
+.has-float-label .form-control:placeholder-shown:not(:focus)::-webkit-input-placeholder {
+    opacity: 0;
+}
+
+.has-float-label .form-control:placeholder-shown:not(:focus)+label {
+    font-size: 13px;
+    color: #495057;
+    top: 0.8em;
+    font-weight: 500;
+    margin-bottom: 0;
+}
+
+.input-group .has-float-label {
+    display: table-cell;
+}
+
+.form-control:focus::placeholder {
+    opacity: 0;
+}
+
+.input-group .has-float-label .form-control {
+    border-radius: 4px;
+}
+
+.input-group .has-float-label:not(:last-child) .form-control {
+    border-bottom-right-radius: 0;
+    border-top-right-radius: 0;
+}
+
+.input-group .has-float-label:not(:first-child) .form-control {
+    border-bottom-left-radius: 0;
+    border-top-left-radius: 0;
+    margin-left: -1px;
+}
+/* #End form input floating labels css */
+
+/* #Start new dashboard page css */
+.dashboard_container {
+    width: 100%;
+    display: inline-block;
+    padding: 80px 0;
+}
+
+.feedback_dashboard_block h1 {
+    font-size: 40px;
+    font-weight: 300;
+    color: #000;
+    display: block;
+    text-align: center;
+    margin: 0 0 50px;
+}
+
+.feedback_dashboard_block ul {
+    margin: 0;
+    padding: 0;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: center;
+    width: 100%;
+}
+
+.feedback_dashboard_block>ul>li {
+    -webkit-flex: 1;
+    -moz-flex: 1;
+    -moz-box-flex: 1;
+    -ms-flex: 1;
+    flex: 1;
+    max-width: 35%;
+}
+
+.feedback_dashboard_block>ul>li:not(:last-child) {
+    margin-right: 20px;
+    margin-bottom: 20px;
+}
+
+.feedback_dashboard_block>ul>li>a {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: center;
+    flex-direction: column;
+    transition: 0.3s all ease;
+    -webkit-transition: 0.3s all ease;
+    border-radius: 4px;
+    padding: 40px;
+    color: #402c9f;
+    background: #fff;
+    box-shadow: 0px 5px 15px 0px rgba(82, 63, 105, 0.08);
+    -webkit-box-shadow: 0px 5px 15px 0px rgba(82, 63, 105, 0.08);
+}
+
+.feedback_dashboard_block>ul>li>a i {
+    width: 60px;
+    height: 60px;
+    font-size: 64px;
+    text-align: center;
+    line-height: 64px;
+}
+
+.feedback_dashboard_block>ul>li>a h5 {
+    margin: 30px 0 0;
+    color: #64676d;
+    font-size: 20px;
+    text-align: center;
+}
+
+.feedback_dashboard_block>ul>li>a:hover {
+    background: #402c9f;
+}
+
+.feedback_dashboard_block>ul>li>a:hover h5 {
+    color: #fff;
+}
+
+.feedback_dashboard_block>ul>li>a:hover i {
+    color: #fff;
+}
+/* #End new dashboard page css */
+
+/* #Start Feedback FAQ page css */
+.faq-question {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #e65324;
+    padding-bottom: 3px;
+    transition: 0.3s all ease;
+    -webkit-transition: 0.3s all ease;
+}
+
+.faq-question:hover {
+    color: #6c7293;
+}
+
+.faq-tag-item {
+    color: #6c7293;
+    font-size: 11px;
+    text-transform: capitalize;
+    letter-spacing: 0.3px;
+    padding-top: 3px;
+    display: block;
+}
+
+.faq-tag-item-active,
+.faq-tag-item-inactive {
+    color: #fff;
+    font-size: 10px;
+    padding: 3px 6px;
+    text-transform: capitalize;
+    letter-spacing: 0.3px;
+    border-radius: 2px;
+    line-height: 14px;
+}
+
+.faq-tag-item-active {
+    background: #28a745;
+}
+
+.faq-tag-item-inactive {
+    background: #dc3545;
+}
+/* #End Feedback FAQ page css */
+
+/* #Start feedback timeline new layout css */
+.name_header,
+.date_n_rating {
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: space-between;
+    justify-content: space-between;
+}
+
+.name_header {
+    padding-bottom: 15px;
+}
+
+.post_user_name {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+}
+
+.post_user_name>span {
+    width: 42px;
+    height: 42px;
+    display: inline-block;
+    overflow: hidden;
+    border-radius: 100%;
+    margin-right: 15px;
+}
+
+.post_user_name>span>img {
+    width: 100%;
+    height: 100%;
+    object-position: center;
+    object-fit: cover;
+}
+
+.post_user_name>a>span {
+    display: block;
+    color: #e65324;
+    font-size: 14px;
+    font-weight: 500;
+    padding-bottom: 2px;
+    transition: 0.3s all ease;
+    -webkit-transition: 0.3s all ease;
+}
+
+.post_user_name>a>span:hover {
+    color: #e65324;
+}
+
+.post_user_name>a>small {
+    display: block;
+    color: #676a6c;
+    font-size: 11px;
+}
+
+.event_name {
+    text-align: right;
+}
+
+.event_name span {
+    display: block;
+}
+
+.event_name .label_custom {
+    margin-top: 5px;
+}
+
+.date_n_rating {
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+.date_n_rating>span {
+    font-size: 14px;
+    color: #666f74;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+}
+
+.date_n_rating>span>i {
+    padding-right: 5px;
+}
+
+.date_n_rating ul {
+    margin: 0;
+    padding: 0;
+}
+
+.date_n_rating ul li {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.date_n_rating ul li.is_filled {
+    color: #e65324;
+}
+
+.post_content {
+    width: 100%;
+    margin-top: 16px;
+}
+
+.post_content ol {
+    padding-left: 20px;
+}
+
+.post_content iframe {
+    margin-top: 15px;
+    display: flex;
+}
+
+.post_content h3 {
+    font-size: 22px;
+    line-height: 28px;
+    color: #402c9f;
+    margin: 0 0 10px;
+}
+
+.post_content p {
+    color: #666f74;
+    font-size: 16px;
+    line-height: 26px;
+    font-weight: 400;
+    margin-bottom: 0;
+}
+
+.post_edit_btn {
+    position: absolute;
+    bottom: -50px;
+    right: -50px;
+    z-index: 2;
+}
+
+.post_edit_btn a {
+    width: 120px;
+    height: 104px;
+    transform: rotate(-42deg);
+    background: #402c9f;
+    color: #fff;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: center;
+    justify-content: center;
+    padding: 8px 0 0 5px;
+    line-height: 16px;
+    letter-spacing: 0.5px;
+}
+/* #End feedback timeline new layout css */
+
+/* #Start new cancel tournament css */
+tr.table_deleted_entry {
+    background: #dc3545 !important;
+}
+
+tr.table_deleted_entry td {
+    color: #fff !important;
+}
+
+tr.table_deleted_entry .site_btn {
+    background: #fff;
+    color: #402c9f;
+}
+
+.tournament_action_bar {
+    display: block;
+    text-align: center;
+}
+
+.tournament_action_bar h4 {
+    margin-bottom: 10px;
+}
+/* #End new cancel tournament css */
+
+/* #Start TA Upload file css */
+.ta_uploaded_file {
+    width: 100%;
+}
+
+.ta_uploaded_file>a {
+    color: #28a745;
+    display: block;
+    margin-top: 7px;
+    font-size: 14px;
+    word-break: all;
+}
+/* #End TA Upload file css */
+
+/* #Start Disable div custom css *** Written by Kumar on 12-Novemkber-2019 */
+.disabled_div,
+.disabled_div_50 {
+    width: 100%;
+    position: relative;
+    padding: 0 10px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+}
+
+.disabled_div small {
+    font-size: 14px;
+    color: #646c9a;
+    font-weight: 500;
+    -webkit-flex: 0 0 15%;
+    -moz-flex: 0 0 15%;
+    -moz-box-flex: 0 0 15%;
+    -ms-flex: 0 0 15%;
+    flex: 0 0 15%;
+}
+
+.disabled_div span {
+    color: rgba(73, 80, 87, 0.7);
+    font-size: 14px;
+    line-height: 1.5;
+    font-weight: 500;
+    width: 100%;
+    -webkit-flex: 0 0 85%;
+    -moz-flex: 0 0 85%;
+    -moz-box-flex: 0 0 85%;
+    -ms-flex: 0 0 85%;
+    flex: 0 0 85%;
+}
+
+.disabled_div_50 small {
+    font-size: 14px;
+    color: #646c9a;
+    font-weight: 500;
+    -webkit-flex: 1 0 15%;
+    -moz-flex: 1 0 15%;
+    -moz-box-flex: 1 0 15%;
+    -ms-flex: 1 0 15%;
+    flex: 1 0 15%;
+}
+
+.disabled_div_50 span {
+    color: rgba(73, 80, 87, 0.7);
+    font-size: 14px;
+    line-height: 1.5;
+    font-weight: 500;
+    -webkit-flex: 1 0 50%;
+    -moz-flex: 1 0 50%;
+    -moz-box-flex: 1 0 50%;
+    -ms-flex: 1 0 50%;
+    flex: 1 0 50%;
+}
+/* #End Disable div custom css */

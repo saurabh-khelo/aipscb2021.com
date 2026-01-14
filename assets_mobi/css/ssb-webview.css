@@ -1,0 +1,751 @@
+/* Global Font Family */
+    @import url('https://fonts.googleapis.com/css?family=Merriweather');
+/* Global Font Family ends */
+
+/* Global styles starts from here */
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    vertical-align: baseline;
+    outline: none;
+    font-size-adjust: none;
+    -webkit-text-size-adjust: none;
+    -moz-text-size-adjust: none;
+    -ms-text-size-adjust: none;
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+    -webkit-font-smoothing: antialiased !important;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-transform: translate3d(1, 1, 1);
+    transform: translate3d(1, 1, 1);
+    /*text-rendering: auto;*/
+}
+
+*,
+:after,
+:before {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+html {
+    font-family: 'Open Sans', sans-serif;
+    -ms-text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+    box-sizing: border-box;
+    -ms-overflow-style: scrollbar;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    color: #253858;
+    font-size: 14px;
+    background-color: #fff;
+    overflow-x: hidden !important;
+}
+
+.site_blue {
+    background: #402c9f;
+}
+
+.site_red {
+    background: #b30e24;
+}
+/* Global styles ends here */
+
+/* Css for Individual leader Borad webview starts from here */
+.LdrBrdTiltle {
+    width: 100%;
+    float: left;
+    padding: 15px 0;
+    text-align: center;
+    display: none;
+}
+
+.LdrBrdTiltle h2 {
+    margin: 0;
+    font-size: 22px;
+    width: 100%;
+    color: #fff;
+    line-height: normal;
+    text-transform: capitalize;
+    font-weight: 700;
+}
+
+.wall-bg {
+    background-position: center;
+    padding: 10px 0;
+    width: 100%;
+    float: left;
+    height: 100%;
+}
+
+.t-h {
+    height: auto!important;
+    overflow-x: auto;
+}
+
+.wall_infoDt {
+    width: 100%;
+    float: left;
+    text-align: center;
+    background: #402c9f;
+    padding: 10px;
+}
+
+.wall_infoDt h1,
+.wall_infoDt h2,
+.wall_infoDt h3 {
+    color: #fff;
+}
+
+.wall_infoDt h1 {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    margin: 0;
+}
+
+.wall_infoDt h2 {
+    margin: 5px 0 10px;
+    font-size: 18px;
+    line-height: 26px;
+    font-weight: 600;
+}
+
+.wall_infoDt h3 {
+    margin: 0 0 10px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.wall_infoDt h4 {
+    color: #000000;
+    font-size: 15px;
+    margin: 0;
+    background: #fff;
+    padding: 10px;
+    /*border-radius: 4px;*/
+    font-weight: 500;
+}
+
+.wall_infoDt p {
+    color: #000;
+    background: #fff;
+    line-height: 22px;
+    margin: 5px 0 0;
+    padding: 10px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.LdrBrdTble {
+    width: 100%;
+    display: inline-block;
+}
+
+.LdrBrdTble .table-responsive {
+    border: none;
+}
+
+.LdrBrdTble .table-responsive table {
+    background: #fff;
+    margin: 10px 0 0;
+}
+
+.LdrBrdTble .table-striped>tbody>tr:nth-child(odd) {
+    background-color: #f7f7f7;
+}
+
+.LdrBrdTble .table thead tr {
+    background: linear-gradient(45deg, rgb(64, 44, 159) 20%, rgb(179, 14, 36) 100%);
+    background: -webkit-linear-gradient(45deg, rgb(64, 44, 159) 20%, rgb(179, 14, 36) 100%);
+}
+
+.LdrBrdTble .table tr th {
+    border: none;
+    color: #fff;
+    text-transform: uppercase;
+    vertical-align: middle;
+    padding: 12px 10px;
+    text-align: center;
+}
+
+.LdrBrdTble .table tr td {
+    vertical-align: middle;
+    padding: 10px;
+    border-top: 1px solid #f2f2f2;
+    text-align: center;
+}
+
+.LdrBrdTble .table tr td:nth-child(1),
+.LdrBrdTble .table tr th:nth-child(1),
+.LdrBrdTble .table tr td:nth-child(2),
+.LdrBrdTble .table tr th:nth-child(2) {
+    text-align: left;
+}
+/* Css for Individual leader Borad webview ends here */
+
+/* Css for Team Laeder Board starts from here */
+.team_trial_sec_block {
+    background: url("<?php echo base_url(); ?>assets/theme/common/img/sec-bg2.png") repeat;
+}
+
+.team_trial_blk table {
+    box-shadow: 0 0 2px #999;
+}
+
+.team_trial_blk .no-more-tables td {
+    vertical-align: middle !important;
+    max-width: 180px;
+    word-wrap: break-word;
+}
+
+.team_trial_blk .no-more-tables tr {
+    background: #fff;
+}
+
+.team_trial_blk tr:first-child {
+    background: #1AB394;
+}
+
+.team_trial_blk .no-more-tables th {
+    color: #fff;
+}
+
+.team-name {
+    width: 49.7%!important;
+}
+
+.sport_team {
+    width: 25.6%!important;
+}
+
+.t-link {
+    color: #1ab394;
+}
+
+.t-link:hover {
+    color: #333;
+}
+
+.tmname,
+.tmname:focus {
+    color: #1ab394;
+    text-decoration: none;
+}
+
+.tmname:hover {
+    color: #333;
+    text-decoration: none;
+}
+
+.ac-content-p {
+    background: #fff!important;
+    color: #333!important;
+}
+
+.ac-title {
+    padding: 5px!important;
+}
+
+.p-info-head {
+    color: #d9534f!important;
+    font-weight: 600;
+    font-size: 12px;
+    float: right;
+}
+
+.p-info-head-s {
+    color: #d9534f!important;
+    font-weight: 400;
+    font-size: 12px;
+}
+
+.p-info-disc {
+    color: #1ab;
+    font-weight: 400;
+    font-size: 12px;
+}
+
+.about-para {
+    color: #888;
+    line-height: 15px;
+    font-weight: 300;
+    text-align: justify;
+}
+
+.about-p>span {
+    color: #d9534f;
+}
+
+.ac-title-head {
+    background: #777!important;
+}
+
+.ac-title-head,
+.ac-title-head:focus {
+    color: #fff!important;
+}
+
+.item-title i {
+    left: -34px!important;
+}
+
+.item-title {
+    margin-left: 20px!important;
+}
+
+.item-title .title {
+    font-size: 14px!important;
+}
+
+.item-cont {
+    padding: 0px!important;
+}
+
+.sport_facility_block {
+    margin: 0px!important;
+}
+
+.n_content {
+    border: 1px solid #1ab394!important;
+    background: #f2f2f2!important;
+}
+/* Css for Team Laeder Board ends here */
+
+/* Css for player profile modal starts from here */
+.modal-content {
+    box-shadow: none;
+    border: none;
+    border-radius: 3px;
+}
+
+.modal-open .modal {
+    padding-right: 0 !important;
+}
+
+.pt_mdl {
+    padding: 0;
+}
+
+a.close_ptModal {
+    width: auto;
+    color: #fff;
+    font-size: 16px;
+    position: absolute;
+    right: 3px;
+    top: 6px;
+    margin-right: 10px;
+    text-shadow: 2px 0px 5px rgba(0, 0, 0, .16);
+}
+
+.pt_mdlPlyerPic {
+    background: #402c9f;
+    color: #fff;
+    padding: 20px 20px;
+    text-align: center;
+    margin: 0;
+    border-top-left-radius: 3px;
+    border-top-right-radius: 3px;
+}
+
+.pt_mdlPlyerHead {
+    margin-bottom: 15px;
+}
+
+.pt_mdlPlyerHead h2 {
+    margin: 0;
+    font-weight: 500;
+    font-size: 24px;
+}
+
+.pt_plyerCircle {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 6px solid #fff;
+}
+
+.plyrPflBTn {
+    width: 100%;
+    display: inline-block;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.plyrPflBTn .btn-default {
+    background: #fff;
+    color: #402c9f;
+    border-radius: 2px;
+    border: none;
+    font-weight: bold;
+    box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.14), 0 1px 5px 0 rgba(0, 0, 0, 0.12), 0 3px 1px -2px rgba(0, 0, 0, 0.2);
+    -webkit-box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.14), 0 1px 5px 0 rgba(0, 0, 0, 0.12), 0 3px 1px -2px rgba(0, 0, 0, 0.2);
+    -moz-box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.14), 0 1px 5px 0 rgba(0, 0, 0, 0.12), 0 3px 1px -2px rgba(0, 0, 0, 0.2);
+    -o-box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.14), 0 1px 5px 0 rgba(0, 0, 0, 0.12), 0 3px 1px -2px rgba(0, 0, 0, 0.2);
+    -ms-box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.14), 0 1px 5px 0 rgba(0, 0, 0, 0.12), 0 3px 1px -2px rgba(0, 0, 0, 0.2);
+}
+
+.pt_plyerTxtBox {
+    padding: 10px 15px;
+    border: 1px solid #e7eaec;
+    background: #ffffff;
+    border-bottom-left-radius: 3px;
+    border-bottom-right-radius: 3px;
+}
+
+.pt_plyerTxtBox h4 {
+    margin: 0 0 5px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #676a6c;
+}
+
+.pt_plyerTxtBox ul {
+    margin: 0;
+    padding: 0;
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -moz-flex;
+    display: -moz-box;
+    display: -ms-flexbox;
+    display: flex;
+    flex-wrap: wrap;
+    -webkit-align-items: center;
+    -ms-flex-align: center;
+    align-items: center;
+}
+
+.pt_plyerTxtBox ul li {
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -moz-flex;
+    display: -moz-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-flex: 0 0 100%;
+    -moz-flex: 0 0 100%;
+    -moz-box-flex: 0 0 100%;
+    -ms-flex: 0 0 100%;
+    flex: 0 0 100%;
+    margin-bottom: 6px;
+}
+
+.pt_plyerTxtBox ul li strong {
+    padding-right: 10px;
+    width: 40%;
+}
+
+.pt_plyerTxtBox ul li span {
+    width: 60%;
+}
+/* Css for player profile modal ends here */
+
+/* Css for comment list webview starts from here */
+.cmmntList {
+    width: 100%;
+    float: left;
+    padding: 10px 0;
+}
+
+.cmmntList ul {
+    margin: 0;
+    padding: 0;
+}
+
+.cmmntList ul li {
+    background: #fff;
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -moz-flex;
+    display: -moz-box;
+    display: -ms-flexbox;
+    display: flex;
+    border-radius: 4px;
+    padding: 10px 10px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 5px 0 rgba(0,0,0,.26);
+    -webkit-box-shadow: 0 2px 5px 0 rgba(0,0,0,.26);
+    -moz-box-shadow: 0 2px 5px 0 rgba(0,0,0,.26);
+    -o-box-shadow: 0 2px 5px 0 rgba(0,0,0,.26);
+    -ms-box-shadow: 0 2px 5px 0 rgba(0,0,0,.26);
+}
+
+.cmmntList ul li:last-child {
+    margin-bottom: 0;
+}
+
+.cmmntList ul li a {
+    display: block;
+    width: 50px;
+    height: 50px;
+    border-radius: 100%;
+    overflow: hidden; 
+}
+
+.cmmntImage a img {
+    max-width: 100%;
+    display: inline-block;
+}
+
+.cmmntTxt {
+    padding-left: 2rem;
+    width: 100%;
+}
+
+.cmmntDtls {
+    display: -webkit-box;
+    display:-webkit-flex;
+    display:-moz-flex;
+    display: -moz-box;
+    display: -ms-flexbox;
+    display: flex;
+    justify-content: space-between;
+    -webkit-box-align: space-between;
+    -ms-flex-align: space-between;
+    -ms-flex-pack: space-between;
+    padding-bottom: 10px;
+}
+
+.cmmntDtls strong {
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #000;
+}
+
+.cmmntDtls span {
+    color: #777b89;
+    letter-spacing: 1px;
+    font-size: 13px;
+}
+
+.cmmntDesc {
+    width: 100%;
+    display: inline-block;
+}
+
+.cmmntDesc p {
+    margin-bottom: 0;
+    color: #777b89;
+    font-size: 13px;
+    line-height: 20px;
+    letter-spacing: 1px;
+    text-align: justify;
+    word-break:  break-all;
+}
+/* Css for comment list webview ends here */
+
+/* Responsive Css starts from here */
+@media all and (max-width: 991px) {
+    .container {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+}
+
+@media all and (max-width: 499px) {
+    .cmmntDtls {
+        display: block;
+    }
+
+    .cmmntDtls strong,
+    .cmmntDtls span {
+        display: block;
+    }
+
+    .cmmntDtls strong {
+        margin-bottom: 5px;
+    }
+
+    .cmmntDtls span {
+        font-size: 10px;
+    }
+}
+
+.middleColTableTd  {
+    border-collapse: collapse;
+}
+
+.middleColTableTd  th {
+    /*border: 1px solid rgba(41,41,41,1) !important;*/
+    padding:10px !important;
+    text-align: center !important;
+    font-size: 14px !important;
+}
+
+.middleColTableTd  td {
+    /*border: 1px solid rgba(41,41,41,1) !important;*/
+    padding:10px !important;
+    text-align: center !important;
+    font-size: 12px !important;
+    vertical-align: middle !important;
+}
+
+.middleColTableTd  td span {
+    vertical-align: center !important;
+}
+/* Responsive Css ends here */
+
+/* #Start Point table  webview customization css By Kumar on 01-April-2019 */
+.table_blk .tr_green {
+    border-color: transparent !important;
+    background: linear-gradient(45deg, rgb(64, 44, 159) 20%, rgb(179, 14, 36) 100%) !important;
+    background: -webkit-linear-gradient(45deg, rgb(64, 44, 159) 20%, rgb(179, 14, 36) 100%) !important;
+}
+
+.table_blk thead tr th,
+.table_blk tbody tr td {
+    padding: 12px;
+}
+
+.table_blk .head-bg {
+    background: rgb(64, 44, 159);
+}
+
+.table_blk .head_bg_th {
+    background: #808080;
+}
+
+.table_blk .head_bg_cross {
+    background: rgb(64, 44, 159, 0.3)   ;
+}
+
+.match_resultdetails {
+    color: #402c9f !important;
+    font-weight: 600;
+}
+
+.score_tag {
+    background-color: #402c9f !important;
+}
+
+#match_result_model #model_titles {
+    background: -webkit-linear-gradient(45deg, #402c9f 20%, #b30e24 100%) !important;
+    background: -o-linear-gradient(45deg, #402c9f 20%, #b30e24 100%) !important;
+    background: linear-gradient(45deg, #402c9f 20%, #b30e24 100%) !important;
+    padding: 15px !important;
+}
+
+#myteammodel #model_title {
+    background: -webkit-linear-gradient(45deg, #402c9f 20%, #b30e24 100%) !important;
+    background: -o-linear-gradient(45deg, #402c9f 20%, #b30e24 100%) !important;
+    background: linear-gradient(45deg, #402c9f 20%, #b30e24 100%) !important;
+    padding: 15px !important;
+}
+
+.team_accord_panel {
+    border-radius: 3px !important;
+}
+
+.team_accord_panel>a {
+    display: block;
+    padding: 10px;
+}
+
+.team_accord_panel .panel-title {
+    font-size: 14px;
+    color: #402c9f;
+    font-weight: 600;
+}
+/* #End Point table  webview customization css By Kumar on 01-April-2019 */
+
+/* #Start Virtual player modal css */
+a.close_VrModal {
+    float: right;
+    font-size: 21px;
+    font-weight: bold;
+    line-height: 1;
+    color: #fff;
+    text-shadow: none;
+    filter: alpha(opacity=20);
+    opacity: .2;
+    position: absolute;
+    right: 15px;
+    top: 12px;
+}
+
+.VrmdlHead {
+    background: #402c9f;
+    color: #fff;
+    padding: 15px;
+    text-align: left;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    margin: 0;
+}
+
+.VrmdlHead h2 {
+    margin: 0;
+    font-weight: 500;
+    font-size: 18px;
+    word-break: break-all;
+}
+
+.VrmdlList {
+    padding: 10px 15px;
+    border: 1px solid #e7eaec;
+    background: #ffffff;
+    border-bottom-left-radius: 3px;
+    border-bottom-right-radius: 3px;
+}
+
+.VrmdlList ul {
+    margin: 0;
+    padding: 0 !important;
+}
+
+.VrmdlList ul li {
+    position: relative;
+    padding-left: 25px;
+    padding-bottom: 10px;
+    font-size: 13px;
+    color: #676a6c;
+}
+
+.VrmdlList ul li:last-child {
+    padding-bottom: 0;
+}
+
+.VrmdlList ul li i {
+    position: absolute;
+    top: 2px;
+    left: 0;
+    margin-right: 10px;
+}
+/* #End Virtual player modal css */
+
+/* #Start match details modal css by Kumar on May 01, 2019 */
+.modal-header {
+    background: -webkit-linear-gradient(45deg, #402c9f 20%, #b30e24 100%) !important;
+    background: -o-linear-gradient(45deg, #402c9f 20%, #b30e24 100%) !important;
+    background: linear-gradient(45deg, #402c9f 20%, #b30e24 100%) !important;
+    padding: 15px !important;
+}
+
+.score_tag {
+    background: #402c9f !important;
+    border-radius: 0 !important;
+    padding: 10px !important;
+    line-height: inherit !important;
+}
+/* #End match details modal css by Kumar on May 01, 2019 */
+
+/* #Start Judgement base tournament customization css by Kumar on May 01, 2019 */
+.WebView_stats_btn {
+    width: 100%;
+    text-align: right;
+    margin-top: 15px;
+}
+
+.WebView_stats_btn .btn-info {
+    background: #402c9f;
+    border-color: #402c9f;
+}
+/* #End Judgement base tournament customization css by Kumar on May 01, 2019 */

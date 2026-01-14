@@ -1,0 +1,521 @@
+@media all and (min-width: 1440px) {
+    #site_intro {
+        height: 1100px;
+    }
+}
+
+@media all and (max-width: 1320px) and (min-width: 1201px) {
+    .menu_pad_right {
+        padding-right: 0;
+    }
+}
+
+@media all and (max-width: 1200px) and (min-width: 1143px) {
+    .menu_pad_right {
+        padding-right: 0;
+    }
+
+    .site_navbar .navbar-light .navbar-nav .nav-link {
+        font-size: 13px;
+    }
+}
+
+@media all and (max-width: 1142px) and (min-width: 992px) {
+    .menu_pad_right {
+        padding-right: 5px;
+    }
+
+    .site_navbar .navbar-light .navbar-nav .nav-link {
+        padding: 0.2rem;
+        font-size: 12px;
+    }
+}
+
+@media all and (max-width: 1192px) and (min-width: 992px) {
+    .member_block {
+        -webkit-flex: 0 0 17.2%;
+        -moz-flex: 0 0 17.2%;
+        -moz-box-flex: 0 0 17.2%;
+        -ms-flex: 0 0 17.2%;
+        flex: 0 0 17.2%;
+    }
+}
+
+@media all and (max-width: 991px) {
+    .site_navbar {
+        padding: 0;
+    }
+
+    .bg-light {
+        -webkit-box-pack: end;
+        -ms-flex-pack: end;
+        justify-content: flex-end;
+        border-bottom: none;
+        background-image: -o-linear-gradient(45deg, rgba(38, 19, 117, 0.8) 0%, rgba(179, 14, 36, 0.9) 100%);
+        background-image: -webkit-linear-gradient(45deg, rgba(38, 19, 117, 0.8) 0%, rgba(179, 14, 36, 0.9) 100%);
+        background-image: linear-gradient(45deg, rgba(38, 19, 117, 0.8) 0%, rgba(179, 14, 36, 0.9) 100%);
+    }
+
+    .site_navbar .collapse.show {
+        overflow-y: auto;
+    }
+
+    .site_navbar .navbar-light .navbar-toggler {
+        border: 1px solid transparent;
+        color: #fff;
+    }
+
+    .site_navbar .navbar-light .navbar-toggler-icon {
+        background-image: url(../img/hamburger-menu.png);
+        height: 1em;
+    }
+
+    .site_navbar ul.navbar-nav.mr-auto.mt-2.mt-lg-0.flex_align_center {
+        border-top: 1px solid rgba(255,255,255,0.4);
+        padding-top: 10px;
+    }
+
+    .page_header {
+        display: block;
+        text-align: center;
+    }
+
+    .page_header>span {
+        display: inline-block;
+        width: 100%;
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    .medals_container {
+        flex-wrap: wrap;
+    }
+
+    .medal_block {
+        margin-right: 0;
+    }
+
+    .sports_calendar_btn .site-btn {
+        background: #fff;
+        color: #402c9f;
+        font-weight: bold;
+        padding: 0px 15px;
+        font-size: 14px;
+        line-height: 40px;
+    }
+}
+
+@media all and (max-width: 991px) and (min-width: 550px) {
+    .member_block .card-img-overlay {
+        padding: 0.7rem;
+    }
+
+    .member_block h5.card-title {
+        font-size: 1rem;
+    }
+
+    .member_block {
+        -webkit-flex: 0 0 22%;
+        -moz-flex: 0 0 22%;
+        -moz-box-flex: 0 0 22%;
+        -ms-flex: 0 0 22%;
+        flex: 0 0 22%;
+        margin-bottom: 1rem;
+        margin-right: 1rem;
+    }
+
+    .member_block:nth-child(4n+0) {
+        margin-right: 0 !important;
+    }
+
+    .member_block:nth-child(5n+0) {
+        margin-right: 1rem;
+    }
+}
+
+@media all and (max-width: 991px) and (min-width: 768px) {
+    #site_intro {
+        height: 550px;
+    }
+
+    .banner_logo a {
+        display: inline-block;
+        max-width: 200px;
+        overflow: hidden;
+    }
+
+    .member_block {
+        -webkit-flex: 0 0 22.3%;
+        -moz-flex: 0 0 22.3%;
+        -moz-box-flex: 0 0 22.3%;
+        -ms-flex: 0 0 22.3%;
+        flex: 0 0 22.3%;
+        margin-bottom: 1.5rem;
+        margin-right: 1.5rem;
+    }
+
+    .medal_block {
+        -webkit-flex: 0 1 51%;
+        -moz-flex: 0 1 51%;
+        -moz-box-flex: 0 1 51%;
+        -ms-flex: 0 1 51%;
+        flex: 0 1 51%;
+    }
+}
+
+@media all and (max-width: 767px) {
+    #site_intro {
+        height: 500px;
+    }
+
+    .site_navbar .bg-light {
+        padding: 8px;
+    }
+
+    .social_bar ul.social_list>li>a {
+        font-size: 0.6571rem;
+        padding: 8px 4px;
+    }
+
+    .banner_content {
+        margin-top: 100px;
+    }
+
+    .banner_content .flex_align_vertical {
+        -webkit-box-orient: vertical!important;
+        -webkit-box-direction: reverse!important;
+        -ms-flex-direction: column-reverse!important;
+        flex-direction: column-reverse!important;
+    }
+
+    .download_app {
+        text-align: center;
+    }
+
+    .banner-text {
+        display: none;
+    }
+
+    .banner_logo a {
+        display: inline-block;
+        max-width: 200px;
+        overflow: hidden;
+    }
+
+    .medal_details_blocks {
+        padding: 0 15px;
+    }
+
+    .medal_block {
+        -webkit-flex: 0 1 100%;
+        -moz-flex: 0 1 100%;
+        -moz-box-flex: 0 1 100%;
+        -ms-flex: 0 1 100%;
+        flex: 0 1 100%;
+        max-width: 300px;
+    }
+
+    #fire_players_table thead th:nth-child(5) {
+        display: none;
+    }
+
+    .sports_calendar_btn {
+        text-align: center;
+    }
+
+    .sports_calendar_btn .site-btn {
+        background: #402c9f;
+        color: #fff;
+        font-weight: bold;
+        padding: 0px 15px;
+        font-size: 14px;
+        line-height: 40px;
+    }
+
+    .sports_calendar_btn .site-btn:hover {
+        background: #fff;
+        color: #402c9f;
+    }
+
+    .marquee_holder a {
+        font-size: 20px;
+    }
+}
+
+@media all and (max-width: 549px) {
+    .member_block .card-img-overlay {
+        padding: 0.7rem;
+    }
+
+    .member_block h5.card-title {
+        font-size: 1rem;
+    }
+}
+
+@media all and (max-width: 549px) and (min-width: 435px) {
+    .privacy_wrapper {
+        margin: 100px 0;
+    }
+}
+
+@media all and (max-width: 434px) {
+    .privacy_wrapper {
+        margin: 125px 0 50px;
+    }
+}
+
+@media all and (max-width: 549px) and (min-width: 430px) {
+    .member_block {
+        -webkit-flex: 0 0 48%;
+        -moz-flex: 0 0 48%;
+        -moz-box-flex: 0 0 48%;
+        -ms-flex: 0 0 48%;
+        flex: 0 0 48%;
+        margin-bottom: 1rem;
+        margin-right: 1rem;
+    }
+
+    .member_block:nth-child(2n+0) {
+        margin-right: 0 !important;
+    }
+
+    .member_block:nth-child(5n+0) {
+        margin-right: 1rem;
+    }
+}
+
+@media all and (max-width: 429px) and (min-width: 350px) {
+    .member_block {
+        -webkit-flex: 0 0 100%;
+        -moz-flex: 0 0 100%;
+        -moz-box-flex: 0 0 100%;
+        -ms-flex: 0 0 100%;
+        flex: 0 0 100%;
+        margin-bottom: 1rem;
+        margin-right: 0 !important;
+    }
+}
+
+@media all and (max-width: 991px) {
+    .wave-shape {
+        margin-bottom: 0;
+    }
+
+    .portfolio_filter .navbar {
+        justify-content: flex-end;
+        -webkit-box-align: flex-end;
+        -ms-flex-align: flex-end;
+        -ms-flex-pack: flex-end;
+    }
+
+    .portfolio_filter .navbar .navbar-toggler {
+        border: none;
+    }
+}
+
+@media all and (max-width: 768px) {
+    a.site-btn.top_45 {
+        margin-top: 25px;
+    }
+
+    .portfolio_filter ul li {
+        float: none;
+        display: inline-block;
+    }
+}
+
+@media all and (min-width: 768px) {
+    #mobile_filters,
+    #mobile_filters_2019 {
+        display: none;
+    }
+
+    .fire_filters .dataTables_length label {
+        margin: 0;
+    }
+}
+
+@media all and (max-width: 767px) {
+    #desktop_filters,
+    #desktop_filters_2019 {
+        display: none;
+    }
+
+    .mobile_padding {
+        padding: 0 15px;
+    }
+
+    .section-title {
+        padding: 0 15px;
+    }
+
+    .location_block {
+        margin-right: 0;
+    }
+
+    .achieve_row {
+        margin-bottom: 40px;
+    }
+
+    .achieve_image,
+    .achieve_text {
+        max-width: 100%;
+        -webkit-flex: 0 0 100%;
+        -moz-flex: 0 0 100%;
+        -moz-box-flex: 0 0 100%;
+        -ms-flex: 0 0 100%;
+        flex: 0 0 100%;
+    }
+
+    .achieve_text {
+        padding-left: 0;
+    }
+
+    .row_reverse .achieve_text {
+        padding-right: 0;
+        padding-left: 0;
+    }
+
+    .perfectScroll {
+        max-height: 600px;
+    }
+
+    .achieve_text h2 {
+        padding-top: 25px;
+    }
+
+    .home .home-inner {
+        padding: 0 15px;
+    }
+
+    .section-title .title br,
+    .home .home-inner br {
+        content: "";
+    }
+
+    br.breakbr {
+        content: unset !important;
+    }
+
+    .fire_filters {
+        display: block;
+        text-align: center;
+    }
+
+    .fire_filters .dataTables_paginate ul.pagination {
+        -webkit-box-pack: center !important;
+        -ms-flex-pack: center !important;
+        justify-content: center !important;
+        margin-top: 10px !important;
+    }
+
+    .fire_filters .dataTables_length label {
+        margin: 10px 0 0;
+    }
+}
+
+@media all and (max-width: 576px) {
+	.social_bar .flex_display {
+		display: block;
+		text-align: center;
+	}
+
+    #player_gallery {
+        padding: 0 15px;
+    }
+
+    .location_area {
+        padding: 0 15px;
+    }
+
+    .single_item {
+        margin-bottom: 15px;
+    }
+
+    .achieve_row {
+        padding: 0 15px;
+    }
+
+    .achieve_text h2 {
+        font-size: 18px;
+        line-height: 30px;
+    }
+
+    .achieve_text ul li {
+        font-size: 16px;
+        line-height: 26px;
+    }
+
+    .privacy_content_main h1 {
+        font-size: 25px;
+    }
+
+    .privacy_content h4 {
+        font-size: 18px;
+    }
+
+    .privacy_content_main p,
+    .privacy_content p {
+        font-size: 13px;
+        line-height: 26px;
+    }
+
+    .medal_details_blocks h2 {
+        font-size: 24px;
+    }
+}
+
+@media all and (min-width: 480px) {
+    #small_calendar {
+        display: none;
+    }
+}
+
+@media all and (max-width: 480px) {
+    #big_calendar {
+        display: none;
+    }
+
+    .page_header h4 {
+        font-size: 16px;
+        line-height: 22px;
+    }
+
+    .medal_block {
+        padding-bottom: 2px;
+    }
+
+    .download_app>ul>li>a {
+        width: 120px;
+    }
+}
+
+@media all and (max-width: 481px) {
+    .section-title .title {
+        font-size: 23px;
+        line-height: 28px;
+    }
+}
+
+@media all and (max-width: 402px) {
+	.social_bar ul.social_list {
+		padding: 5px 0;
+	}
+
+	.social_bar ul.social_list>li>a {
+		padding: 1px 4px;
+	}
+}
+
+@media all and (max-width: 399px) {
+    footer p {
+        font-size: 12px;
+        line-height: 22px;
+    }
+}
+
+@media all and (max-width: 387px) {
+    .page_header>span>a:nth-child(3) {
+        margin-top: 10px;
+    }
+}

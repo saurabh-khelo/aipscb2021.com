@@ -1,0 +1,996 @@
+
+body {
+	color: #676a6c;
+	font-family: "open sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+	font-size: 13px;
+}
+
+.title-height .ibox-title {
+	height: auto;
+}
+
+.title-height .ibox-title h2 {
+	display: inline-block;
+	float: left;
+	font-size: 26px;
+	margin: 25px 0 7px;
+	padding: 0;
+	text-overflow: ellipsis;
+	color: #4e4e4e;
+	max-width: 820px;
+	word-warp: break-word;
+}
+
+.title-height .ibox-tools p {
+	font-size: 16px;
+	margin: 0 0 0px;
+	color: #C52D2F;
+}
+
+.title-height .ibox-tools small {
+	font-size: 80%;
+}
+
+.title-height .ibox-tools {
+	display: inline-block;
+	float: right;
+	margin-top: 10px;
+	padding: 0;
+	position: relative;
+	text-align: right;
+}
+
+.scroll_fix {
+	overflow: auto;
+	border-top: 1px solid #d8d8d8;
+}
+
+.g_gracket {
+	width: -moz-max-content;
+	width: -webkit-max-content;
+	width: -ms-max-content;
+	width: -o-max-content;
+	background-color: #fff;
+	padding: 55px 15px 5px;
+	line-height: 100%;
+	position: relative;
+	overflow: hidden;
+}
+
+.g_round {
+	float: left;
+	margin-right: 70px;
+}
+
+.g_game {
+	position: relative;
+	margin-bottom: 15px;
+}
+
+.g_gracket h3 {
+	margin: 0;
+	padding: 8px;
+	font-size: 16px;
+	font-weight: normal;
+	color: #fff;
+	line-height: normal;
+	text-align: center;
+}
+
+.g_team {
+	background: #253858;
+}
+
+.g_team:last-child {
+	background: #d2d2d2;
+}
+
+.g_round:last-child {
+	margin-right: 20px;
+}
+
+.g_winner {
+	background: #253858;
+}
+
+.g_winner .g_team {
+	background: none;
+}
+
+.g_current {
+	cursor: pointer;
+	background: #4980f9 !important;
+}
+
+.g_round_label {
+	top: -5px;
+	font-weight: normal;
+	color: #CCC;
+	text-align: center;
+	font-size: 18px;
+}
+
+.g_round {
+	margin-right: 50px;
+	margin-top: 35px !important;
+}
+
+.g_game .btn-group {
+	margin-top: 23px;
+}
+
+.g_team {
+	margin-left: 35px;
+}
+
+.g_gracket h3 {
+	min-width: 121px;
+}
+
+.g_winner .g_team {
+	margin-left: 0px;
+}
+
+.mb0 {
+	margin-bottom: 0px;
+}
+
+.g_round_label {
+	color: #fff !important;
+	font-size: 18px;
+	font-weight: normal;
+	margin: 20px 0 20px 33px;
+	padding: 5px 0;
+	text-align: center;
+	top: -5px;
+}
+
+.btn-circle {
+	border-radius: 15px;
+	font-size: 12px;
+	height: 30px;
+	line-height: 1.42857;
+	padding: 6px 0;
+	text-align: center;
+	width: 30px;
+}
+
+.btn-success {
+	background-color: #1c84c6;
+	border-color: #1c84c6;
+	color: #ffffff;
+}
+
+.btn-outline {
+	background-color: transparent;
+	color: inherit;
+	transition: all 0.5s ease 0s;
+}
+
+.btn-success:hover,
+.btn-success:focus,
+.btn-success:active,
+.btn-success.active,
+.open .dropdown-toggle.btn-success {
+	background-color: #4980f9;
+	border-color: #4980f9;
+	color: #ffffff;
+}
+
+.barcket-nav .navbar-brand {
+	padding: 0 10px;
+	margin: 0;
+	background: #fff;
+	border-radius: 5px;
+	-maz-border-radius: 5px;
+	-webkit-border-radius: 5px;
+}
+
+.barcket-nav .navbar-inverse .navbar-brand:hover,
+.navbar-inverse .navbar-brand:focus {
+	background-color: #fff;
+	color: #fff;
+}
+
+.barcket-nav .navbar-brand .img-responsive {
+	display: inline;
+	height: auto;
+	max-width: 100%;
+}
+
+.barcket-nav .navbar {
+	border-radius: 0;
+	margin-bottom: 0;
+	background: #151515;
+	padding: 15px 0;
+	padding-bottom: 0;
+	min-height: 85px;
+}
+
+.barcket-nav .navbar-nav {
+	margin-top: 12px;
+}
+
+.barcket-nav .navbar-nav>li {
+	margin-left: 20px;
+	padding-bottom: 28px;
+}
+
+.barcket-nav .navbar-inverse .navbar-nav > li > a {
+	padding: 5px 12px;
+	margin: 0;
+	border-radius: 3px;
+	color: #fff;
+	line-height: 24px;
+	display: inline-block;
+}
+
+.barcket-nav .navbar-inverse .navbar-nav > li > a:hover {
+	background-color: #1AB394;
+	color: #fff;
+}
+
+.barcket-nav .navbar-inverse {
+	border: none;
+}
+
+.barcket-nav .navbar-inverse .navbar-brand {
+	font-size: 36px;
+	line-height: 50px;
+	color: #fff;
+}
+
+.barcket-nav .navbar-inverse .navbar-nav > .active > a,
+.navbar-inverse .navbar-nav > .active > a:hover,
+.navbar-inverse .navbar-nav > .active > a:focus,
+.navbar-inverse .navbar-nav > .open > a,
+.navbar-inverse .navbar-nav > .open > a:hover,
+.navbar-inverse .navbar-nav > .open > a:focus {
+	background-color: #c52d2f;
+	color: #fff;
+}
+
+.barcket-nav .navbar-inverse .navbar-nav .dropdown-menu {
+	background-color: rgba(0,0,0,.85);
+	-webkit-box-shadow: 0 3px 8px rgba(0, 0, 0, 0.125);
+	-moz-box-shadow: 0 3px 8px rgba(0, 0, 0, 0.125);
+	box-shadow: 0 3px 8px rgba(0, 0, 0, 0.125);
+	border: 0;
+	padding: 0;
+	margin-top: 0;
+	border-top: 0;
+	border-radius: 0;
+	left: 0;
+}
+
+.barcket-nav .navbar-inverse .navbar-nav .dropdown-menu:before {
+	position: absolute;
+	top: 0;
+}
+
+.barcket-nav .navbar-inverse .navbar-nav .dropdown-menu > li > a {
+	padding: 8px 15px;
+	color: #fff;
+}
+
+.barcket-nav .navbar-inverse .navbar-nav .dropdown-menu > li:hover > a,
+.navbar-inverse .navbar-nav .dropdown-menu > li:focus > a,
+.navbar-inverse .navbar-nav .dropdown-menu > li.active > a {
+	background-color: #c52d2f;
+	color: #fff;
+}
+
+.barcket-nav .navbar-inverse .navbar-nav .dropdown-menu > li:last-child > a {
+	border-radius: 0 0 3px 3px;
+}
+
+.barcket-nav .navbar-inverse .navbar-nav .dropdown-menu > li.divider {
+	background-color: transparent;
+}
+
+.barcket-nav .navbar-inverse .navbar-collapse,
+.navbar-inverse .navbar-form {
+	border-top: 0;
+	padding-bottom: 0;
+}
+
+.barcket-nav .dropdown-menu > li > a:hover,
+.dropdown-menu > li > a:focus {
+	background: #1AB394;
+	color: #fff;
+	text-decoration: none;
+}
+
+.barcket-container {
+	margin-top: 100px;
+	background: #f5f5f5;
+	padding-bottom: 15px;
+}
+
+.tour_name {
+	font-size: 18px;
+	padding: 0;
+	text-overflow: ellipsis;
+	color: #333;
+	word-warp: break-word;
+}
+
+.tour_name_sport {
+	font-size: 18px;
+	text-align: right;
+	color: #C52D2F;
+}
+
+.content_bg {
+	background: #fff;
+	border-top: 1px solid #d8d8d8;
+}
+
+.tour_tab .nav-tabs > li.active > a,
+.nav-tabs > li.active > a:hover,
+.nav-tabs > li.active > a:focus {
+	-moz-border-bottom-colors: none;
+	-moz-border-left-colors: none;
+	-moz-border-right-colors: none;
+	-moz-border-top-colors: none;
+	background-color: #1AB394;
+	border-color: #ddd #ddd transparent;
+	border-image: none;
+	border-style: solid;
+	border-width: 1px;
+	color: #fff !important;
+	cursor: default;
+	border-radius: 4px 4px 0 0;
+}
+
+.tour_tab .nav-tabs > li > a {
+	background: #333;
+	border: 1px solid transparent;
+	border-radius: 4px 4px 0 0;
+	line-height: 1.42857;
+	margin-right: 2px;
+	color: #f1f1f1;
+}
+
+.tour_tab .nav-tabs {
+	margin-top: 15px !important;
+}
+
+.tour_tab .nav > li > a:hover,
+.nav > li > a:focus {
+	background-color: #1AB394 !important;
+	text-decoration: none;
+}
+
+.tour_tab .nav-tabs {
+	border-bottom: 0 solid #ddd;
+}
+
+.red_Title {
+	color: #C52D2F;
+	padding: 15px;
+	font-size: 16px;
+}
+
+.tour_match {
+	border-top: 1px solid #f0f0f0;
+	border-bottom: 1px solid #f0f0f0;
+	padding: 10px 0;
+	word-wrap: break-word;
+}
+
+.tour_match:hover {
+	background-color: #f1f1f1;
+}
+
+.tour_tab .tab-border {
+	border: 1px solid #e7e7e7;
+	border-radius: 2px;
+	padding: 0px;
+}
+
+.semi_h {
+	padding: 10px;
+	background-color: #C52D2F;
+	color: #fff;
+}
+
+.overall a {
+	color: #38566e;
+	font-family: unset;
+	font-size: 14px;
+	font-weight: bold;
+}
+
+.tour_tab .tab-content {
+	border: 1px solid #e7e7e7;
+	border-radius: 0px;
+	padding: 0px;
+}
+
+.vs {
+	color: #1c84c6;
+	font-size: 20px;
+	left: 0px;
+	position: absolute;
+	right: 0;
+	top: 7px;
+}
+
+.blue-bg {
+	background-color: #1c84c6;
+	color: #ffffff;
+}
+
+.heading_height h2 {
+	height: 55px;
+	margin: 10px 0;
+	overflow: hidden;
+	font-weight: 100 !important;
+	font-size: 24px;
+	font-family: "open sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.f_f {
+	font-family: "open sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+	font-weight: 100 !important;
+	font-size: 25px;
+}
+
+/* CSS for Teams Tab */
+
+.team_list {
+	color: #38566E;
+}
+
+.owner {
+	color: #DA0040;
+}
+
+/* CSS for Team Popup */
+
+.team_popup {
+	border-left: 1px solid #333333;
+}
+
+.team_popup span {
+	margin-left: 4px;
+	padding: 4px 8px;
+	color: white;
+}
+
+.win {
+	background-color: #0B9C00;
+}
+
+.tie {
+	background-color: #999;
+}
+
+.lose {
+	background-color: #D12929;
+}
+
+.team_match {
+	padding-top: 20px;
+}
+
+/* CSS for Single Venue Popup */
+
+
+#single_venue i,
+h3 {
+	color: #C52D2F;
+}
+
+#single_venue tbody {
+	font-size: 11px;
+}
+
+#single_venue tbody strong {
+	color: #C52D2F;
+}
+
+#single_venue h3 {
+	font-size: 13px;
+	font-weight: bold;
+	line-height: 0;
+}
+
+/* CSS for Schedule Popup */
+
+#schedule i {
+	color: #C52D2F;
+}
+
+.schedule_hover:hover {
+	background-color: #F8EDED;
+}
+
+.schedule_hover {
+	padding: 10px;
+}
+
+/* CSS for match_detail_result Popup */
+
+.result {
+	padding: 5px;
+}
+
+.score_tag {
+	background-color: #c52d2f;
+	border-radius: 5px;
+	color: #fff;
+	padding: 8px;
+}
+
+.inning {
+	border-top: 1px solid #ccc;
+ solid grey;
+	border-bottom: 1px solid #ccc;
+}
+
+.inn {
+	margin-left: 15px;
+	margin-right: 15px;
+}
+
+.inning:hover {
+	background-color: #F8EDED;
+}
+ @media screen and (max-width: 768px) {
+
+.team_popup {
+	border-left: none;
+}
+}
+
+.act {
+	background-color: #C52D2F;
+}
+@media only screen and (max-width:400px) {
+
+.nav-tabs > li {
+	float: none;
+	margin-bottom: 1px;
+}
+
+.tour_tab .nav-tabs > li > a {
+	border: 1px solid transparent;
+	border-radius: 0px 0px 0 0;
+	line-height: 1.42857;
+	margin-right: 2px;
+}
+
+.tour_tab .nav-tabs > li.active > a,
+.nav-tabs > li.active > a:hover,
+.nav-tabs > li.active > a:focus {
+	-moz-border-bottom-colors: none;
+	-moz-border-left-colors: none;
+	-moz-border-right-colors: none;
+	-moz-border-top-colors: none;
+	background-color: #c52d2f;
+	border-color: #ddd #ddd transparent;
+	border-image: none;
+	border-radius: 0px 0px 0 0;
+	border-style: solid;
+	border-width: 1px;
+	color: #fff;
+	cursor: default;
+}
+}
+
+/* COLORS */
+
+.text-navy {
+	color: #1ab394;
+}
+
+.text-primary {
+	color: inherit;
+}
+
+.text-success {
+	color: #1c84c6;
+}
+
+.text-info {
+	color: #23c6c8;
+}
+
+.text-warning {
+	color: #f8ac59;
+}
+
+.text-danger {
+	color: #ed5565;
+}
+
+.text-muted {
+	color: #888888;
+}
+
+/* MARGINS & PADDINGS
+-------------------------------------------------- */
+
+.p-xxs {
+	padding: 5px;
+}
+
+.p-xs {
+	padding: 10px;
+}
+
+.p-sm {
+	padding: 15px;
+}
+
+.p-m {
+	padding: 20px;
+}
+
+.p-md {
+	padding: 25px;
+}
+
+.p-lg {
+	padding: 30px;
+}
+
+.p-xl {
+	padding: 40px;
+}
+
+.m-xxs {
+	margin: 2px 4px;
+}
+
+.m-xs {
+	margin: 5px;
+}
+
+.m-sm {
+	margin: 10px;
+}
+
+.m {
+	margin: 15px;
+}
+
+.m-md {
+	margin: 20px;
+}
+
+.m-lg {
+	margin: 30px;
+}
+
+.m-xl {
+	margin: 50px;
+}
+
+.m-n {
+	margin: 0 !important;
+}
+
+.m-l-none {
+	margin-left: 0;
+}
+
+.m-l-xs {
+	margin-left: 5px;
+}
+
+.m-l-sm {
+	margin-left: 10px;
+}
+
+.m-l {
+	margin-left: 15px;
+}
+
+.m-l-md {
+	margin-left: 20px;
+}
+
+.m-l-lg {
+	margin-left: 30px;
+}
+
+.m-l-xl {
+	margin-left: 40px;
+}
+
+.m-l-n-xxs {
+	margin-left: -1px;
+}
+
+.m-l-n-xs {
+	margin-left: -5px;
+}
+
+.m-l-n-sm {
+	margin-left: -10px;
+}
+
+.m-l-n {
+	margin-left: -15px;
+}
+
+.m-l-n-md {
+	margin-left: -20px;
+}
+
+.m-l-n-lg {
+	margin-left: -30px;
+}
+
+.m-l-n-xl {
+	margin-left: -40px;
+}
+
+.m-t-none {
+	margin-top: 0;
+}
+
+.m-t-xxs {
+	margin-top: 1px;
+}
+
+.m-t-xs {
+	margin-top: 5px;
+}
+
+.m-t-sm {
+	margin-top: 10px;
+}
+
+.m-t {
+	margin-top: 15px;
+}
+
+.m-t-md {
+	margin-top: 20px;
+}
+
+.m-t-lg {
+	margin-top: 30px;
+}
+
+.m-t-xl {
+	margin-top: 40px;
+}
+
+.m-t-n-xxs {
+	margin-top: -1px;
+}
+
+.m-t-n-xs {
+	margin-top: -5px;
+}
+
+.m-t-n-sm {
+	margin-top: -10px;
+}
+
+.m-t-n {
+	margin-top: -15px;
+}
+
+.m-t-n-md {
+	margin-top: -20px;
+}
+
+.m-t-n-lg {
+	margin-top: -30px;
+}
+
+.m-t-n-xl {
+	margin-top: -40px;
+}
+
+.m-r-none {
+	margin-right: 0;
+}
+
+.m-r-xxs {
+	margin-right: 1px;
+}
+
+.m-r-xs {
+	margin-right: 5px;
+}
+
+.m-r-sm {
+	margin-right: 10px;
+}
+
+.m-r {
+	margin-right: 15px;
+}
+
+.m-r-md {
+	margin-right: 20px;
+}
+
+.m-r-lg {
+	margin-right: 30px;
+}
+
+.m-r-xl {
+	margin-right: 40px;
+}
+
+.m-r-n-xxs {
+	margin-right: -1px;
+}
+
+.m-r-n-xs {
+	margin-right: -5px;
+}
+
+.m-r-n-sm {
+	margin-right: -10px;
+}
+
+.m-r-n {
+	margin-right: -15px;
+}
+
+.m-r-n-md {
+	margin-right: -20px;
+}
+
+.m-r-n-lg {
+	margin-right: -30px;
+}
+
+.m-r-n-xl {
+	margin-right: -40px;
+}
+
+.m-b-none {
+	margin-bottom: 0;
+}
+
+.m-b-xxs {
+	margin-bottom: 1px;
+}
+
+.m-b-xs {
+	margin-bottom: 5px;
+}
+
+.m-b-sm {
+	margin-bottom: 10px;
+}
+
+.m-b {
+	margin-bottom: 15px;
+}
+
+.m-b-md {
+	margin-bottom: 20px;
+}
+
+.m-b-lg {
+	margin-bottom: 30px;
+}
+
+.m-b-xl {
+	margin-bottom: 40px;
+}
+
+.m-b-n-xxs {
+	margin-bottom: -1px;
+}
+
+.m-b-n-xs {
+	margin-bottom: -5px;
+}
+
+.m-b-n-sm {
+	margin-bottom: -10px;
+}
+
+.m-b-n {
+	margin-bottom: -15px;
+}
+
+.m-b-n-md {
+	margin-bottom: -20px;
+}
+
+.m-b-n-lg {
+	margin-bottom: -30px;
+}
+
+.m-b-n-xl {
+	margin-bottom: -40px;
+}
+
+.space-15 {
+	margin: 15px 0;
+}
+
+.space-20 {
+	margin: 20px 0;
+}
+
+.space-25 {
+	margin: 25px 0;
+}
+
+.space-30 {
+	margin: 30px 0;
+}
+
+/* GLOBAL  */
+
+.no-padding {
+	padding: 0 !important;
+}
+
+.no-borders {
+	border: none !important;
+}
+
+.no-margins {
+	margin: 0 !important;
+}
+
+.no-top-border {
+	border-top: 0 !important;
+}
+
+/* match details for on schedule */
+
+.match_sche_de .btn-success.btn-outline {
+	color: #fff;
+	border-color: #fff;
+	background-color: #F30;
+}
+
+.match_sche_de .btn-success:hover,
+.match_sche_de .btn-success:focus,
+.match_sche_de .btn-success:active,
+.match_sche_de .btn-success.active,
+.match_sche_de .open .dropdown-toggle.btn-success {
+	background-color: #fff;
+	border-color: #F30;
+	color: #F30;
+}
+
+.match_sche_de .btn-primary.btn-outline:hover,
+.match_sche_de .btn-success.btn-outline:hover,
+.match_sche_de .btn-info.btn-outline:hover,
+.match_sche_de .btn-warning.btn-outline:hover,
+.match_sche_de .btn-danger.btn-outline:hover {
+	color: #F30;
+}
+
+/* match details after result */
+
+.match_res_de .btn-success.btn-outline {
+	color: #fff;
+	border-color: #fff;
+	background-color: #4980f9;
+}
+
+.match_res_de .btn-success:hover,
+.match_res_de .btn-success:focus,
+.match_res_de .btn-success:active,
+.match_res_de .btn-success.active,
+.match_res_de .open .dropdown-toggle.btn-success {
+	background-color: #fff;
+	border-color: #4980f9;
+	color: #4980f9;
+}
+
+.match_res_de .btn-primary.btn-outline:hover,
+.match_res_de .btn-success.btn-outline:hover,
+.match_res_de .btn-info.btn-outline:hover,
+.match_res_de .btn-warning.btn-outline:hover,
+.match_res_de .btn-danger.btn-outline:hover {
+	color: #4980f9;
+}

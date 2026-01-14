@@ -1,0 +1,534 @@
+@media all and (min-width: 1367px) {
+    .enterCluster:after {
+        background-size: 45%;
+    }
+}
+
+@media all and (max-width: 1084px) and (min-width: 992px) {
+    .clstrPgeNav .navbar .nav-link.js-scroll-trigger {
+        font-size: 0.7125rem;
+    }
+}
+
+@media all and (min-width: 991px) {
+    .barApend,
+    .scrlrLogoNav {
+        display: none;
+    }
+}
+
+@media all and (max-width: 991px) {
+    .site_nav {
+        text-align: left;
+    }
+
+    .site_nav .navbar-nav {
+        padding: 1rem;
+        flex-direction: unset;
+        flex-wrap: wrap;
+    }
+
+    .site_nav .navbar-light .navbar-collapse .navbar-nav > li {
+        margin-left: 0;
+        -webkit-flex:0 0 100%;
+        -moz-flex:0 0 100%;
+        -moz-box-flex:0 0 100%;
+        -ms-flex:0 0 100%;
+        flex:0 0 100%;
+    }
+    
+    .enterCluster:after {
+        background-size: contain;
+    }
+
+    .barApend {
+        background: #fff;
+        padding: 0.5rem 0;
+        width: 100%;
+        display: block;
+    }
+
+    .barApend .clstrTmrCntnt {
+        justify-content: center;
+        -webkit-box-align: center;
+        -ms-flex-align: center;
+        -ms-flex-pack: center;
+    }
+
+    .barApend .clstrTmrCntnt p {
+        letter-spacing: unset;
+        font-size: 1rem;
+        display: inline-block;
+    }
+
+    #clstrTimer {
+        font-size: 0.9rem;
+        display: -webkit-inline-flex;
+        display: -ms-inline-flexbox;
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        min-width: 120px;
+    }
+    
+    #clstrTmrBar,
+    .minutero {
+        display: none;
+    }
+
+    .clstrPgeNav .collapse.show {
+        background: #f7f7f7;
+        margin-top: 0.5rem;
+        border-radius: 4px;
+        padding: 0.5rem 0.9375rem;
+    }
+
+    .clstrPgeNav .navbar .nav-item {
+        margin-right: 0;
+    }
+
+    li.nav-item.nav_facebook,
+    li.nav-item.nav_twitter {
+        -webkit-flex:0 !important;
+        -moz-flex:0 !important;
+        -moz-box-flex:0 !important;
+        -ms-flex:0 !important;
+        flex:0 !important;
+    }
+
+    li.nav-item.nav_twitter {
+        padding-left: 2rem;
+    }
+
+    .site_nav .navbar-light .navbar-collapse .navbar-nav > li > a {
+        padding: 0.5rem 0;
+    }
+
+    .fixed_sitenav {
+        padding: 0;
+    }
+
+    .fixed_sitenav .collapse.show {
+        background: #f7f7f7;
+        margin-top: 0.8rem;
+    }
+
+    .fixed_sitenav .navbar-light {
+        padding: 1rem 0;
+    }
+    
+    .fixed_sitenav .site_logo {
+        padding: 0 1rem;
+    }
+
+    .fixed_sitenav .navbar-toggler {
+        margin-right: 1rem;
+    }
+
+    .fixed_sitenav .navbar-nav {
+        padding: 1rem 2rem;
+    }
+
+    .teams_sldr:after {
+        right: 0;
+        left: 0;
+    }
+
+    .clstrAdres {
+        width: 100%;
+    }
+
+    .clstrAdres + .clstrAdres {
+        border-top: 1px solid #ddd;
+        padding-top: 1.25rem;
+    }
+    
+    .clstrPgeNav .scrlrLogoNav {
+        display: none;
+    }
+
+    .clstrFixedNav .scrlrLogoNav {
+        display: flex;
+        padding: 0 0.625rem;
+    }
+
+    .scrlrLogoNav {
+        text-align: center;
+        padding: 0.625rem;
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -moz-flex;
+        display: -moz-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-align-items: center;
+        -ms-flex-align: center;
+        align-items: center;
+        width: 75%;
+    }
+
+    .scrlrLogoNav > a {
+        max-width: 45px;
+        overflow: hidden;
+        display: inline-block;
+    }
+
+    .scrlrLogoNav > a > img {
+        display: block;
+        width: 100%;
+    }
+
+    .scrlrLogoNav p {
+        text-align: left;
+        padding-left: 0.9375rem;
+        margin-bottom: 0;
+    }
+
+    .scrlrLogoNav p a {
+        color: #d49d43;
+        text-decoration: none !important;
+        line-height: normal;
+        font-size: 0.9rem;
+        font-weight: 500;
+    }
+}
+
+@media all and (max-width: 991px) and (min-width: 768px) {
+    .clstrLogo p a {
+        font-size: 1.2rem;
+    }
+
+    .gmeprfleCol > ul > li {
+        -webkit-flex:0 0 48%;
+        -moz-flex:0 0 48%;
+        -moz-box-flex:0 0 48%;
+        -ms-flex:0 0 48%;
+        flex:0 0 48%;
+        margin-bottom: 0.9375rem;
+    }
+
+    .gmeprfleCol > ul > li:nth-child(2n+0) {
+        margin-right: 0;
+    }
+
+    .gmeprfleCol > ul > li:nth-child(3n+0) {
+        margin-right: 0.9375rem;
+    }
+}
+
+@media all and (max-width: 991px) and (min-width: 577px) {
+    .clstrPgeNav .navbar {
+        justify-content: flex-end;
+        -webkit-box-align: flex-end;
+        -ms-flex-align: flex-end;
+        -ms-flex-pack: flex-end;
+    }
+
+    .clstrFixedNav .navbar {
+        justify-content: space-between;
+        -webkit-box-align: space-between;
+        -ms-flex-align: space-between;
+        -ms-flex-pack: space-between;
+    }
+}
+
+@media all and (max-width: 767px) {
+    .clstrLogo p a {
+        font-size: 0.9rem;
+    }
+
+    .clstrBarCntnt h1 {
+        padding-right: 10px;
+        font-size: 0.775rem;
+    }
+
+    .site_logo a img {
+        padding: 0.4rem 0;
+    }
+
+    .site_nav {
+        text-align: left;
+    }
+
+    .site_logo a {
+        height: 50px;
+        white-space: normal;
+    }
+
+    .leftBnrLogo, .rgttBnrLogo {
+        position: absolute;
+        z-index: 2;
+        background: #fff;
+    }
+    
+    .leftBnrLogo {
+        left: 0;
+    }
+
+    .rgttBnrLogo {
+        right: 0;
+    }
+
+    .ssbBnrtxt small {
+        line-height: inherit;
+    }
+
+    .gmeprfleCol > ul > li {
+        -webkit-flex:0 0 100%;
+        -moz-flex:0 0 100%;
+        -moz-box-flex:0 0 100%;
+        -ms-flex:0 0 100%;
+        flex:0 0 100%;
+        margin-right: 0;
+        margin-bottom: 0.9375rem;
+    }
+
+    a.facebook_social {
+        margin-bottom: 35px;
+    }
+
+    .userTrim {
+        margin: 0 0.25rem;
+    }
+}
+
+@media all and (max-width: 650px) and (min-width: 577px) {
+    .barApend .clstrTmrCntnt p {
+        font-size: 0.9rem;
+    }
+
+    .scrlrLogoNav > a {
+        max-width: 65px;
+    }
+
+    .bnrMuscot > a > img {
+        max-height: 145px;
+    }
+}
+
+@media all and (max-width: 767px) and (min-width: 577px) {
+    .enTerTxtDiv {
+        padding-top: 12rem;
+    }
+
+    .ssbBnrtxt p {
+        font-size: 2rem;
+    }
+
+    .leftBnrLogo > a > img, .rgttBnrLogo > a > img {
+        max-height: 150px;
+    }
+
+    .wnng_head h1 {
+        font-size: 1.8rem;
+    }
+}
+
+@media all and (max-width: 576px) {
+    .clstrLogo {
+        display: block;
+        padding: 0.625rem 0;
+    }
+
+    .clstrLogo > a {
+        margin-bottom: 0.425rem;
+        max-width: 75px;
+    }
+
+    .clstrLogo p {
+        text-align: center;
+        padding-left: 0;
+    }
+
+    .wnng_head h1 {
+        font-size: 1.4rem;
+    }
+
+    .enTerTxtDiv {
+        padding-top: 10rem;
+    }
+
+    .leftBnrLogo > a > img, .rgttBnrLogo > a > img {
+        max-height: 110px;
+    }
+
+    .leftBnrLogo {
+        padding-left: 1.5rem;
+    }
+
+    .ssbBnrtxt p {
+        font-size: 1.9rem;
+    }
+
+    .ssbBnrtxt span {
+        font-size: 1.3rem;
+    }
+
+    .rgttBnrLogo {
+        padding-right: 1.5rem;
+    }
+
+    .site_socialmedia {
+        padding-bottom: 20px;
+    }
+
+    .site_contact {
+        margin-top: 30px;
+    }
+
+    .clstrCatgry > .table-responsive > .table > thead > tr > th,
+    .clstrCatgry > .table-responsive > .table > tbody > tr > td {
+        white-space: nowrap;
+    }
+    
+    .clstrPgeNav .navbar {
+        justify-content: center;
+        -webkit-box-align: center;
+        -ms-flex-align: center;
+        -ms-flex-pack: center;
+    }
+
+    .scrlrLogoNav {
+        width: 100%;
+        /*display: block !important;*/
+    }
+    
+    .scrlrLogoNav > a {
+        max-width: 55px;
+    }
+
+    .scrlrLogoNav p {
+        padding-left: 0;
+        text-align: center;
+    }
+
+    #prfSecSeven {
+        padding-bottom: 0;
+    }
+
+    .bnrMuscot {
+        display: none;
+    }
+}
+
+@media all and (max-width: 576px) and (min-width: 481px) {
+    .site_logo a span p {
+        font-size: 15px;
+    }
+    
+    .barApend .clstrTmrCntnt strong {
+        display: -webkit-box;
+        display:-webkit-flex;
+        display:-moz-flex;
+        display: -moz-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-align-items: flex-start;
+        -ms-flex-align: flex-start;
+        align-items: flex-start;
+    }
+
+    .barApend .clstrTmrCntnt p {
+        width: 70%;
+        font-size: 0.9rem;
+    }
+}
+
+@media all and (max-width: 480px) {
+    .site_logo a {
+        margin-right: 0;
+        flex-wrap: unset;
+    }
+
+    .site_logo a span p {
+        font-size: 11px;
+        width: 10rem;
+    }
+    
+    .barApend .clstrTmrCntnt strong {
+        text-align: center;
+    }
+
+    .barApend .clstrTmrCntnt p {
+        font-size: 0.9rem;
+        display: block;
+        padding-bottom: 0.3rem;
+    }
+}
+
+/* Css for select sport starts from here */
+@media all and (max-width: 991px) {
+    .slctSprtGlry > ul {
+        flex-wrap: wrap;
+        -webkit-align-items: unset;
+        -ms-flex-align: unset;
+        align-items: unset;
+    }
+}
+
+@media all and (max-width: 991px) and (min-width: 577px) {
+    .slctSprtGlry > ul > li {
+        -webkit-flex: 0 0 48%;
+        -moz-flex: 0 0 48%;
+        -moz-box-flex: 0 0 48%;
+        -ms-flex: 0 0 48%;
+        flex: 0 0 48%;
+        padding-right: 0;
+        margin: 0 10px 10px 0;
+    }
+
+    .slctSprtGlry > ul > li:nth-child(2n+0) {
+        margin-right: 0;
+    }
+}
+
+@media all and (max-width: 576px) {
+    .slctSprtGlry > ul > li {
+        -webkit-flex: 0 0 100%;
+        -moz-flex: 0 0 100%;
+        -moz-box-flex: 0 0 100%;
+        -ms-flex: 0 0 100%;
+        flex: 0 0 100%;
+        padding-right: 0;
+        margin: 0 0 0.9375rem;
+    }
+
+    .slctSprtGlry > ul > li:last-child {
+        margin-bottom: 0;
+    }
+
+    .ftrCntctList > ul {
+        padding: 0 0.625rem;
+    }
+
+    .ftrCntctList > ul > li {
+        display: flex;
+        -webkit-flex: auto;
+        -moz-flex: auto;
+        -moz-box-flex: auto;
+        -ms-flex: auto;
+        flex: auto;
+    }
+
+    .ftrCntctList > ul > li:last-child {
+        justify-content: flex-end;
+    }
+
+    .site_contact {
+        padding-bottom: 3.4rem;
+    }
+
+    .leftFter {
+        display: inline-block;
+    }
+
+    .leftFter span {
+        width: 100%;
+        left: 0;
+        position: absolute;
+        padding: 0.625rem 0;
+        bottom: 0;
+        text-align: center;
+    }
+}
+/* Css for select sport starts from ends */

@@ -1,0 +1,1498 @@
+.wowbook {
+    position: relative;
+    zoom: 1;
+    -ms-text-size-adjust: auto;
+    -webkit-text-size-adjust: auto;
+}
+
+.wowbook *,
+.wowbook-container * {
+    -moz-transition: none !important;
+    -webkit-transition: none !important;
+    transition: none !important;
+}
+
+.wowbook-origin {
+    z-index: 1;
+}
+
+.wowbook-page {
+    zoom: 1;
+}
+
+.wowbook-page-content {
+    position: absolute;
+    overflow: hidden;
+    background: white;
+    zoom: 1;
+    -webkit-backface-visibility: hidden;
+}
+
+.wowbook-loading .wowbook-page-content {
+    background-image: url(../img/aipscb-2019-events/loading.gif);
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+}
+
+
+.wowbook-loading .wowbook-zoomcontent {
+    opacity: 0;
+}
+
+.wowbook-zoomcontent {
+    opacity: 1;
+    -webkit-transition: opacity 0.5s ease-in;
+    -moz-transition: opacity 0.5s ease-in;
+    -o-transition: opacity 0.5s ease-in;
+    -ms-transition: opacity 0.5s ease-in;
+    transition: opacity 0.5s ease-in;
+}
+
+.wowbook.wowbook-loading {
+    background-image: url(../img/aipscb-2019-events/loading.gif);
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+}
+
+img.wowbook-lazy {
+    height: 100%;
+    left: 0;
+    position: absolute;
+    top: 0;
+    width: 100%;
+}
+
+.wowbook-fullscreen-fix {
+    height: 100% !important;
+    width: 100% !important;
+}
+
+.wowbook-left {}
+
+.wowbook-right {}
+
+.wowbook-disabled {}
+
+.wowbook-handle {
+    cursor: pointer;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    width: 50px;
+    z-index: 100001;
+    -webkit-transform: translate3d(0px, 0px, 10000px);
+}
+
+.wowbook-handle.wowbook-disabled {
+    display: none;
+}
+
+.wowbook-unselectable {
+    -moz-user-select: none;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+}
+
+.wowbook-page-content.wowbook-double-page {
+    padding: 0;
+}
+
+.wowbook-hardpage {
+    -moz-transform-style: preserve-3d;
+    -o-transform-style: preserve-3d;
+    -webkit-transform-style: preserve-3d;
+    -ms-transform-style: preserve-3d;
+    transform-style: preserve-3d;
+}
+
+.wowbook-3d-border {
+    background: #eee;
+    height: 100%;
+    left: 100%;
+    position: absolute;
+    top: 0;
+    width: 5px;
+    -moz-transform: rotateY(90deg);
+    -o-transform: rotateY(90deg);
+    -webkit-transform: rotateY(90deg);
+    -ms-transform: rotateY(90deg);
+    transform: rotateY(90deg);
+    -moz-transform-origin: 0 0 0;
+    -o-transform-origin: 0 0 0;
+    -webkit-transform-origin: 0 0 0;
+    -ms-transform-origin: 0 0 0;
+    transform-origin: 0 0 0;
+}
+
+.wowbook-left .wowbook-3d-border {
+    left: 0;
+}
+
+.wowbook-shadow-clipper {
+    position: absolute;
+    overflow: hidden;
+    z-index: 999;
+    zoom: 1;
+    -webkit-backface-visibility: hidden;
+}
+
+.wowbook-shadow-container {
+    display: none;
+    position: absolute;
+    z-index: 999;
+    zoom: 1;
+}
+
+.wowbook-shadow-internal {
+    background: url(../img/aipscb-2019-events/shadow_internal_fold.png) repeat-y;
+    height: 500px;
+    width: 200px;
+    position: absolute;
+    zoom: 1;
+    -webkit-backface-visibility: hidden;
+}
+
+.wowbook-shadow-fold {
+    background: url(../img/aipscb-2019-events/shadow_fold.png) right top repeat-y;
+    height: 500px;
+    width: 100px;
+    position: absolute;
+    zoom: 1;
+    -webkit-backface-visibility: hidden;
+}
+
+.wowbook-shadow-fold-flipped {
+    background-image: url(../img/aipscb-2019-events/shadow_fold_flip_h.png);
+}
+
+.wowbook-fold-gradient {
+    background: url(../img/aipscb-2019-events/fold_gradient.png) right top repeat-y;
+    height: 500px;
+    width: 125px;
+    position: absolute;
+    top: 0;
+    zoom: 1;
+    -webkit-backface-visibility: hidden;
+}
+
+.wowbook-fold-gradient-flipped {
+    background-image: url(../img/aipscb-2019-events/fold_gradient_flip_h.png);
+}
+
+.wowbook-fold-gradient-container {
+    position: absolute;
+    z-index: 1001;
+}
+
+.wowbook-gutter-shadow {
+    height: 100%;
+    width: 40px;
+    position: absolute;
+    top: 0;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.wowbook-left .wowbook-gutter-shadow {
+    background: url(../img/aipscb-2019-events/gutter_shadow_left.png) right top repeat-y;
+    right: 0;
+    width: 70px;
+}
+
+.wowbook-right .wowbook-gutter-shadow {
+    background: url(../img/aipscb-2019-events/gutter_shadow_right.png) right top repeat-y;
+    left: 0;
+}
+
+.wowbook-hard-page-shadow {
+    background: rgba(0, 0, 0, 0.2);
+    left: 0;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    transform: translatez(0);
+    -webkit-transform: translatez(0);
+}
+
+.wowbook-hard-page-dropshadow {
+    background: #888;
+    box-shadow: 0 0 7px 0px #666;
+    background: rgba(96, 96, 96, 0.5);
+    position: absolute;
+    top: 0;
+    z-index: 999;
+    transform: translatez(0);
+    -webkit-transform: translatez(0);
+}
+
+.wowbook-book-shadow {
+    -moz-box-shadow: 0 0 7px #666;
+    -ms-box-shadow: 0 0 7px #666;
+    -webkit-box-shadow: 0 0 7px #666;
+    -o-box-shadow: 0 0 7px #666;
+    box-shadow: 0 0 7px #666;
+}
+
+@media screen and (-webkit-min-device-pixel-ratio:0) {
+    .wowbook-shadow-internal,
+    .wowbook-gutter-shadow,
+    .wowbook-fold-gradient,
+    .wowbook-shadow-fold {
+        image-rendering: pixelated;
+    }
+}
+
+.wowbook-page-number {
+    bottom: 0;
+    padding-bottom: 0.3em;
+    position: absolute;
+    z-index: 1;
+}
+
+.wowbook-left .wowbook-page-number {
+    left: 0;
+    padding-left: 0.5em;
+}
+
+.wowbook-right .wowbook-page-number {
+    right: 0;
+    padding-right: 0.5em;
+}
+
+.wowbook-page-holded {}
+
+.wowbook-page-holded object {}
+
+.wowbook-thumbnails {
+    background: none;
+    left: 0px;
+    top: 0px;
+    position: absolute;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    image-rendering: optimizeQuality;
+    z-index: 10000;
+}
+
+.wowbook-thumbnails .wowbook-clipper {
+    overflow: hidden;
+    position: relative;
+    -webkit-overflow-scrolling: touch;
+}
+
+.wowbook-thumbnails ul {
+    position: relative;
+    margin: 0;
+    padding: 0;
+}
+
+.wowbook-thumbnails .wowbook-button {
+    background: none no-repeat 50% 50% #333;
+    cursor: pointer;
+    font-family: FontAwesome;
+    left: 0;
+    position: absolute;
+    top: 0;
+    text-align: center;
+}
+
+.wowbook-thumbnail {
+    cursor: pointer;
+    display: inline-block;
+    *display: inline;
+    zoom: 1;
+    overflow: hidden;
+    position: relative;
+    vertical-align: top;
+}
+
+.wowbook-thumbnail.wowbook-thumbnail-custom {
+    background-color: white;
+    background-size: 100% 100%;
+}
+
+.wowbook-thumbnail-custom.wowbook-loading {
+    background-image: url(../img/aipscb-2019-events/loading.gif);
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    background-size: auto;
+}
+
+.wowbook-thumbnails .wowbook-button:before {
+    content: "";
+    display: inline-block;
+    height: 100%;
+    vertical-align: middle;
+    width: 1px;
+}
+
+.wowbook-thumbnails .wowbook-button:after {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.wowbook-thumbnail .wowbook-page-content {
+    position: relative;
+}
+
+.wowbook-thumbnail.wowbook-right {
+    margin-right: 1em;
+}
+
+.wowbook-overlay {
+    left: 0;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 100000;
+}
+
+.wowbook-horizontal.wowbook-thumbnails {
+    width: 100%;
+}
+
+.wowbook-horizontal.wowbook-thumbnails .wowbook-clipper {
+    height: 100%;
+    position: relative;
+    margin: 0 30px;
+}
+
+.wowbook-horizontal.wowbook-thumbnails ul {
+    display: inline-block;
+    *display: inline;
+    *zoom: 1;
+    white-space: nowrap;
+}
+
+.wowbook-horizontal.wowbook-thumbnails .wowbook-button {
+    width: 30px;
+    min-width: unset;
+    height: 100%;
+    text-align: center;
+}
+
+.wowbook-horizontal.wowbook-thumbnails .wowbook-button:after {
+    content: "\f053";
+}
+
+.wowbook-horizontal.wowbook-thumbnails .wowbook-next.wowbook-button:after {
+    content: "\f054";
+}
+
+.wowbook-horizontal.wowbook-thumbnails .wowbook-next.wowbook-button {
+    left: auto;
+    right: 0;
+}
+
+.wowbook-horizontal .wowbook-thumbnail {
+    white-space: normal;
+    *white-space: nowrap;
+}
+
+.wowbook-horizontal .wowbook-thumbnail .wowbook-page-content {
+    *white-space: normal;
+}
+
+.wowbook-vertical.wowbook-thumbnails {
+    display: inline-block;
+    height: 100%;
+}
+
+.wowbook-vertical.wowbook-thumbnails .wowbook-clipper {
+    position: absolute;
+    top: 30px;
+    bottom: 30px;
+}
+
+.wowbook-vertical.wowbook-thumbnails .wowbook-button {
+    height: 30px;
+    line-height: 30px;
+    width: 100%;
+}
+
+.wowbook-vertical.wowbook-thumbnails .wowbook-button:after {
+    vertical-align: baseline;
+}
+
+.wowbook-vertical.wowbook-thumbnails .wowbook-next.wowbook-button {
+    bottom: 0;
+    top: auto;
+}
+
+.wowbook-vertical.wowbook-thumbnails .wowbook-button:after {
+    content: "\f077";
+}
+
+.wowbook-vertical.wowbook-thumbnails .wowbook-next.wowbook-button:after {
+    content: "\f078";
+}
+
+.wowbook-vertical .wowbook-thumbnail {
+    margin-bottom: 5px;
+    margin-top: 5px;
+}
+
+.wowbook-vertical .wowbook-thumbnail.wowbook-right {
+    margin-right: 0;
+}
+
+.wowbook-vertical.wowbook-closable .wowbook-thumbnail:first-child {
+    margin-left: 50%;
+}
+
+.wowbook-draggable {
+    cursor: hand;
+    cursor: grab;
+    cursor: -moz-grab;
+    cursor: -webkit-grab;
+    -moz-user-select: none;
+}
+
+.wowbook-draggable.wowbook-dragging {
+    cursor: grabbing;
+    cursor: -moz-grabbing;
+    cursor: -webkit-grabbing;
+}
+
+.wowbook-pdf .wowbook-page-content {
+    padding: 0;
+}
+
+.wowbook-pdf .wowbook-page-content canvas {
+    max-width: none !important;
+}
+
+.wowbook-pdf-annotations {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    z-index: 2;
+}
+
+.wowbook-pdf .annotLink {
+    padding: 0;
+}
+
+.wowbook-pdf .annotLink>a {
+    font-size: 1em;
+    height: 100%;
+    left: 0;
+    position: absolute;
+    top: 0;
+    width: 100%;
+}
+
+.wowbook-pdf .annotLink>a:hover {
+    background: none repeat scroll 0 0 #ff0;
+    box-shadow: 0 2px 10px #ff0;
+    opacity: 0.2;
+}
+
+.wowbook-pdf .linkAnnotation {
+    position: absolute;
+    padding: 0;
+}
+
+.wowbook-pdf .linkAnnotation>a {
+    font-size: 1em;
+    height: 100%;
+    left: 0;
+    position: absolute;
+    top: 0;
+    width: 100%;
+}
+
+.wowbook-pdf .linkAnnotation>a:hover {
+    background: #ff0 none repeat scroll 0 0;
+    box-shadow: 0 2px 10px #ff0;
+    opacity: 0.2;
+}
+
+.wowbook-pdf-text {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    overflow: hidden;
+    opacity: 0.25;
+    line-height: 1.0;
+    z-index: 1;
+}
+
+.wowbook-pdf-text>div {
+    color: transparent;
+    position: absolute;
+    white-space: pre;
+    cursor: text;
+    -webkit-transform-origin: 0% 0%;
+    -moz-transform-origin: 0% 0%;
+    -o-transform-origin: 0% 0%;
+    -ms-transform-origin: 0% 0%;
+    transform-origin: 0% 0%;
+}
+
+.wowbook-pdf-text .highlight {
+    margin: -1px;
+    padding: 1px;
+
+    background-color: rgb(180, 0, 170);
+    border-radius: 4px;
+}
+
+.wowbook-pdf-text .highlight.begin {
+    border-radius: 4px 0px 0px 4px;
+}
+
+.wowbook-pdf-text .highlight.end {
+    border-radius: 0px 4px 4px 0px;
+}
+
+.wowbook-pdf-text .highlight.middle {
+    border-radius: 0px;
+}
+
+.wowbook-pdf-text .highlight.selected {
+    background-color: rgb(0, 100, 0);
+}
+
+.wowbook-pdf-text ::selection {
+    background: rgb(0, 0, 255);
+    color: transparent;
+}
+
+.wowbook-pdf-text ::-moz-selection {
+    background: rgb(0, 0, 255);
+    color: transparent;
+}
+
+.wowbook-pdf-text .endOfContent {
+    display: block;
+    position: absolute;
+    left: 0px;
+    top: 100%;
+    right: 0px;
+    bottom: 0px;
+    z-index: -1;
+    cursor: default;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+    -moz-user-select: none;
+}
+
+.wowbook-pdf-text .endOfContent.active {
+    top: 0px;
+}
+
+.wowbook-toc {
+    background: white;
+    display: inline-block;
+    overflow-y: auto;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 10001;
+    width: 250px;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.wowbook-toc .wowbook-close {
+    float: right;
+}
+
+.wowbook-toc h1 {
+    font-size: larger;
+}
+
+.wowbook-toc-items {
+    list-style: none;
+    margin: 0;
+    padding-left: 0;
+}
+
+.wowbook-toc-item {
+    border-top: 1px solid #D3D3D3;
+    margin: 0;
+    padding: 0px;
+    position: relative;
+}
+
+.wowbook-toc-item a {
+    display: block;
+    padding: 10px;
+}
+
+.wowbook-toc-item a,
+.wowbook-toc-item a:visited,
+.wowbook-toc-item a:active,
+.wowbook-toc-item a:hover {
+    outline: none;
+    text-decoration: none;
+}
+
+.wowbook-toc-item .page {
+    float: right;
+}
+
+.wowbook-toc-items a {
+    padding-left: 1em;
+}
+
+.wowbook-toc-items .wowbook-toc-items {
+    padding-left: 1em;
+}
+
+.wowbook-toc-item-toggle {
+    cursor: pointer;
+    position: absolute;
+    width: 1em;
+    padding: 10px 0;
+    text-align: center;
+}
+
+.wowbook-toc-item-toggle::before {
+    content: "-";
+}
+
+.wowbook-toc-item.wowbook-collapsed>.wowbook-toc-item-toggle::before {
+    content: "+";
+}
+
+.wowbook-toc-item.wowbook-collapsed>.wowbook-toc-items {
+    display: none;
+}
+
+.wowbook-container {
+    position: relative;
+    box-sizing: border-box;
+}
+
+.wowbook-book-container {
+    position: relative;
+    box-sizing: border-box;
+}
+
+.wowbook-book-container .wowbook {
+    margin: auto;
+    -moz-transform: translateY(-50%);
+    -webkit-transform: translateY(-50%);
+    -o-transform: translateY(-50%);
+    -ms-transform: translateY(-50%);
+    transform: translateY(-50%);
+    top: 50%;
+}
+
+.wowbook-container-full {
+    z-index: 1000;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+}
+
+.wowbook-lightbox-on {
+    overflow: hidden;
+}
+
+.wowbook-lightbox-overlay {
+    display: none;
+    background: rgb(0, 0, 0);
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 100000;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+}
+
+.wowbook-lightbox {
+    background: white;
+    box-sizing: border-box;
+    display: none;
+    overflow: hidden;
+    padding: 0px;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: 100001;
+}
+
+.wowbook-lightbox .wowbook-book-container {
+    box-sizing: border-box;
+    padding: 20px;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+.wowbook-lightbox .wowbook-toolbar {
+    box-sizing: border-box;
+    position: absolute;
+    width: 100%;
+}
+
+.wowbook-lightbox>.wowbook-close {
+    background: #222;
+    border: 1px solid #555;
+    position: absolute;
+    right: 0;
+    color: white;
+    top: 0;
+    z-index: 10000;
+    height: 1.5em;
+    line-height: 1em;
+    padding: 0;
+    width: 1.5em;
+}
+
+.wowbook-toolbar {
+    position: relative;
+    text-align: center;
+    z-index: 10000;
+    padding: 0;
+    -webkit-overflow-scrolling: touch;
+    height: 46px;
+}
+
+.wowbook-controls {
+    border-radius: 0px;
+    display: inline-block;
+    box-shadow: 0 0 4px rgba(0, 0, 0, 0.3);
+    height: auto;
+    line-height: 46px;
+    width: 100%;
+    vertical-align: top;
+}
+
+.wowbook-control {
+    cursor: pointer;
+    display: inline-block;
+    font-size: 24px;
+    overflow: hidden;
+    padding: 0;
+    text-align: center;
+    color: white;
+    background: black;
+    white-space: nowrap;
+    height: 46px;
+    line-height: 46px;
+    line-height: inherit;
+    vertical-align: top;
+    width: 48px;
+    min-width: 48px;
+}
+
+.wowbook-control:hover {
+    background: #2C2C2C;
+}
+
+.wowbook-control,
+.wowbook-control:visited,
+.wowbook-control:active,
+.wowbook-control:hover {
+    color: white;
+    outline: none;
+    text-decoration: none;
+}
+
+.wowbook-control-toggle-toolbar {
+    float: left;
+}
+
+.wowbook-nav {
+    position: absolute;
+    height: 48px;
+    width: 48px;
+    -moz-transform: translateY(-50%);
+    -webkit-transform: translateY(-50%);
+    -o-transform: translateY(-50%);
+    -ms-transform: translateY(-50%);
+    transform: translateY(-50%);
+    top: 50%;
+    margin: 0;
+    padding: 0;
+    line-height: 100%;
+    text-align: center;
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+}
+
+.wowbook-nav.wowbook-disabled {
+    display: none;
+}
+
+.wowbook-nav-left {
+    left: 10px;
+}
+
+.wowbook-nav-left i {
+    margin-left: -5px;
+}
+
+.wowbook-nav-right {
+    right: 10px;
+}
+
+.wowbook-nav i,
+.wowbook-control i,
+.wowbook-findbar a i {
+    font-family: 'FontAwesome';
+    speak: none;
+    font-style: normal;
+    font-weight: normal;
+    font-variant: normal;
+    text-transform: none;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.wowbook-close i:before {
+    font-family: 'FontAwesome';
+    speak: none;
+    font-style: normal;
+    font-weight: normal;
+    font-variant: normal;
+    text-transform: none;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    content: "\ea0d";
+    font-size: bigger;
+}
+
+.wowbook-fontawesome.wowbook-nav-left i:before,
+.wowbook-fontawesome .wowbook-control-left i:before {
+    content: "\f053";
+}
+
+.wowbook-fontawesome.wowbook-nav-right i:before,
+.wowbook-fontawesome .wowbook-control-right i:before {
+    content: "\f054";
+}
+
+.wowbook-fontawesome .wowbook-control-lastLeft i:before,
+.wowbook-fontawesome .wowbook-control-first i:before {
+    content: "\f053\f053";
+    letter-spacing: -6px;
+    margin-left: -10px;
+}
+
+.wowbook-fontawesome .wowbook-control-back i:before {
+    content: "\f053";
+}
+
+.wowbook-fontawesome .wowbook-control-next i:before {
+    content: "\f054";
+}
+
+.wowbook-fontawesome .wowbook-control-lastRight i:before,
+.wowbook-fontawesome .wowbook-control-last i:before {
+    content: "\f054\f054";
+    letter-spacing: -6px;
+    margin-left: -5px;
+}
+
+.wowbook-fontawesome .wowbook-control-zoomin i:before {
+    content: "\f00e";
+}
+
+.wowbook-fontawesome .wowbook-control-zoomout i:before {
+    content: "\f010";
+}
+
+.wowbook-fontawesome .wowbook-control-slideshow i:before {
+    content: "\f04b";
+}
+
+.wowbook-fontawesome .wowbook-control-slideshow.wowbook-disabled i:before {
+    content: "\f04c";
+}
+
+.wowbook-fontawesome .wowbook-control-flipsound i:before {
+    content: "\f028";
+}
+
+.wowbook-fontawesome .wowbook-control-flipsound.wowbook-disabled i:before {
+    content: "\f026";
+}
+
+.wowbook-fontawesome .wowbook-control-fullscreen i:before {
+    content: "\f065";
+}
+
+.wowbook-fontawesome .wowbook-control-fullscreen.wowbook-disabled i:before {
+    content: "\f066";
+}
+
+.wowbook-fontawesome .wowbook-control-thumbnails i:before {
+    content: "\f00a";
+}
+
+.wowbook-fontawesome .wowbook-control-toc i:before {
+    content: "\f0ca";
+}
+
+.wowbook-fontawesome .wowbook-control-download i:before {
+    content: "\f019";
+}
+
+.wowbook-fontawesome .wowbook-control-home i:before {
+    content: "\f015";
+}
+
+.wowbook-fontawesome .wowbook-control-share>i:before {
+    content: "\f1e0";
+}
+
+.wowbook-fontawesome .wowbook-control-find>i:before {
+    content: "\f1e5";
+}
+
+.wowbook-fontawesome .wowbook-control-toggle-toolbar i:before {
+    content: "\f052";
+}
+
+.wowbook-control-toggle-toolbar.wowbook-collapsed {
+    -webkit-transform: scaleY(1);
+    -moz-transform: scaleY(1);
+    transform: scaleY(1);
+}
+
+.wowbook-control-toggle-toolbar {
+    -webkit-transform: scaleY(-1);
+    -moz-transform: scaleY(-1);
+    transform: scaleY(-1);
+    transition: 0.4s;
+}
+
+.wowbook-control span.wowbook-disabled {
+    display: none;
+}
+
+.wowbook-control.wowbook-disabled span {
+    display: none;
+}
+
+.wowbook-control.wowbook-disabled span.wowbook-disabled {
+    display: block;
+}
+
+.wowbook-icomoon.wowbook-nav-left i:before,
+.wowbook-icomoon .wowbook-control-left i:before {
+    content: "\f053";
+}
+
+.wowbook-icomoon.wowbook-nav-right i:before,
+.wowbook-icomoon .wowbook-control-right i:before {
+    content: "\f054";
+}
+
+.wowbook-icomoon .wowbook-control-lastLeft i:before,
+.wowbook-icomoon .wowbook-control-first i:before {
+    content: "\f053\f053";
+    letter-spacing: -6px;
+    margin-left: -10px;
+}
+
+.wowbook-icomoon .wowbook-control-back i:before {
+    content: "\f053";
+}
+
+.wowbook-icomoon .wowbook-control-next i:before {
+    content: "\f054";
+}
+
+.wowbook-icomoon .wowbook-control-lastRight i:before,
+.wowbook-icomoon .wowbook-control-last i:before {
+    content: "\f054\f054";
+    letter-spacing: -6px;
+    margin-left: -5px;
+}
+
+.wowbook-icomoon .wowbook-control-zoomin i:before {
+    content: "\e987";
+}
+
+.wowbook-icomoon .wowbook-control-zoomout i:before {
+    content: "\e988";
+}
+
+.wowbook-icomoon .wowbook-control-slideshow i:before {
+    content: "\ea15";
+}
+
+.wowbook-icomoon .wowbook-control-slideshow.wowbook-disabled i:before {
+    content: "\ea16";
+}
+
+.wowbook-icomoon .wowbook-control-flipsound i:before {
+    content: "\ea26";
+}
+
+.wowbook-icomoon .wowbook-control-flipsound.wowbook-disabled i:before {
+    content: "\ea2a";
+}
+
+.wowbook-icomoon .wowbook-control-fullscreen i:before {
+    content: "\e989";
+}
+
+.wowbook-icomoon .wowbook-control-fullscreen.wowbook-disabled i:before {
+    content: "\e98a";
+}
+
+.wowbook-icomoon .wowbook-control-thumbnails i:before {
+    content: "\ea71";
+}
+
+.wowbook-icomoon .wowbook-control-toc i:before {
+    content: "\e9ba";
+}
+
+.wowbook-icomoon .wowbook-control-download i:before {
+    content: "\e960";
+}
+
+.wowbook-icomoon .wowbook-control-home i:before {
+    content: "\e900";
+}
+
+.wowbook-icomoon .wowbook-control-find i:before {
+    content: "\e985";
+}
+
+.wowbook-icomoon .wowbook-control-toggle-toolbar i:before {
+    content: "\ea25";
+}
+
+.wowbook-share-buttons {
+    position: absolute;
+    margin-top: 2px;
+}
+
+.wowbook-share-buttons.wowbook-hidden {
+    display: none;
+}
+
+.wowbook-share-buttons.wowbook-up {
+    bottom: 100%;
+    margin-bottom: 2px;
+}
+
+.wowbook-share-button {
+    font-size: 1em;
+    display: block;
+}
+
+.wowbook-share-button:hover {
+    background: #2D2D2D;
+}
+
+.wowbook-hidden {
+    display: none;
+}
+
+.wowbook-control-currentPage {
+    position: relative;
+    vertical-align: top;
+}
+
+.wowbook-control-currentPage .wowbook-current-page,
+.wowbook-control-currentPage .wowbook-input-page {
+    display: inline-block;
+    font-size: 70%;
+    vertical-align: top;
+}
+
+.wowbook-input-page {
+    box-sizing: border-box;
+    line-height: normal;
+    text-align: center;
+    vertical-align: middle !important;
+    width: 90%;
+    left: 5%;
+    position: absolute;
+    border: 1px solid gray;
+    color: black;
+}
+
+.wowbook-lightbox-ios {
+    -webkit-overflow-scrolling: touch;
+    overflow: auto;
+}
+
+.wowbook-findbar {
+    position: absolute;
+    background: inherit;
+    width: 100%;
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 13px;
+    zIndex: 1001;
+}
+
+.wowbook-findbar.wowbook-hidden {
+    display: none;
+}
+
+.wowbook-findbar.wowbook-up {
+    bottom: 100%;
+}
+
+.wowbook-findbar.wowbook-find-pending .wowbook-find-count {
+    background-image: url("../img/aipscb-2019-events/loading-small.gif");
+    background-position: left center;
+    background-repeat: no-repeat;
+    padding-left: 21px;
+}
+
+.wowbook-find-text-container {
+    display: inline-block;
+    position: relative;
+}
+
+.wowbook-find-count {
+    position: absolute;
+    right: 0;
+    color: black;
+    padding-right: 8px;
+}
+
+input.wowbook-find-text {
+    line-height: normal;
+    color: initial;
+}
+
+.wowbook-findbar input[type="checkbox"] {
+    margin: 0;
+    vertical-align: text-bottom;
+}
+
+.wowbook-findbar label {
+    display: inline;
+    font-weight: normal;
+    margin: 0;
+}
+
+.wowbook-findbar a {
+    transition: none;
+    cursor: pointer;
+    outline: medium none;
+    border: 0 none;
+    border-radius: 0;
+    height: 100%;
+    width: 36px;
+    color: inherit;
+    vertical-align: middle;
+    display: inline-block;
+}
+
+.wowbook-findbar a:hover {
+    text-decoration: none;
+}
+
+.wowbook-findbar a:active {
+    background-color: hsla(0, 0%, 0%, .2);
+    background-image: linear-gradient(hsla(0, 0%, 100%, .05), hsla(0, 0%, 100%, 0));
+    border-color: hsla(0, 0%, 0%, .35) hsla(0, 0%, 0%, .4) hsla(0, 0%, 0%, .45);
+    box-shadow: 0 1px 1px hsla(0, 0%, 0%, .1) inset,
+        0 0 1px hsla(0, 0%, 0%, .2) inset,
+        0 1px 0 hsla(0, 0%, 100%, .05);
+}
+
+.wowbook-findbar a span {
+    width: 0;
+    height: 0;
+    overflow: hidden;
+    display: inline-block;
+}
+
+.wowbook-find-count {
+    display: inline-block;
+}
+
+.wowbook-findbar .wowbook-control-back {
+    text-indent: -2px;
+}
+
+.wowbook-findbar .wowbook-close {
+    margin-left: 5px;
+}
+
+.wowbook-toolbar.wowbook-small .wowbook-findbar {}
+
+.wowbook-toolbar.wowbook-small .wowbook-findbar a {
+    width: 30px;
+    margin-left: 0px;
+}
+
+.wowbook-toolbar.wowbook-small .wowbook-findbar label {
+    font-size: smaller;
+}
+
+.wowbook-toolbar.wowbook-small .wowbook-find-text-container {
+    width: 150px;
+}
+
+.wowbook-toolbar.wowbook-small .wowbook-find-text {
+    width: 90%;
+}
+
+@keyframes wowbook-flash-animation {
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+}
+
+.wowbook .highlight.selected {
+    animation-name: wowbook-flash-animation;
+    animation-duration: 1s;
+    animation-fill-mode: both;
+    animation-iteration-count: 10;
+}
+
+.wowbook-controls,
+.wowbook-share-buttons,
+.wowbook-nav {
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.2);
+    background: #222;
+    background-image: linear-gradient(to bottom, #3c3c3c 0px, #222 100%);
+    background-repeat: repeat-x;
+    color: white;
+}
+
+.wowbook-control,
+.wowbook-control:visited,
+.wowbook-control:active,
+.wowbook-control.remove-sticky-hover-style:hover {
+    background: transparent;
+    color: inherit;
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+    -webkit-tap-highlight-color: transparent;
+}
+
+.wowbook-nav:active,
+.wowbook-nav:hover,
+.wowbook-control:active,
+.wowbook-control:hover {
+    background: #2D2D2D;
+}
+
+.wowbook-toc {
+    color: white;
+    color: #b8b8b8;
+    background: #222;
+    background-image: linear-gradient(to bottom, #3c3c3c 0px, #222 100%);
+    background-repeat: repeat-x;
+    border-color: #080808;
+    box-shadow: 2px 0 8px rgba(0, 0, 0, 0.5);
+}
+
+.wowbook-toc h1 {
+    color: #b8b8b8;
+    color: inherit;
+    padding-left: 10px;
+}
+
+.wowbook-toc .wowbook-close {
+    display: block;
+    line-height: 1.4em;
+    margin: 0.5em 0.5em 0 0;
+    position: absolute;
+    right: 0;
+    top: 0;
+    text-align: center;
+    background: transparent;
+    color: inherit;
+    border: none;
+    outline: none;
+    padding: 0;
+}
+
+.wowbook-toc .wowbook-close:hover {
+    color: white;
+}
+
+.wowbook-toc li {
+    border: none;
+}
+
+.wowbook-toc a {
+    border-top: 1px solid #101010;
+    box-shadow: 0 1px 0 rgba(255, 255, 255, 0.1) inset;
+    text-decoration: none;
+}
+
+.wowbook-toc-item a,
+.wowbook-toc-item a:visited,
+.wowbook-toc-item a:active {
+    color: #b8b8b8;
+    color: inherit;
+}
+
+.wowbook-toc a:hover {
+    background: #555;
+    color: white;
+}
+
+.wowbook-thumbnails {
+    background: rgba(128, 128, 128, 0.5) none repeat scroll 0 0;
+    box-shadow: 0 0 15px rgba(128, 128, 128, 0.48);
+    border-bottom: 1px solid rgba(64, 64, 64, 0.5);
+    border-top: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.wowbook-thumbnails>.wowbook-wrapper>.wowbook-button {
+    color: white;
+}
+
+.wowbook-horizontal.wowbook-thumbnails {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.wowbook-lightbox>.wowbook-close {
+    background: #222 linear-gradient(to bottom, #3c3c3c 0px, #222 100%) repeat-x scroll 0 0;
+    border: 1px solid #b8b8b8;
+    color: #b8b8b8;
+}
+
+.wowbook-cs-white.wowbook-nav,
+.wowbook-cs-white .wowbook-controls,
+.wowbook-cs-white.wowbook-controls {
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.2);
+}
+
+.wowbook-cs-white.wowbook-nav,
+.wowbook-cs-white .wowbook-control {
+    background: #fbfbfb;
+}
+
+.wowbook-cs-white.wowbook-nav,
+.wowbook-cs-white .wowbook-control,
+.wowbook-cs-white .wowbook-control:visited,
+.wowbook-cs-white .wowbook-control:active {
+    color: inherit;
+}
+
+.wowbook-cs-white.wowbook-nav,
+.wowbook-cs-white .wowbook-control:hover {
+    color: #262626;
+    background: #f5f5f5;
+}
+
+.wowbook-cs-white.wowbook-nav,
+.wowbook-cs-white .wowbook-controls,
+.wowbook-cs-white .wowbook-share-buttons,
+.wowbook-cs-white.wowbook-controls,
+.wowbook-cs-white.wowbook-share-buttons {
+    background: #fbfbfb;
+    color: #402c9f;
+}
+
+.wowbook-cs-white .wowbook-toc,
+.wowbook-cs-white.wowbook-toc {
+    color: #737373;
+    background: #fbfbfb;
+    border-color: #080808;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.2);
+}
+
+.wowbook-cs-white .wowbook-toc h1,
+.wowbook-cs-white.wowbook-toc h1 {
+    color: inherit;
+    padding-left: 10px;
+}
+
+.wowbook-cs-white .wowbook-toc .wowbook-close,
+.wowbook-cs-white.wowbook-toc .wowbook-close {
+    background: transparent;
+    color: #adadad;
+    margin-right: 10px;
+    bborder: 1px solid #f3f3f3;
+    bborder-radius: 2px;
+}
+
+.wowbook-cs-white .wowbook-toc .wowbook-close:hover {
+    background: #f5f5f5;
+    color: #262626;
+}
+
+.wowbook-cs-white .wowbook-toc li,
+.wowbook-cs-white.wowbook-toc li {
+    border: none;
+}
+
+.wowbook-cs-white .wowbook-toc a,
+.wowbook-cs-white.wowbook-toc a {
+    text-decoration: none;
+    border-top: 1px solid #f3f3f3;
+    box-shadow: 0 1px 0 rgba(255, 255, 255, 0.1) inset;
+    color: inherit;
+    text-decoration: none;
+}
+
+.wowbook-cs-white .wowbook-toc a:hover,
+.wowbook-cs-white.wowbook-toc a:hover {
+    background: #f5f5f5;
+    color: #262626;
+}
+
+.wowbook-cs-white.wowbook-thumbnails {
+    background: none repeat scroll 0 0 #f5f5f5;
+    border: 1px solid #d3d3d3;
+    box-shadow: 0 0 15px rgba(128, 128, 128, 0.48);
+}
+
+.wowbook-cs-white.wowbook-vertical.wowbook-thumbnails .wowbook-back.wowbook-button {
+    border-width: 0 0 1px 0;
+    box-shadow: 0 4px 4px -2px rgba(0, 0, 0, 0.2);
+}
+
+.wowbook-cs-white.wowbook-vertical.wowbook-thumbnails .wowbook-next.wowbook-button {
+    border-width: 1px 0 0 0;
+    box-shadow: 0 -4px 4px -2px rgba(0, 0, 0, 0.2);
+}
+
+.wowbook-cs-white.wowbook-horizontal.wowbook-thumbnails .wowbook-back.wowbook-button {
+    border-width: 0 1px 0 0;
+    box-shadow: 4px 0 4px -2px rgba(0, 0, 0, 0.2);
+}
+
+.wowbook-cs-white.wowbook-horizontal.wowbook-thumbnails .wowbook-next.wowbook-button {
+    border-width: 0 0 0 1px;
+    box-shadow: -4px 0 4px -2px rgba(0, 0, 0, 0.2);
+}
+
+.wowbook-cs-white.wowbook-thumbnails .wowbook-button {
+    color: #737373;
+    background: white;
+    border: 0px solid #d3d3d3;
+    z-index: 1;
+}
+
+.wowbook-cs-white.wowbook-thumbnails .wowbook-button:hover {
+    color: #262626;
+    background: #f5f5f5;
+}
+
+.wowbook-lightbox>.wowbook-close.wowbook-cs-white {
+    background: #fbfbfb;
+    border-color: 1px solid #f3f3f3;
+    color: #737373;
+}
