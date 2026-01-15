@@ -6,14 +6,14 @@ $config['band']['type_1']['type_0'] = array(
     'display_as' => 'Select Team',
         'data' => array(
             'Men' => array(
-                        'brass_band' => 'Brass Band',
-                        'pipe_band' => 'Pipe Band',
-                        'bugler' => 'Bugler'
+                    'brass_band' => 'Brass Band',
+                    'pipe_band' => 'Pipe Band',
+                    'bugler' => 'Bugler'
             ),
             'Women' => array(
-                        'brass_band' => 'Brass Band',
-                        'pipe_band' => 'Pipe Band',
-                        'bugler' => 'Bugler'
+                    'brass_band' => 'Brass Band',
+                    'pipe_band' => 'Pipe Band',
+                    'bugler' => 'Bugler'
             )
 
         )
